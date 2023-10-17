@@ -13,13 +13,3 @@ Check out the example integrations from https://kuusamo.app/ or https://polarbai
 ## Background
 
 [Sumopaint](https://sumo.app/sumopaint) was initially launched in 2007 and done with Macromedia Flash. Today, it has over 10 million monthly active users and it is done with vanilla Javascript, HTML5 and Wasm. [Sumo Custom](https://custom.sumo.app/) is a lightweight version of the original Sumopaint and its UI and commands can be fully customised.
-
-## Integration
-
-Sumo Custom is very easy to integrate with any web application or website. Easiest way is to use the <iframe> tag. Just add iframe-tag to body of your html:
-
-`<iframe id="sumo" src="https://custom.sumo.app"></iframe>`
-
-### Query parameters
-
-Query parameters allow you to initialize the application with your own settings. You can change how the app looks, which tools are available and much more.
