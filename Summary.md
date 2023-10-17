@@ -4,4 +4,6 @@
 
 [Contact us](mailto:partners@sumo.app) for white label solutions.
 
-[Download our example file](https://cdn.sumo.app/docs/custom-example.html) and get things up and running in seconds or check out the example integrations from https://kuusamo.app/ or https://polarbait.app/.
+[Download our example file](https://cdn.sumo.app/docs/custom-example.html) and get things up and running in seconds.
+
+Check out the example integrations from https://kuusamo.app/ or https://polarbait.app/.
