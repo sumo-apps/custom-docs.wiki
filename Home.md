@@ -13,3 +13,11 @@ Check out the example integrations from https://kuusamo.app/ or https://polarbai
 ## Background
 
 [Sumopaint](https://sumo.app/sumopaint) was initially launched in 2007 and done with Macromedia Flash. Today, it has over 10 million monthly active users and it is done with vanilla Javascript, HTML5 and Wasm. [Sumo Custom](https://custom.sumo.app/) is a lightweight version of the original Sumopaint and its UI and commands can be fully customised.
+
+## Table of Contest
+
+1. Integration
+2. Query Parameters
+3. Commands
+4. Messages
+5. Examples
