@@ -6,7 +6,7 @@ Using query parameters is very easy. You will just add the options for the url u
 
 If you want to open the paint with a small (480x360px) image with a red background, use:
 
-`https://custom.sumo.app/?width=480&height=360&bg=ff0000`
+`https://custom.sumo.app/?width=480&height=360&bg=ff0000` [try](https://custom.sumo.app/?width=480&height=360&bg=ff0000)
 
 ## apikey
 
