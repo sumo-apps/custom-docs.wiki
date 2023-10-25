@@ -6,16 +6,17 @@ Easiest way to integrate messages is to use iframe and include this script:
 
 This script (postmessage.js) has event listeners and message receivers:
 
-`// add event listener for listening messages from sumo custom
-if(window.addEventListener) window.addEventListener("message", onMessage, false);
-else if (window.attachEvent) window.attachEvent("onmessage", onMessage);
-// message receiver for sumo custom and send it to message function
-function onMessage(e) {
-	if (typeof(window[e.data.f]) == "function") {
-		if(e.data.d) window[e.data.f].call(null, e.data.m, e.data.d);
-		else window[e.data.f].call(null, e.data.m);
-	}
-}`
+`// add event listener for listening messages from sumo custom`
+`if(window.addEventListener) window.addEventListener("message", onMessage, false);`
+`else if (window.attachEvent) window.attachEvent("onmessage", onMessage);`
+
+`// message receiver for sumo custom and send it to message function`
+`function onMessage(e) {`
+`	if (typeof(window[e.data.f]) == "function") {`
+`		if(e.data.d) window[e.data.f].call(null, e.data.m, e.data.d);`
+`		else window[e.data.f].call(null, e.data.m);`
+`	}`
+`}`
 
 Only thing you need to add is the function where it will pass the events and data:
 
