@@ -10,21 +10,13 @@ If you want to open the paint with a small (480x360px) image with a red backgrou
 
 The easiest way to use query parameters is to create your own API key. The Wysiwyg-editor will be launched later in 2023, but you can deliver your default query parameters [to us via email](mailto:partners@sumo.app) and we will create the API key for you.
 
-`https://custom.sumo.app/?apikey=your-api-key-here` [open](https://custom.sumo.app/?apikey=your-api-key-here)
+`https://custom.sumo.app/?apikey=your-api-key-here`
 
 # app
 
 You can change the tool set with the app parameter. Defaulting “paint”.
 
-`https://custom.sumo.app/?mode=dev&app=paint` [open](https://custom.sumo.app/?mode=dev&app=paint)
-
-# assist
-
-Assist is an extra layer of automation for several different functionalities.
-
-It will assume what the user might want to do next and perform those functions automatically. Assist is defaulting to false (so it’s not in use if it’s not defined).
-
-Example: https://custom.sumo.app/?mode=dev&assist=true
+`https://custom.sumo.app/?mode=dev&app=paint`
 
 # backup
 
@@ -238,6 +230,14 @@ Example: [https://custom.sumo.app/?mode=dev&prompt=random art](https://custom.su
 Restore the latest backup on start. Defaulting true.
 
 Example: https://custom.sumo.app/?restore=false
+
+# robot
+
+Robot is an extra layer of automation for several different functionalities.
+
+It will assume what the user might want to do next and perform those functions automatically. Robot is defaulting to false (so it’s not in use if it’s not defined).
+
+Example: https://custom.sumo.app/?mode=dev&robot=true
 
 # shortcuts
 
