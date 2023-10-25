@@ -205,7 +205,7 @@ Example: https://custom.sumo.app/?obj=ball
 
 # objects
 
-3D object browser elements separated with semicolons (;). Supports predefined 2D elements (images) with type “image”. 3D objects and images can be mixed.
+3D object browser (Hamburger -> File -> Open 3D Object) elements separated with semicolons (;). Supports predefined 2D elements (images) with type “image”. 3D objects and images can be mixed.
 
 Example: https://custom.sumo.app/?mode=dev&objects=ball;formula;cup
 
