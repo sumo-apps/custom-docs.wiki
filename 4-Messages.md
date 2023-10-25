@@ -2,7 +2,7 @@ Messages are calls from the app to outside listeners, like the parent document.
 
 Easiest way to integrate messages is to use iframe and include this script:
 
-<script src="https://cdn.sumo.app/scripts/postmessage.js"></script>
+`<script src="https://cdn.sumo.app/scripts/postmessage.js"></script>`
 
 This script (postmessage.js) has event listeners and message receivers:
 
