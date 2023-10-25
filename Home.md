@@ -16,8 +16,8 @@ Check out the example integrations from https://kuusamo.app/ or https://polarbai
 
 ## Table of Contest
 
-[1. Integration](https://github.com/sumo-apps/custom-docs/wiki/1-Integration)
-[2. Query Parameters](https://github.com/sumo-apps/custom-docs/wiki/2-Query-Parameters)
-[3. Commands](https://github.com/sumo-apps/custom-docs/wiki/3-Commands)
-[4. Messages](https://github.com/sumo-apps/custom-docs/wiki/4-Messages)
-[5. Examples](https://github.com/sumo-apps/custom-docs/wiki/5-Examples)
+1. [Integration](https://github.com/sumo-apps/custom-docs/wiki/1-Integration)
+2. [Query Parameters](https://github.com/sumo-apps/custom-docs/wiki/2-Query-Parameters)
+3. [Commands](https://github.com/sumo-apps/custom-docs/wiki/3-Commands)
+4. [Messages](https://github.com/sumo-apps/custom-docs/wiki/4-Messages)
+5. [Examples](https://github.com/sumo-apps/custom-docs/wiki/5-Examples)
