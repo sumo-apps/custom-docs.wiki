@@ -18,6 +18,14 @@ You can change the tool set with the app parameter. Defaulting “paint”.
 
 `https://custom.sumo.app/?mode=dev&app=paint`
 
+# assist
+
+Default drawing assists to be on at start separated with semicolon (;).
+
+Possible values: spinner, gravity, symmetry, perspective and livestroke.
+
+Example: https://custom.sumo.app/?assist=spinner;gravity
+
 # backup
 
 Application takes a backup after 3 seconds when there are no actions from the user. Backup defaults to true, so you can disable it by setting it to false.
@@ -136,6 +144,12 @@ Example: [https://custom.sumo.app/?expo=true](https://custom.sumo.app/?mode=dev&
 Change the height of the default image.
 
 Example: https://custom.sumo.app/?mode=dev&height=200
+
+# icon
+
+Change the icon for the app.
+
+Example: https://custom.sumo.app/?icon=https://inni.com/images/icon.png
 
 # lang
 
@@ -259,12 +273,6 @@ Snapshot version of the work (coming soon). See [work](https://docs.google.com/d
 
 Example: https://custom.sumo.app/?work=sumo-cup&snapshot=0
 
-# spinner
-
-Enable spinner on start Defaulting false.
-
-Example: https://custom.sumo.app/?mode=dev&spinner=true
-
 # target
 
 Target url where the API save will send the saved image. This is a required field for activating the API save. The Share button will turn into a “Save” button and it will trigger the API save when pressed. Possible values: [absolute url] or “parent”.
@@ -342,6 +350,12 @@ Welcome screen background video. See [welcome](https://docs.google.com/document/
 Supports MP4, WEBM and OGG formats.
 
 Example: https://custom.sumo.app/?welcome=true&video=url-to-video.mp4
+
+# view
+
+Default view, defaulting to "canvas" when 3D object is not loaded. Otherwise defaulting to "3d".
+
+https://custom.sumo.app/?obj=ball&view=canvas
 
 # welcome
 
