@@ -191,6 +191,12 @@ Example: [https://custom.sumo.app/?mask=circlemask.png&maskmode=2](https://custo
 
 ![Mask mode examples](https://cdn.siteadmin.app/projects/232e6e98-f283-47d9-8990-bde36140379d/assets/maskmode.png)
 
+# message
+
+Sending a message to paint.
+
+Example: https://custom.sumo.app/?message=Test%20Message
+
 # method
 
 Method for sending the image data when saving to [target](https://docs.google.com/document/d/1ne3OScYnI2Aadeh35VKTCRSqZ7m3XSJtNLe7GWvPIgc/edit#heading=h.7fei2n1px14o). Defaults to “post”.
