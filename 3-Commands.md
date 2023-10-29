@@ -694,6 +694,12 @@ Description coming soon...
 
 https://custom.sumo.app/?mode=dev&commands=paint-layer-toggle
 
+# paint-layer-toggle-lock
+
+Description coming soon...
+
+https://custom.sumo.app/?mode=dev&commands=paint-layer-toggle-lock
+
 # paint-layer-unlock
 
 Description coming soon...
