@@ -832,6 +832,12 @@ Description coming soon...
 
 https://custom.sumo.app/?mode=dev&commands=paint-modal-import-coloring
 
+# paint-modal-import-object
+
+Description coming soon...
+
+https://custom.sumo.app/?mode=dev&commands=paint-modal-import-object
+
 # paint-modal-lenses
 
 Description coming soon...
