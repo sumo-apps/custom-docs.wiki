@@ -514,6 +514,12 @@ Description coming soon...
 
 https://custom.sumo.app/?mode=dev&commands=paint-layer-add-mask
 
+# paint-layer-blending-mode
+
+Description coming soon...
+
+https://custom.sumo.app/?mode=dev&commands=paint-layer-blending-mode
+
 # paint-layer-brush-texture
 
 Description coming soon...
