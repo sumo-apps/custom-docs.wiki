@@ -544,6 +544,12 @@ Description coming soon...
 
 https://custom.sumo.app/?mode=dev&commands=layer-add-mask
 
+# layer-analyze-colors
+
+Description coming soon...
+
+https://custom.sumo.app/?mode=dev&commands=layer-analyze-colors
+
 # layer-blending-mode
 
 Description coming soon...
