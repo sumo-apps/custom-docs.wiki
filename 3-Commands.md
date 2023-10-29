@@ -154,6 +154,12 @@ Description coming soon...
 
 https://custom.sumo.app/?mode=dev&commands=app-language
 
+# app-message
+
+Description coming soon...
+
+https://custom.sumo.app/?mode=dev&commands=app-message
+
 # app-reset
 
 Description coming soon...
@@ -459,6 +465,12 @@ https://custom.sumo.app/?mode=dev&commands=image-crop
 Description coming soon...
 
 https://custom.sumo.app/?mode=dev&commands=image-crop-auto
+
+# image-export
+
+Description coming soon...
+
+https://custom.sumo.app/?mode=dev&commands=image-export
 
 # image-export-preview
 
