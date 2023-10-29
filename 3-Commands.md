@@ -166,6 +166,12 @@ Description coming soon...
 
 https://custom.sumo.app/?mode=dev&commands=paint-app-shortcut
 
+# paint-app-view-toggle
+
+Description coming soon...
+
+https://custom.sumo.app/?mode=dev&commands=paint-app-view-toggle
+
 # paint-brush-angle-random
 
 Description coming soon...
