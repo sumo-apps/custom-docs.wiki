@@ -10,1178 +10,1190 @@ Basically, you just send the command to custom to perform actions:
 `sumo = document.getElementById('sumo');`
 `sumo.contentWindow.postMessage({'command': 'command-to-send:optional-value' }, "*");`
 
-# paint-adjustment-b
+# adjustment-b
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-adjustment-b
+https://custom.sumo.app/?mode=dev&commands=adjustment-b
 
-# paint-adjustment-brightness
+# adjustment-brightness
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-adjustment-brightness
+https://custom.sumo.app/?mode=dev&commands=adjustment-brightness
 
-# paint-adjustment-contrast
+# adjustment-contrast
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-adjustment-contrast
+https://custom.sumo.app/?mode=dev&commands=adjustment-contrast
 
-# paint-adjustment-exposure
+# adjustment-exposure
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-adjustment-exposure
+https://custom.sumo.app/?mode=dev&commands=adjustment-exposure
 
-# paint-adjustment-g
+# adjustment-g
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-adjustment-g
+https://custom.sumo.app/?mode=dev&commands=adjustment-g
 
-# paint-adjustment-hue
+# adjustment-hue
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-adjustment-hue
+https://custom.sumo.app/?mode=dev&commands=adjustment-hue
 
-# paint-adjustment-r
+# adjustment-r
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-adjustment-r
+https://custom.sumo.app/?mode=dev&commands=adjustment-r
 
-# paint-adjustment-saturation
+# adjustment-saturation
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-adjustment-saturation
+https://custom.sumo.app/?mode=dev&commands=adjustment-saturation
 
-# paint-adjustment-temperature
+# adjustment-temperature
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-adjustment-temperature
+https://custom.sumo.app/?mode=dev&commands=adjustment-temperature
 
-# paint-adjustment-tint
+# adjustment-tint
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-adjustment-tint
+https://custom.sumo.app/?mode=dev&commands=adjustment-tint
 
-# paint-adjustment-vibrance
+# adjustment-vibrance
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-adjustment-vibrance
+https://custom.sumo.app/?mode=dev&commands=adjustment-vibrance
 
-# paint-ai-create
+# ai-create
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-ai-create
+https://custom.sumo.app/?mode=dev&commands=ai-create
 
-# paint-ai-fix-face
+# ai-fix-face
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-ai-fix-face
+https://custom.sumo.app/?mode=dev&commands=ai-fix-face
 
-# paint-ai-generate
+# ai-generate
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-ai-generate
+https://custom.sumo.app/?mode=dev&commands=ai-generate
 
-# paint-ai-instruct
+# ai-instruct
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-ai-instruct
+https://custom.sumo.app/?mode=dev&commands=ai-instruct
 
-# paint-ai-prompt
+# ai-prompt
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-ai-prompt
+https://custom.sumo.app/?mode=dev&commands=ai-prompt
 
-# paint-ai-prompt-randomize
+# ai-prompt-randomize
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-ai-prompt-randomize
+https://custom.sumo.app/?mode=dev&commands=ai-prompt-randomize
 
-# paint-ai-reimagine
+# ai-reimagine
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-ai-reimagine
+https://custom.sumo.app/?mode=dev&commands=ai-reimagine
 
-# paint-ai-remove-background
+# ai-remove-background
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-ai-remove-background
+https://custom.sumo.app/?mode=dev&commands=ai-remove-background
 
-# paint-ai-scale-and-enhance
+# ai-scale-and-enhance
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-ai-scale-and-enhance
+https://custom.sumo.app/?mode=dev&commands=ai-scale-and-enhance
 
-# paint-ai-scale-up
+# ai-scale-up
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-ai-scale-up
+https://custom.sumo.app/?mode=dev&commands=ai-scale-up
 
-# paint-api-save
+# api-save
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-api-save
+https://custom.sumo.app/?mode=dev&commands=api-save
 
-# paint-app-install
+# app-install
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-app-install
+https://custom.sumo.app/?mode=dev&commands=app-install
 
-# paint-app-language
+# app-language
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-app-language
+https://custom.sumo.app/?mode=dev&commands=app-language
 
-# paint-app-reset
+# app-reset
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-app-reset
+https://custom.sumo.app/?mode=dev&commands=app-reset
 
-# paint-app-shortcut
+# app-shortcut
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-app-shortcut
+https://custom.sumo.app/?mode=dev&commands=app-shortcut
 
-# paint-app-view-toggle
+# app-view-toggle
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-app-view-toggle
+https://custom.sumo.app/?mode=dev&commands=app-view-toggle
 
-# paint-brush-angle-random
+# brush-angle-random
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-brush-angle-random
+https://custom.sumo.app/?mode=dev&commands=brush-angle-random
 
-# paint-brush-color-random
+# brush-color
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-brush-color-random
+https://custom.sumo.app/?mode=dev&commands=brush-color
 
-# paint-brush-drawing-assists
+# brush-color-random
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-brush-drawing-assists
+https://custom.sumo.app/?mode=dev&commands=brush-color-random
 
-# paint-brush-dynamics
+# brush-color-shortcut
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-brush-dynamics
+https://custom.sumo.app/?mode=dev&commands=brush-color-shortcut
 
-# paint-brush-dynamics-scale
+# brush-drawing-assists
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-brush-dynamics-scale
+https://custom.sumo.app/?mode=dev&commands=brush-drawing-assists
 
-# paint-brush-fade-in
+# brush-dynamics
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-brush-fade-in
+https://custom.sumo.app/?mode=dev&commands=brush-dynamics
 
-# paint-brush-fade-out
+# brush-dynamics-scale
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-brush-fade-out
+https://custom.sumo.app/?mode=dev&commands=brush-dynamics-scale
 
-# paint-brush-gravity
+# brush-fade-in
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-brush-gravity
+https://custom.sumo.app/?mode=dev&commands=brush-fade-in
 
-# paint-brush-hue
+# brush-fade-out
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-brush-hue
+https://custom.sumo.app/?mode=dev&commands=brush-fade-out
 
-# paint-brush-ink-fade
+# brush-gravity
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-brush-ink-fade
+https://custom.sumo.app/?mode=dev&commands=brush-gravity
 
-# paint-brush-jitter
+# brush-hue
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-brush-jitter
+https://custom.sumo.app/?mode=dev&commands=brush-hue
 
-# paint-brush-light
+# brush-ink-fade
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-brush-light
+https://custom.sumo.app/?mode=dev&commands=brush-ink-fade
 
-# paint-brush-livestroke
+# brush-jitter
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-brush-livestroke
+https://custom.sumo.app/?mode=dev&commands=brush-jitter
 
-# paint-brush-load
+# brush-light
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-brush-load
+https://custom.sumo.app/?mode=dev&commands=brush-light
 
-# paint-brush-opacity
+# brush-livestroke
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-brush-opacity
+https://custom.sumo.app/?mode=dev&commands=brush-livestroke
 
-# paint-brush-perspective
+# brush-load
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-brush-perspective
+https://custom.sumo.app/?mode=dev&commands=brush-load
 
-# paint-brush-preset-save
+# brush-opacity
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-brush-preset-save
+https://custom.sumo.app/?mode=dev&commands=brush-opacity
 
-# paint-brush-pressure
+# brush-perspective
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-brush-pressure
+https://custom.sumo.app/?mode=dev&commands=brush-perspective
 
-# paint-brush-rotate
+# brush-preset-save
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-brush-rotate
+https://custom.sumo.app/?mode=dev&commands=brush-preset-save
 
-# paint-brush-saturation
+# brush-pressure
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-brush-saturation
+https://custom.sumo.app/?mode=dev&commands=brush-pressure
 
-# paint-brush-scale-random
+# brush-rotate
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-brush-scale-random
+https://custom.sumo.app/?mode=dev&commands=brush-rotate
 
-# paint-brush-set-color
+# brush-saturation
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-brush-set-color
+https://custom.sumo.app/?mode=dev&commands=brush-saturation
 
-# paint-brush-size
+# brush-scale-random
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-brush-size
+https://custom.sumo.app/?mode=dev&commands=brush-scale-random
 
-# paint-brush-spacing
+# brush-set-color
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-brush-spacing
+https://custom.sumo.app/?mode=dev&commands=brush-set-color
 
-# paint-brush-spinner
+# brush-size
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-brush-spinner
+https://custom.sumo.app/?mode=dev&commands=brush-size
 
-# paint-brush-symmetry
+# brush-spacing
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-brush-symmetry
+https://custom.sumo.app/?mode=dev&commands=brush-spacing
 
-# paint-file-backup
+# brush-spinner
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-file-backup
+https://custom.sumo.app/?mode=dev&commands=brush-spinner
 
-# paint-file-download
+# brush-symmetry
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-file-download
+https://custom.sumo.app/?mode=dev&commands=brush-symmetry
 
-# paint-file-export-project
+# file-backup
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-file-export-project
+https://custom.sumo.app/?mode=dev&commands=file-backup
 
-# paint-file-new
+# file-download
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-file-new
+https://custom.sumo.app/?mode=dev&commands=file-download
 
-# paint-file-open-from-cloud
+# file-export-project
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-file-open-from-cloud
+https://custom.sumo.app/?mode=dev&commands=file-export-project
 
-# paint-file-open-object
+# file-new
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-file-open-object
+https://custom.sumo.app/?mode=dev&commands=file-new
 
-# paint-file-open-pricing
+# file-open-from-cloud
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-file-open-pricing
+https://custom.sumo.app/?mode=dev&commands=file-open-from-cloud
 
-# paint-file-open-url
+# file-open-object
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-file-open-url
+https://custom.sumo.app/?mode=dev&commands=file-open-object
 
-# paint-file-open-work-page
+# file-open-pricing
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-file-open-work-page
+https://custom.sumo.app/?mode=dev&commands=file-open-pricing
 
-# paint-file-restore
+# file-open-url
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-file-restore
+https://custom.sumo.app/?mode=dev&commands=file-open-url
 
-# paint-file-save-to-cloud
+# file-open-work-page
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-file-save-to-cloud
+https://custom.sumo.app/?mode=dev&commands=file-open-work-page
 
-# paint-gradient-randomize
+# file-restore
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-gradient-randomize
+https://custom.sumo.app/?mode=dev&commands=file-restore
 
-# paint-gradient-reverse
+# file-save-to-cloud
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-gradient-reverse
+https://custom.sumo.app/?mode=dev&commands=file-save-to-cloud
 
-# paint-image-canvas
+# gradient-randomize
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-image-canvas
+https://custom.sumo.app/?mode=dev&commands=gradient-randomize
 
-# paint-image-copy
+# gradient-reverse
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-image-copy
+https://custom.sumo.app/?mode=dev&commands=gradient-reverse
 
-# paint-image-copy-selection
+# image-canvas
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-image-copy-selection
+https://custom.sumo.app/?mode=dev&commands=image-canvas
 
-# paint-image-create-coloring-project
+# image-copy
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-image-create-coloring-project
+https://custom.sumo.app/?mode=dev&commands=image-copy
 
-# paint-image-crop
+# image-copy-selection
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-image-crop
+https://custom.sumo.app/?mode=dev&commands=image-copy-selection
 
-# paint-image-crop-auto
+# image-create-coloring-project
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-image-crop-auto
+https://custom.sumo.app/?mode=dev&commands=image-create-coloring-project
 
-# paint-image-export-preview
+# image-crop
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-image-export-preview
+https://custom.sumo.app/?mode=dev&commands=image-crop
 
-# paint-image-flatten
+# image-crop-auto
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-image-flatten
+https://custom.sumo.app/?mode=dev&commands=image-crop-auto
 
-# paint-image-flip-horizontal
+# image-export-preview
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-image-flip-horizontal
+https://custom.sumo.app/?mode=dev&commands=image-export-preview
 
-# paint-image-flip-vertical
+# image-flatten
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-image-flip-vertical
+https://custom.sumo.app/?mode=dev&commands=image-flatten
 
-# paint-image-layer-from-selection
+# image-flip-horizontal
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-image-layer-from-selection
+https://custom.sumo.app/?mode=dev&commands=image-flip-horizontal
 
-# paint-image-redo
+# image-flip-vertical
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-image-redo
+https://custom.sumo.app/?mode=dev&commands=image-flip-vertical
 
-# paint-image-reset
+# image-layer-from-selection
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-image-reset
+https://custom.sumo.app/?mode=dev&commands=image-layer-from-selection
 
-# paint-image-rotate-180
+# image-redo
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-image-rotate-180
+https://custom.sumo.app/?mode=dev&commands=image-redo
 
-# paint-image-rotate-90
+# image-reset
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-image-rotate-90
+https://custom.sumo.app/?mode=dev&commands=image-reset
 
-# paint-image-rotate-90-ccw
+# image-rotate-180
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-image-rotate-90-ccw
+https://custom.sumo.app/?mode=dev&commands=image-rotate-180
 
-# paint-image-size
+# image-rotate-90
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-image-size
+https://custom.sumo.app/?mode=dev&commands=image-rotate-90
 
-# paint-image-undo
+# image-rotate-90-ccw
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-image-undo
+https://custom.sumo.app/?mode=dev&commands=image-rotate-90-ccw
 
-# paint-layer-add
+# image-size
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-add
+https://custom.sumo.app/?mode=dev&commands=image-size
 
-# paint-layer-add-color
+# image-undo
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-add-color
+https://custom.sumo.app/?mode=dev&commands=image-undo
 
-# paint-layer-add-mask
+# layer-add
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-add-mask
+https://custom.sumo.app/?mode=dev&commands=layer-add
 
-# paint-layer-blending-mode
+# layer-add-color
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-blending-mode
+https://custom.sumo.app/?mode=dev&commands=layer-add-color
 
-# paint-layer-brush-texture
+# layer-add-mask
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-brush-texture
+https://custom.sumo.app/?mode=dev&commands=layer-add-mask
 
-# paint-layer-brush-tip
+# layer-blending-mode
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-brush-tip
+https://custom.sumo.app/?mode=dev&commands=layer-blending-mode
 
-# paint-layer-center
+# layer-brush-texture
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-center
+https://custom.sumo.app/?mode=dev&commands=layer-brush-texture
 
-# paint-layer-clear
+# layer-brush-tip
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-clear
+https://custom.sumo.app/?mode=dev&commands=layer-brush-tip
 
-# paint-layer-copy
+# layer-center
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-copy
+https://custom.sumo.app/?mode=dev&commands=layer-center
 
-# paint-layer-copy-selection
+# layer-clear
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-copy-selection
+https://custom.sumo.app/?mode=dev&commands=layer-clear
 
-# paint-layer-cut
+# layer-copy
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-cut
+https://custom.sumo.app/?mode=dev&commands=layer-copy
 
-# paint-layer-delete
+# layer-copy-selection
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-delete
+https://custom.sumo.app/?mode=dev&commands=layer-copy-selection
 
-# paint-layer-duplicate
+# layer-cut
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-duplicate
+https://custom.sumo.app/?mode=dev&commands=layer-cut
 
-# paint-layer-export
+# layer-delete
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-export
+https://custom.sumo.app/?mode=dev&commands=layer-delete
 
-# paint-layer-export-all
+# layer-duplicate
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-export-all
+https://custom.sumo.app/?mode=dev&commands=layer-duplicate
 
-# paint-layer-flip-horizontal
+# layer-export
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-flip-horizontal
+https://custom.sumo.app/?mode=dev&commands=layer-export
 
-# paint-layer-flip-vertical
+# layer-export-all
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-flip-vertical
+https://custom.sumo.app/?mode=dev&commands=layer-export-all
 
-# paint-layer-hide
+# layer-flip-horizontal
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-hide
+https://custom.sumo.app/?mode=dev&commands=layer-flip-horizontal
 
-# paint-layer-import
+# layer-flip-vertical
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-import
+https://custom.sumo.app/?mode=dev&commands=layer-flip-vertical
 
-# paint-layer-import-mask
+# layer-hide
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-import-mask
+https://custom.sumo.app/?mode=dev&commands=layer-hide
 
-# paint-layer-import-url
+# layer-import
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-import-url
+https://custom.sumo.app/?mode=dev&commands=layer-import
 
-# paint-layer-invert-colors
+# layer-import-mask
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-invert-colors
+https://custom.sumo.app/?mode=dev&commands=layer-import-mask
 
-# paint-layer-lock
+# layer-import-url
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-lock
+https://custom.sumo.app/?mode=dev&commands=layer-import-url
 
-# paint-layer-merge-down
+# layer-invert-colors
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-merge-down
+https://custom.sumo.app/?mode=dev&commands=layer-invert-colors
 
-# paint-layer-paste
+# layer-lock
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-paste
+https://custom.sumo.app/?mode=dev&commands=layer-lock
 
-# paint-layer-rotate-180
+# layer-merge-down
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-rotate-180
+https://custom.sumo.app/?mode=dev&commands=layer-merge-down
 
-# paint-layer-rotate-90
+# layer-paste
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-rotate-90
+https://custom.sumo.app/?mode=dev&commands=layer-paste
 
-# paint-layer-rotate-90-ccw
+# layer-rotate-180
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-rotate-90-ccw
+https://custom.sumo.app/?mode=dev&commands=layer-rotate-180
 
-# paint-layer-scale-to-cover
+# layer-rotate-90
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-scale-to-cover
+https://custom.sumo.app/?mode=dev&commands=layer-rotate-90
 
-# paint-layer-scale-to-fit
+# layer-rotate-90-ccw
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-scale-to-fit
+https://custom.sumo.app/?mode=dev&commands=layer-rotate-90-ccw
 
-# paint-layer-select
+# layer-scale-to-cover
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-select
+https://custom.sumo.app/?mode=dev&commands=layer-scale-to-cover
 
-# paint-layer-show
+# layer-scale-to-fit
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-show
+https://custom.sumo.app/?mode=dev&commands=layer-scale-to-fit
 
-# paint-layer-toggle
+# layer-select
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-toggle
+https://custom.sumo.app/?mode=dev&commands=layer-select
 
-# paint-layer-toggle-lock
+# layer-show
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-toggle-lock
+https://custom.sumo.app/?mode=dev&commands=layer-show
 
-# paint-layer-unlock
+# layer-toggle
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-layer-unlock
+https://custom.sumo.app/?mode=dev&commands=layer-toggle
 
-# paint-lens-burn
+# layer-toggle-lock
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-lens-burn
+https://custom.sumo.app/?mode=dev&commands=layer-toggle-lock
 
-# paint-lens-clarity
+# layer-unlock
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-lens-clarity
+https://custom.sumo.app/?mode=dev&commands=layer-unlock
 
-# paint-lens-clear
+# lens-burn
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-lens-clear
+https://custom.sumo.app/?mode=dev&commands=lens-burn
 
-# paint-lens-cmyk-halftone
+# lens-clarity
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-lens-cmyk-halftone
+https://custom.sumo.app/?mode=dev&commands=lens-clarity
 
-# paint-lens-difference-of-gaussian
+# lens-clear
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-lens-difference-of-gaussian
+https://custom.sumo.app/?mode=dev&commands=lens-clear
 
-# paint-lens-directional-blur
+# lens-cmyk-halftone
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-lens-directional-blur
+https://custom.sumo.app/?mode=dev&commands=lens-cmyk-halftone
 
-# paint-lens-displace
+# lens-difference-of-gaussian
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-lens-displace
+https://custom.sumo.app/?mode=dev&commands=lens-difference-of-gaussian
 
-# paint-lens-hexallate
+# lens-directional-blur
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-lens-hexallate
+https://custom.sumo.app/?mode=dev&commands=lens-directional-blur
 
-# paint-lens-kaleidoscope
+# lens-displace
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-lens-kaleidoscope
+https://custom.sumo.app/?mode=dev&commands=lens-displace
 
-# paint-lens-pixelate
+# lens-hexallate
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-lens-pixelate
+https://custom.sumo.app/?mode=dev&commands=lens-hexallate
 
-# paint-lens-spin-blur
+# lens-kaleidoscope
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-lens-spin-blur
+https://custom.sumo.app/?mode=dev&commands=lens-kaleidoscope
 
-# paint-modal-about
+# lens-pixelate
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-modal-about
+https://custom.sumo.app/?mode=dev&commands=lens-pixelate
 
-# paint-modal-adjust-colors
+# lens-spin-blur
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-modal-adjust-colors
+https://custom.sumo.app/?mode=dev&commands=lens-spin-blur
 
-# paint-modal-ai-images-browser
+# modal-about
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-modal-ai-images-browser
+https://custom.sumo.app/?mode=dev&commands=modal-about
 
-# paint-modal-analyze-colors
+# modal-adjust-colors
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-modal-analyze-colors
+https://custom.sumo.app/?mode=dev&commands=modal-adjust-colors
 
-# paint-modal-canvas-size
+# modal-ai-images-browser
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-modal-canvas-size
+https://custom.sumo.app/?mode=dev&commands=modal-ai-images-browser
 
-# paint-modal-convert-to-coloring
+# modal-analyze-colors
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-modal-convert-to-coloring
+https://custom.sumo.app/?mode=dev&commands=modal-analyze-colors
 
-# paint-modal-image-size
+# modal-canvas-size
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-modal-image-size
+https://custom.sumo.app/?mode=dev&commands=modal-canvas-size
 
-# paint-modal-import-coloring
+# modal-convert-to-coloring
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-modal-import-coloring
+https://custom.sumo.app/?mode=dev&commands=modal-convert-to-coloring
 
-# paint-modal-import-object
+# modal-image-size
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-modal-import-object
+https://custom.sumo.app/?mode=dev&commands=modal-image-size
 
-# paint-modal-lenses
+# modal-import-coloring
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-modal-lenses
+https://custom.sumo.app/?mode=dev&commands=modal-import-coloring
 
-# paint-modal-login
+# modal-import-object
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-modal-login
+https://custom.sumo.app/?mode=dev&commands=modal-import-object
 
-# paint-modal-new
+# modal-lenses
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-modal-new
+https://custom.sumo.app/?mode=dev&commands=modal-lenses
 
-# paint-modal-new-coloring
+# modal-login
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-modal-new-coloring
+https://custom.sumo.app/?mode=dev&commands=modal-login
 
-# paint-modal-object-browser
+# modal-new
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-modal-object-browser
+https://custom.sumo.app/?mode=dev&commands=modal-new
 
-# paint-modal-open-from-cloud
+# modal-new-coloring
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-modal-open-from-cloud
+https://custom.sumo.app/?mode=dev&commands=modal-new-coloring
 
-# paint-modal-open-from-device
+# modal-object-browser
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-modal-open-from-device
+https://custom.sumo.app/?mode=dev&commands=modal-object-browser
 
-# paint-modal-open-from-url
+# modal-open-from-cloud
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-modal-open-from-url
+https://custom.sumo.app/?mode=dev&commands=modal-open-from-cloud
 
-# paint-modal-save-to-cloud
+# modal-open-from-device
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-modal-save-to-cloud
+https://custom.sumo.app/?mode=dev&commands=modal-open-from-device
 
-# paint-modal-save-to-device
+# modal-open-from-url
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-modal-save-to-device
+https://custom.sumo.app/?mode=dev&commands=modal-open-from-url
 
-# paint-modal-share
+# modal-save-to-cloud
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-modal-share
+https://custom.sumo.app/?mode=dev&commands=modal-save-to-cloud
 
-# paint-modal-two-factor-auth
+# modal-save-to-device
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-modal-two-factor-auth
+https://custom.sumo.app/?mode=dev&commands=modal-save-to-device
 
-# paint-object-mesh
+# modal-share
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-object-mesh
+https://custom.sumo.app/?mode=dev&commands=modal-share
 
-# paint-panel-info
+# modal-two-factor-auth
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-panel-info
+https://custom.sumo.app/?mode=dev&commands=modal-two-factor-auth
 
-# paint-panel-layers
+# object-mesh
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-panel-layers
+https://custom.sumo.app/?mode=dev&commands=object-mesh
 
-# paint-panel-user
+# panel-info
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-panel-user
+https://custom.sumo.app/?mode=dev&commands=panel-info
 
-# paint-select-all
+# panel-layers
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-select-all
+https://custom.sumo.app/?mode=dev&commands=panel-layers
 
-# paint-select-alpha
+# panel-user
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-select-alpha
+https://custom.sumo.app/?mode=dev&commands=panel-user
 
-# paint-select-area
+# select-all
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-select-area
+https://custom.sumo.app/?mode=dev&commands=select-all
 
-# paint-select-deselect
+# select-alpha
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-select-deselect
+https://custom.sumo.app/?mode=dev&commands=select-alpha
 
-# paint-select-duplicate
+# select-area
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-select-duplicate
+https://custom.sumo.app/?mode=dev&commands=select-area
 
-# paint-select-erase
+# select-deselect
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-select-erase
+https://custom.sumo.app/?mode=dev&commands=select-deselect
 
-# paint-select-invert
+# select-duplicate
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-select-invert
+https://custom.sumo.app/?mode=dev&commands=select-duplicate
 
-# paint-select-magic-fill
+# select-erase
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-select-magic-fill
+https://custom.sumo.app/?mode=dev&commands=select-erase
 
-# paint-shape-bring-to-front
+# select-invert
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-shape-bring-to-front
+https://custom.sumo.app/?mode=dev&commands=select-invert
 
-# paint-shape-delete
+# select-magic-fill
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-shape-delete
+https://custom.sumo.app/?mode=dev&commands=select-magic-fill
 
-# paint-shape-send-to-back
+# shape-bring-to-front
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-shape-send-to-back
+https://custom.sumo.app/?mode=dev&commands=shape-bring-to-front
 
-# paint-text-add
+# shape-delete
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-text-add
+https://custom.sumo.app/?mode=dev&commands=shape-delete
 
-# paint-text-align-bottom
+# shape-send-to-back
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-text-align-bottom
+https://custom.sumo.app/?mode=dev&commands=shape-send-to-back
 
-# paint-text-align-center
+# text-add
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-text-align-center
+https://custom.sumo.app/?mode=dev&commands=text-add
 
-# paint-text-align-left
+# text-align-bottom
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-text-align-left
+https://custom.sumo.app/?mode=dev&commands=text-align-bottom
 
-# paint-text-align-middle
+# text-align-center
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-text-align-middle
+https://custom.sumo.app/?mode=dev&commands=text-align-center
 
-# paint-text-align-right
+# text-align-left
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-text-align-right
+https://custom.sumo.app/?mode=dev&commands=text-align-left
 
-# paint-text-align-top
+# text-align-middle
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-text-align-top
+https://custom.sumo.app/?mode=dev&commands=text-align-middle
 
-# paint-tool-adjustmentbrush
+# text-align-right
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-tool-adjustmentbrush
+https://custom.sumo.app/?mode=dev&commands=text-align-right
 
-# paint-tool-ai
+# text-align-top
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-tool-ai
+https://custom.sumo.app/?mode=dev&commands=text-align-top
 
-# paint-tool-ai-pro
+# tool-adjustmentbrush
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-tool-ai-pro
+https://custom.sumo.app/?mode=dev&commands=tool-adjustmentbrush
 
-# paint-tool-brush
+# tool-ai
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-tool-brush
+https://custom.sumo.app/?mode=dev&commands=tool-ai
 
-# paint-tool-brush-pro
+# tool-ai-pro
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-tool-brush-pro
+https://custom.sumo.app/?mode=dev&commands=tool-ai-pro
 
-# paint-tool-crop
+# tool-brush
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-tool-crop
+https://custom.sumo.app/?mode=dev&commands=tool-brush
 
-# paint-tool-dashedline
+# tool-brush-pro
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-tool-dashedline
+https://custom.sumo.app/?mode=dev&commands=tool-brush-pro
 
-# paint-tool-ellipsoid
+# tool-crop
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-tool-ellipsoid
+https://custom.sumo.app/?mode=dev&commands=tool-crop
 
-# paint-tool-eraser
+# tool-dashedline
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-tool-eraser
+https://custom.sumo.app/?mode=dev&commands=tool-dashedline
 
-# paint-tool-eyedropper
+# tool-ellipsoid
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-tool-eyedropper
+https://custom.sumo.app/?mode=dev&commands=tool-ellipsoid
 
-# paint-tool-gradient
+# tool-eraser
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-tool-gradient
+https://custom.sumo.app/?mode=dev&commands=tool-eraser
 
-# paint-tool-gradient-pro
+# tool-eyedropper
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-tool-gradient-pro
+https://custom.sumo.app/?mode=dev&commands=tool-eyedropper
 
-# paint-tool-move
+# tool-gradient
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-tool-move
+https://custom.sumo.app/?mode=dev&commands=tool-gradient
 
-# paint-tool-move-pro
+# tool-gradient-pro
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-tool-move-pro
+https://custom.sumo.app/?mode=dev&commands=tool-gradient-pro
 
-# paint-tool-paintbucket
+# tool-move
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-tool-paintbucket
+https://custom.sumo.app/?mode=dev&commands=tool-move
 
-# paint-tool-polygon
+# tool-move-pro
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-tool-polygon
+https://custom.sumo.app/?mode=dev&commands=tool-move-pro
 
-# paint-tool-rectangle
+# tool-paintbucket
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-tool-rectangle
+https://custom.sumo.app/?mode=dev&commands=tool-paintbucket
 
-# paint-tool-select
+# tool-polygon
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-tool-select
+https://custom.sumo.app/?mode=dev&commands=tool-polygon
 
-# paint-tool-select-pro
+# tool-rectangle
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-tool-select-pro
+https://custom.sumo.app/?mode=dev&commands=tool-rectangle
 
-# paint-tool-smudge
+# tool-select
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-tool-smudge
+https://custom.sumo.app/?mode=dev&commands=tool-select
 
-# paint-tool-star
+# tool-select-pro
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-tool-star
+https://custom.sumo.app/?mode=dev&commands=tool-select-pro
 
-# paint-tool-text
+# tool-smudge
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-tool-text
+https://custom.sumo.app/?mode=dev&commands=tool-smudge
 
-# paint-tool-text-pro
+# tool-star
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=paint-tool-text-pro
+https://custom.sumo.app/?mode=dev&commands=tool-star
+
+# tool-text
+
+Description coming soon...
+
+https://custom.sumo.app/?mode=dev&commands=tool-text
+
+# tool-text-pro
+
+Description coming soon...
+
+https://custom.sumo.app/?mode=dev&commands=tool-text-pro
