@@ -778,6 +778,12 @@ Description coming soon...
 
 https://custom.sumo.app/?mode=dev&commands=paint-modal-about
 
+# paint-modal-adjust-colors
+
+Description coming soon...
+
+https://custom.sumo.app/?mode=dev&commands=paint-modal-adjust-colors
+
 # paint-modal-ai-images-browser
 
 Description coming soon...
