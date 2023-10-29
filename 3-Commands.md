@@ -364,6 +364,12 @@ Description coming soon...
 
 https://custom.sumo.app/?mode=dev&commands=paint-file-open-object
 
+# paint-file-open-pricing
+
+Description coming soon...
+
+https://custom.sumo.app/?mode=dev&commands=paint-file-open-pricing
+
 # paint-file-open-url
 
 Description coming soon...
