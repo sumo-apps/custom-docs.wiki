@@ -1078,23 +1078,23 @@ Description coming soon...
 
 https://custom.sumo.app/?mode=dev&commands=tool-ai
 
-# tool-ai-pro
-
-Description coming soon...
-
-https://custom.sumo.app/?mode=dev&commands=tool-ai-pro
-
 # tool-brush
 
 Description coming soon...
 
 https://custom.sumo.app/?mode=dev&commands=tool-brush
 
-# tool-brush-pro
+# tool-circle
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=tool-brush-pro
+https://custom.sumo.app/?mode=dev&commands=tool-circle
+
+# tool-color
+
+Description coming soon...
+
+https://custom.sumo.app/?mode=dev&commands=tool-color
 
 # tool-crop
 
@@ -1132,23 +1132,17 @@ Description coming soon...
 
 https://custom.sumo.app/?mode=dev&commands=tool-gradient
 
-# tool-gradient-pro
+# tool-lasso
 
 Description coming soon...
 
-https://custom.sumo.app/?mode=dev&commands=tool-gradient-pro
+https://custom.sumo.app/?mode=dev&commands=tool-lasso
 
 # tool-move
 
 Description coming soon...
 
 https://custom.sumo.app/?mode=dev&commands=tool-move
-
-# tool-move-pro
-
-Description coming soon...
-
-https://custom.sumo.app/?mode=dev&commands=tool-move-pro
 
 # tool-paintbucket
 
@@ -1168,17 +1162,17 @@ Description coming soon...
 
 https://custom.sumo.app/?mode=dev&commands=tool-rectangle
 
+# tool-secondary
+
+Description coming soon...
+
+https://custom.sumo.app/?mode=dev&commands=tool-secondary
+
 # tool-select
 
 Description coming soon...
 
 https://custom.sumo.app/?mode=dev&commands=tool-select
-
-# tool-select-pro
-
-Description coming soon...
-
-https://custom.sumo.app/?mode=dev&commands=tool-select-pro
 
 # tool-smudge
 
@@ -1197,9 +1191,3 @@ https://custom.sumo.app/?mode=dev&commands=tool-star
 Description coming soon...
 
 https://custom.sumo.app/?mode=dev&commands=tool-text
-
-# tool-text-pro
-
-Description coming soon...
-
-https://custom.sumo.app/?mode=dev&commands=tool-text-pro
