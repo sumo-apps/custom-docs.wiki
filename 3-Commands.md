@@ -388,6 +388,12 @@ Description coming soon...
 
 https://custom.sumo.app/?mode=dev&commands=file-open-url
 
+# file-open-work
+
+Description coming soon...
+
+https://custom.sumo.app/?mode=dev&commands=file-open-work
+
 # file-open-work-page
 
 Description coming soon...
