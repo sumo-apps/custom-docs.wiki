@@ -178,6 +178,12 @@ Description coming soon...
 
 https://custom.sumo.app/?mode=dev&commands=app-view-toggle
 
+# app-reset-user-data
+
+Removes all user saved gradients, color swatches and shortcut buttons on cloud
+
+https://custom.sumo.app/?mode=dev&commands=app-reset-user-data
+
 # brush-angle-random
 
 Description coming soon...
