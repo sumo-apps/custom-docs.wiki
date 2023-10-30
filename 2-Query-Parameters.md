@@ -2,23 +2,19 @@ Query parameters allow you to initialize the application with your own settings.
 
 Using query parameters is very easy. You will just add the options for the url using question mark (?) and following the parameters and values you want to use separated with equal sign (=). You can combine different parameters, separating them with ampersand symbol (&).
 
-If you want to open the default tool with HD sized (1920x1080 pixels) image with a transparent background, use:
+If you want to open the default tool with HD sized (1920x1080 pixels) image with a transparent background, use width height and bg parameters.
 
-https://custom.sumo.app/?width=1920&height=1080&bg=00000000
+Example: https://custom.sumo.app/?width=1920&height=1080&bg=00000000
 
 ![Using query parameters](https://cdn.sumo.app/images/custom/query-parameters.png)
 
-# apikey
-
-The easiest way to use query parameters is to create your own API key. The Wysiwyg-editor will be launched later in 2023, but you can deliver your default query parameters [to us via email](mailto:partners@sumo.app) and we will create the API key for you.
-
-`https://custom.sumo.app/?apikey=your-api-key-here`
-
 # app
 
-You can change the tool set with the app parameter. Defaulting “paint”.
+The easiest way to get started is to create your own Sumo app and use our wysiwyg (what you see is what you get) editor to pick the parameters. You can create as many Sumo apps you want and you will get an unique id for all the apps.
 
-`https://custom.sumo.app/?mode=dev&app=paint`
+Then, just use your app id to load all the query parameters and other settings directly from the cloud.
+
+Example: https://custom.sumo.app/?app=kuusamo
 
 # assist
 
@@ -30,7 +26,9 @@ Example: https://custom.sumo.app/?assist=spinner;gravity
 
 # backup
 
-Application takes a backup after 3 seconds when there are no actions from the user. Backup defaults to true, so you can disable it by setting it to false.
+Application takes a backup after 3 seconds when there are no actions from the user.
+
+Backup defaults to true, so you can disable it by setting it to false.
 
 Example: https://custom.sumo.app/?mode=dev&backup=false
 
@@ -38,7 +36,9 @@ Example: https://custom.sumo.app/?mode=dev&backup=false
 
 Use beta=true for accessing all the latest features that are available for testing.
 
-Don’t use beta=true for production, we might test new features that are not tested properly. [Contact us](mailto:partners@sumo.app) for new feature ideas. 
+Don’t use beta=true for production, we might test new features that are not tested properly.
+
+[Contact us](mailto:partners@sumo.app) for new feature ideas. 
 
 Example: https://custom.sumo.app/?mode=dev&beta=true
 
