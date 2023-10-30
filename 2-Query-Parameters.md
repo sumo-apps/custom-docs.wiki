@@ -2,9 +2,11 @@ Query parameters allow you to initialize the application with your own settings.
 
 Using query parameters is very easy. You will just add the options for the url using question mark (?) and following the parameters and values you want to use separated with equal sign (=). You can combine different parameters, separating them with ampersand symbol (&).
 
-If you want to open the paint with a small (480x360px) image with a red background, use:
+If you want to open the default tool with HD sized (1920x1080 pixels) image with a transparent background, use:
 
-`https://custom.sumo.app/?width=480&height=360&bg=ff0000` [open](https://custom.sumo.app/?width=480&height=360&bg=ff0000)
+https://custom.sumo.app/?width=1920&height=1080&bg=00000000
+
+![Using query parameters](https://cdn.sumo.app/images/custom/query-parameters.png)
 
 # apikey
 
