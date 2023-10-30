@@ -1,6 +1,6 @@
-Query parameters allow you to initialize the application with your own settings. You can change how the app looks, which tools are available and much more.
+Query parameters allow you to initialize the application with your own settings. You can change how the app looks, which tools are available, what are the default values, change the image parameters and much more.
 
-Using query parameters is very easy. You will just add the options for the url using question mark (?) and following the parameters you want to use. You can combine different parameters, separating them with and symbol (&).
+Using query parameters is very easy. You will just add the options for the url using question mark (?) and following the parameters and values you want to use separated with equal sign (=). You can combine different parameters, separating them with ampersand symbol (&).
 
 If you want to open the paint with a small (480x360px) image with a red background, use:
 
