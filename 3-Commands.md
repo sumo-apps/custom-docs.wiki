@@ -142,7 +142,7 @@ Description coming soon...
 
 https://custom.sumo.app/?mode=dev&commands=api-save
 
-# app-alert : message
+# app-alert : text
 
 Show alert message. Supports language strings.
 
@@ -178,9 +178,9 @@ Description coming soon...
 
 https://custom.sumo.app/?mode=dev&commands=app-shortcut
 
-# app-style : element-parameter-value
+# app-style : text
 
-Update style for app element.
+Update style for app element. Value should be in following format: element-parameter-value.
 
 Example: https://custom.sumo.app/?mode=dev&commands=app-style:menu-background-red
 
