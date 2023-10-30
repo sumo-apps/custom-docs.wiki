@@ -142,6 +142,12 @@ Description coming soon...
 
 https://custom.sumo.app/?mode=dev&commands=api-save
 
+# app-alert : message
+
+Show alert message. Supports language strings.
+
+Example: https://custom.sumo.app/?mode=dev&commands=app-alert:login_first
+
 # app-install
 
 Description coming soon...
@@ -171,6 +177,12 @@ https://custom.sumo.app/?mode=dev&commands=app-reset
 Description coming soon...
 
 https://custom.sumo.app/?mode=dev&commands=app-shortcut
+
+# app-style : element-parameter-value
+
+Update style for app element.
+
+Example: https://custom.sumo.app/?mode=dev&commands=app-style:menu-background-red
 
 # app-view-toggle
 
