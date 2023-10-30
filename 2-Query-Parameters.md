@@ -281,6 +281,12 @@ Snapshot version of the work (coming soon). See [work](https://docs.google.com/d
 
 Example: https://custom.sumo.app/?work=sumo-cup&snapshot=0
 
+# style
+
+Custom styles for app elements.
+
+Example: https://custom.sumo.app/?style=menu:background:red;document-name-input:display:none
+
 # target
 
 Target url where the API save will send the saved image. This is a required field for activating the API save. The Share button will turn into a “Save” button and it will trigger the API save when pressed. Possible values: [absolute url] or “parent”.
