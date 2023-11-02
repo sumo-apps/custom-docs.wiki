@@ -1,3 +1,77 @@
 # Examples
 
-<a href="https://sumo.app" style="color:white" target="_blank">sumo.app</a>
+Use these examples to get started.
+
+## Basic setup for commands and messages
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+	<meta charset="utf-8" />
+	<title>Sumo Custom Example</title>
+	<meta name="description" content="Example how to use Sumo Custom" />
+	<link rel="icon" type="image/png" href="https://cdn.sumo.app/images/icon.png"/>
+	<!--<script src="https://cdn.sumopaint.com/assets/postmessage.js"></script>-->
+
+	<style>
+		* { margin:0; padding:0; border:0; }
+		button { padding: 5px; margin: 5px; }
+		#header { display:flex; align-items:center; margin:5px; }
+		#custom { position: absolute; top: 45px; bottom:0px; left:0px; right:0px; }
+		#sumo { width:100%; height:100%; }
+	</style>
+
+</head>
+
+<body>
+
+<div id="header">
+	<img src="https://cdn.sumo.app/images/icon.png" width="30">
+	<button onclick="command('layer-add')">Add Layer</button>
+	<button onclick="command('panel-layers')">Show Layers</button>
+	<button onclick="command('tool-gradient')">Gradient Tool</button>
+	<button onclick="command('image-canvas:1024:512')">Resize Canvas</button>
+	<button onclick="command('app-style:apisave:background:black')">Style Save button</button>
+</div>
+
+<div id="custom">
+	<iframe id="sumo" src="https://custom.sumo.app?target=parent&mode=dev"></iframe>
+</div>
+
+<script>
+
+	// next 20 lines can be removed if you don't use messages, only commands
+	// you can also remove the next 12 lines if you uncomment script tag above
+
+	// add event listener for listening messages from sumo custom
+	if(window.addEventListener) window.addEventListener("message", onMessage, false);
+	else if (window.attachEvent) window.attachEvent("onmessage", onMessage);
+
+	// message receiver for sumo custom, will pass it to message function
+	function onMessage(e) {
+		if (typeof(window[e.data.f]) == "function") {
+			if(e.data.d) window[e.data.f].call(null, e.data.m, e.data.d);
+			else window[e.data.f].call(null, e.data.m);
+		}
+	}
+
+	// get messages from sumo
+	function message(m,d={}) {
+		if(m==='app-ready') console.log('Sumo Custom is ready')
+		else console.log(m,d);
+	}
+
+	// send commands to sumo
+	function command(c) {
+		document.getElementById('sumo').contentWindow.postMessage({'command': c }, "*");
+	}
+
+</script>
+
+</body>
+
+</html>
+```
