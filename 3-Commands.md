@@ -6,9 +6,11 @@ Using commands is very simple. Take a look for [this example](https://cdn.sumo.a
 
 Basically, you just send the command to custom to perform actions:
 
-`// sending commands to sumo (iframe)`
-`sumo = document.getElementById('sumo');`
-`sumo.contentWindow.postMessage({'command': 'command-to-send:optional-value' }, "*");`
+```javascript
+// sending commands to sumo (iframe)
+sumo = document.getElementById('sumo')
+sumo.contentWindow.postMessage({'command': 'command-to-send:optional-value' }, "*")
+```
 
 # Adjustments
 
@@ -26,130 +28,136 @@ Update brightness value of color adjustments. Possible values from -1 to 1.
 
 http://localhost:3000/?mode=dev&commands=modal-adjust-colors;adjustment-brightness:0.5
 
-# adjustment-contrast
+## adjustment-contrast
 
 Update contrast value of color adjustments. Possible values from -1 to 1.
 
 http://localhost:3000/?mode=dev&commands=modal-adjust-colors;adjustment-contrast:0.5
 
-# adjustment-exposure
+## adjustment-exposure
 
 Update exposure value of color adjustments. Possible values from -1 to 1.
 
 http://localhost:3000/?mode=dev&commands=modal-adjust-colors;adjustment-exposure:0.5
 
-# adjustment-g
+## adjustment-g
 
 Update magenta-green value of color adjustments. Possible values from -1 to 1.
 
 http://localhost:3000/?mode=dev&commands=modal-adjust-colors;adjustment-g:0.5
 
-# adjustment-hue
+## adjustment-hue
 
 Update hue value of color adjustments. Possible values from -1 to 1.
 
 http://localhost:3000/?mode=dev&commands=modal-adjust-colors;adjustment-hue:0.5
 
-# adjustment-r
+## adjustment-r
 
 Update cyan-red value of color adjustments. Possible values from -1 to 1.
 
 http://localhost:3000/?mode=dev&commands=modal-adjust-colors;adjustment-r:0.5
 
-# adjustment-saturation
+## adjustment-saturation
 
 Update saturation value of color adjustments. Possible values from -1 to 1.
 
 http://localhost:3000/?mode=dev&commands=modal-adjust-colors;adjustment-saturation:0.5
 
-# adjustment-temperature
+## adjustment-temperature
 
 Update temperature value of color adjustments. Possible values from -1 to 1.
 
 http://localhost:3000/?mode=dev&commands=modal-adjust-colors;adjustment-temperature:0.5
 
-# adjustment-tint
+## adjustment-tint
 
 Update tint value of color adjustments. Possible values from -1 to 1.
 
 http://localhost:3000/?mode=dev&commands=modal-adjust-colors;adjustment-tint:0.5
 
-# adjustment-vibrance
+## adjustment-vibrance
 
 Update vibrance value of color adjustments. Possible values from -1 to 1.
 
 http://localhost:3000/?mode=dev&commands=modal-adjust-colors;adjustment-vibrance:0.5
 
-# ai-create
+# AI
+
+Commands for AI features.
+
+## ai-create
 
 Open AI tool with create mode. Optional parameter prompt.
 
 http://localhost:3000/?mode=dev&commands=ai-create
 http://localhost:3000/?mode=dev&commands=ai-create:lion
 
-# ai-fix-face
+## ai-fix-face
 
 Perform AI fix face command.
 
 http://localhost:3000/?mode=dev&commands=ai-fix-face
 
-# ai-generate
+## ai-generate
 
 Generate AI image based on the mode and prompt.
 
 http://localhost:3000/?mode=dev&commands=ai-generate
 
-# ai-instruct
+## ai-instruct
 
 Open AI tool with instruct mode. Optional parameter prompt.
 
 http://localhost:3000/?mode=dev&commands=ai-instruct
 http://localhost:3000/?mode=dev&commands=ai-instruct:rabbit
 
-# ai-prompt
+## ai-prompt
 
 Change the AI prompt.
 
 http://localhost:3000/?mode=dev&commands=ai-prompt:dog
 
-# ai-prompt-negative
+## ai-prompt-negative
 
 Change the negative prompt.
 
 http://localhost:3000/?mode=dev&commands=ai-prompt-negative:cat
 
-# ai-prompt-randomize
+## ai-prompt-randomize
 
 Randomize new prompt and negative prompt.
 
 http://localhost:3000/?mode=dev&commands=ai-prompt-randomize
 
-# ai-reimagine
+## ai-reimagine
 
 Open AI tool with reimagine mode. Optional parameter prompt.
 
 http://localhost:3000/?mode=dev&commands=ai-reimagine
 http://localhost:3000/?mode=dev&commands=ai-reimagine:mouse
 
-# ai-remove-background
+## ai-remove-background
 
 Perform AI remove background command.
 
 http://localhost:3000/?mode=dev&commands=ai-remove-background
 
-# ai-scale-and-enhance
+## ai-scale-and-enhance
 
 Perform AI scale and enhance command.
 
 http://localhost:3000/?mode=dev&commands=ai-scale-and-enhance
 
-# ai-scale-up
+## ai-scale-up
 
 Perform AI scale up command.
 
 http://localhost:3000/?mode=dev&commands=ai-scale-up
 
-# api-save
+# API
+
+## api-save
 
 Perform API save command.
 
