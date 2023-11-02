@@ -9,7 +9,7 @@ Basically, you just send the command to custom to perform actions:
 ```javascript
 // sending commands to sumo (iframe)
 sumo = document.getElementById('sumo')
-sumo.contentWindow.postMessage({'command': 'command-to-send:optional-value' }, "*")
+sumo.contentWindow.postMessage({ 'command': 'command-to-send:optional-value' }, '*')
 ```
 
 # Adjustments
