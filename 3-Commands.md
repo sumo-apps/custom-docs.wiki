@@ -670,6 +670,12 @@ Description coming soon...
 
 https://custom.sumo.app/?mode=dev&commands=layer-flip-vertical
 
+# layer-generate
+
+Generate layers based on layer data.
+
+https://custom.sumo.app/?mode=dev&commands=layer-generate
+
 # layer-hide
 
 Description coming soon...
@@ -711,6 +717,18 @@ https://custom.sumo.app/?mode=dev&commands=layer-lock
 Description coming soon...
 
 https://custom.sumo.app/?mode=dev&commands=layer-merge-down
+
+# layer-name
+
+Update the name of the current layer.
+
+https://custom.sumo.app/?mode=dev&commands=layer-name:test
+
+# layer-move
+
+Move layer to new index.
+
+https://custom.sumo.app/?mode=dev&commands=layer-move:0:2 (move layer from index 0 to index 2)
 
 # layer-paste
 
@@ -976,6 +994,13 @@ Description coming soon...
 
 https://custom.sumo.app/?mode=dev&commands=object-mesh
 
+# panel-close
+
+Close panels or individual panel.
+
+https://custom.sumo.app/?mode=dev&commands=panel-close (close all panels)
+https://custom.sumo.app/?mode=dev&commands=panel-close:layers (close only layers panel)
+
 # panel-info
 
 Description coming soon...
@@ -1062,9 +1087,9 @@ https://custom.sumo.app/?mode=dev&commands=shape-send-to-back
 
 # text-add
 
-Description coming soon...
+Add new text element.
 
-https://custom.sumo.app/?mode=dev&commands=text-add
+https://custom.sumo.app/?mode=dev&commands=text-add:test
 
 # text-align-bottom
 
