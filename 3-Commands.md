@@ -12,69 +12,69 @@ Basically, you just send the command to custom to perform actions:
 
 # adjustment-b
 
-Description coming soon...
+Update yellow-blue value of color adjustments. Possible values from -1 to 1.
 
-https://custom.sumo.app/?mode=dev&commands=adjustment-b
+https://custom.sumo.app/?mode=dev&commands=modal-adjust-colors;modaladjustment-b:0.5  
 
 # adjustment-brightness
 
-Description coming soon...
+Update brightness value of color adjustments. Possible values from -1 to 1.
 
-https://custom.sumo.app/?mode=dev&commands=adjustment-brightness
+https://custom.sumo.app/?mode=dev&commands=modal-adjust-colors;adjustment-brightness:0.5
 
 # adjustment-contrast
 
-Description coming soon...
+Update contrast value of color adjustments. Possible values from -1 to 1.
 
-https://custom.sumo.app/?mode=dev&commands=adjustment-contrast
+https://custom.sumo.app/?mode=dev&commands=modal-adjust-colors;adjustment-contrast:0.5
 
 # adjustment-exposure
 
-Description coming soon...
+Update exposure value of color adjustments. Possible values from -1 to 1.
 
-https://custom.sumo.app/?mode=dev&commands=adjustment-exposure
+https://custom.sumo.app/?mode=dev&commands=modal-adjust-colors;adjustment-exposure:0.5
 
 # adjustment-g
 
-Description coming soon...
+Update magenta-green value of color adjustments. Possible values from -1 to 1.
 
-https://custom.sumo.app/?mode=dev&commands=adjustment-g
+https://custom.sumo.app/?mode=dev&commands=modal-adjust-colors;adjustment-g:0.5
 
 # adjustment-hue
 
-Description coming soon...
+Update hue value of color adjustments. Possible values from -1 to 1.
 
-https://custom.sumo.app/?mode=dev&commands=adjustment-hue
+https://custom.sumo.app/?mode=dev&commands=modal-adjust-colors;adjustment-hue:0.5
 
 # adjustment-r
 
-Description coming soon...
+Update cyan-red value of color adjustments. Possible values from -1 to 1.
 
-https://custom.sumo.app/?mode=dev&commands=adjustment-r
+https://custom.sumo.app/?mode=dev&commands=modal-adjust-colors;adjustment-r:0.5
 
 # adjustment-saturation
 
-Description coming soon...
+Update saturation value of color adjustments. Possible values from -1 to 1.
 
-https://custom.sumo.app/?mode=dev&commands=adjustment-saturation
+https://custom.sumo.app/?mode=dev&commands=modal-adjust-colors;adjustment-saturation:0.5
 
 # adjustment-temperature
 
-Description coming soon...
+Update temperature value of color adjustments. Possible values from -1 to 1.
 
-https://custom.sumo.app/?mode=dev&commands=adjustment-temperature
+https://custom.sumo.app/?mode=dev&commands=modal-adjust-colors;adjustment-temperature:0.5
 
 # adjustment-tint
 
-Description coming soon...
+Update tint value of color adjustments. Possible values from -1 to 1.
 
-https://custom.sumo.app/?mode=dev&commands=adjustment-tint
+https://custom.sumo.app/?mode=dev&commands=modal-adjust-colors;adjustment-tint:0.5
 
 # adjustment-vibrance
 
-Description coming soon...
+Update vibrance value of color adjustments. Possible values from -1 to 1.
 
-https://custom.sumo.app/?mode=dev&commands=adjustment-vibrance
+https://custom.sumo.app/?mode=dev&commands=modal-adjust-colors;adjustment-vibrance:0.5
 
 # ai-create
 
