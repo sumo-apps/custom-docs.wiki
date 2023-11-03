@@ -32,19 +32,19 @@ Commands for adjusting the colors.
 
 Update yellow-blue value of color adjustments. Possible values from -1 to 1.
 
-`https://custom.sumo.app/?mode=dev&commands=modal-adjust-colors;adjustment-b:0.5  
+`https://custom.sumo.app/?mode=dev&commands=modal-adjust-colors;adjustment-b:0.5`
 
 ## adjustment-brightness
 
 Update brightness value of color adjustments. Possible values from -1 to 1.
 
-https://custom.sumo.app/?mode=dev&commands=modal-adjust-colors;adjustment-brightness:0.5
+``https://custom.sumo.app/?mode=dev&commands=modal-adjust-colors;adjustment-brightness:0.5``
 
 ## adjustment-contrast
 
 Update contrast value of color adjustments. Possible values from -1 to 1.
 
-https://custom.sumo.app/?mode=dev&commands=modal-adjust-colors;adjustment-contrast:0.5
+```https://custom.sumo.app/?mode=dev&commands=modal-adjust-colors;adjustment-contrast:0.5```
 
 ## adjustment-exposure
 
