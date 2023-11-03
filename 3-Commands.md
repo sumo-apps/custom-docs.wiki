@@ -174,6 +174,7 @@ Open AI tool with reimagine mode. Optional parameter prompt.
 
 `ai-reimagine`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=ai-reimagine)
+
 `ai-reimagine:mouse`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=ai-reimagine:mouse)
 
@@ -357,10 +358,10 @@ Enable or disable gravity drawing assist. Optional values true or false.
 
 ## brush-hue
 
-Description coming soon...
+Set brush hue value in degrees. Possible values from 0 to 360.
 
-`brush-hue`
-[dev](https://custom.dev.sumo.app/?mode=dev&commands=brush-hue)
+`brush-hue:100` (hue color 100 degrees)
+[dev](https://custom.dev.sumo.app/?mode=dev&commands=brush-color:ff0000;brush-hue:100)
 
 ## brush-ink-fade
 
