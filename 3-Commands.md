@@ -121,6 +121,7 @@ Open AI tool with create mode. Optional parameter prompt.
 
 `ai-create`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=ai-create)
+
 `ai-create:lion`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=ai-create:lion)
 
@@ -144,6 +145,7 @@ Open AI tool with instruct mode. Optional parameter prompt.
 
 `ai-instruct`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=ai-instruct)
+
 `ai-instruct:rabbit`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=ai-instruct:rabbit)
 
@@ -316,6 +318,7 @@ Open drawing assists. Optional parameter: "symmetry", "perspective", "gravity", 
 
 `brush-drawing-assist`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=brush-drawing-assist)
+
 `brush-drawing-assist:gravity`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=brush-drawing-assist:gravity)
 
@@ -353,6 +356,7 @@ Enable or disable gravity drawing assist. Optional values true or false.
 
 `brush-gravity`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=brush-gravity)
+
 `brush-gravity:false`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=brush-gravity:false)
 
@@ -365,17 +369,17 @@ Set brush hue value in degrees. Possible values from 0 to 360.
 
 ## brush-ink-fade
 
-Description coming soon...
+Set ink fade value for the brush. Possible values from 0 to 100.
 
-``
-[dev](https://custom.dev.sumo.app/?mode=dev&commands=brush-ink-fade)
+`brush-ink-fade:50`
+[dev](https://custom.dev.sumo.app/?mode=dev&commands=brush-ink-fade:50)
 
 ## brush-jitter
 
-Description coming soon...
+Set jitter value for the brush. Possible values from 0 to 30.
 
-``
-[dev](https://custom.dev.sumo.app/?mode=dev&commands=brush-jitter)
+`brush-jitter:20`
+[dev](https://custom.dev.sumo.app/?mode=dev&commands=brush-jitter:20)
 
 ## brush-light
 
@@ -1255,6 +1259,7 @@ Close panels or individual panel.
 
 `panel-close` (close all panels)
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=panel-close)
+
 `panel-close:layers` (close only layers panel)
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=panel-close:layers)
 
