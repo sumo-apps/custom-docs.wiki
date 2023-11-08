@@ -35,8 +35,8 @@ You can pass the data to your custom logic, here we receive the image data:
 
 ```javascript
 function message(message,data={}) {
-  if(message==='paint-ready') console.log('Sumo Custom is ready')
-  else if(message==='paint-api-save') saveImageToMyService(data)
+  if(message==='app-ready') console.log('Sumo Custom is ready')
+  else if(message==='api-data') saveImageToMyService(data)
 }
 ```
 
