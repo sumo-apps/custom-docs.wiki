@@ -1552,7 +1552,7 @@ Select brush tool. Optional value mode. Possible values "pro" or "none".
 
 ## tool-circle
 
-Select shape tool with circle shape. Optional value mode. Possible values "pro" or "none".
+Select shape tool with circle mode. Optional value mode. Possible values "pro" or "none".
 
 `tool-circle`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=tool-circle)
@@ -1565,7 +1565,7 @@ Select shape tool with circle shape. Optional value mode. Possible values "pro" 
 
 ## tool-color
 
-Select select tool with color mode. Optional value mode. Possible values "pro" or "none".
+Choose select tool with color mode. Optional value mode. Possible values "pro" or "none".
 
 `tool-color`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=tool-color)
@@ -1591,7 +1591,7 @@ Select crop tool. Optional value mode. Possible values "pro" or "none".
 
 ## tool-dashedline
 
-Select dashedline tool. Optional value mode. Possible values "pro" or "none".
+Select dashed line tool. Optional value mode. Possible values "pro" or "none".
 
 `tool-dashedline`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=tool-dashedline)
@@ -1604,7 +1604,7 @@ Select dashedline tool. Optional value mode. Possible values "pro" or "none".
 
 ## tool-ellipsoid
 
-Select select tool with ellipsoid mode. Optional value mode. Possible values "pro" or "none".
+Choose select tool with ellipsoid mode. Optional value mode. Possible values "pro" or "none".
 
 `tool-ellipsoid`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=tool-ellipsoid)
@@ -1656,7 +1656,7 @@ Select gradient tool. Optional value mode. Possible values "pro" or "none".
 
 ## tool-lasso
 
-Select select tool with lasso mode. Optional value mode. Possible values "pro" or "none".
+Choose select tool with lasso mode. Optional value mode. Possible values "pro" or "none".
 
 `tool-lasso`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=tool-lasso)
@@ -1682,7 +1682,7 @@ Select move tool. Optional value mode. Possible values "pro" or "none".
 
 ## tool-paintbucket
 
-Select paintbucket tool. Optional value mode. Possible values "pro" or "none".
+Select paint bucket tool. Optional value mode. Possible values "pro" or "none".
 
 `tool-paintbucket`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=tool-paintbucket)
@@ -1695,7 +1695,7 @@ Select paintbucket tool. Optional value mode. Possible values "pro" or "none".
 
 ## tool-polygon
 
-Select shape tool with polygon shape. Optional value mode. Possible values "pro" or "none".
+Select shape tool with polygon mode. Optional value mode. Possible values "pro" or "none".
 
 `tool-polygon`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=tool-polygon)
@@ -1708,7 +1708,7 @@ Select shape tool with polygon shape. Optional value mode. Possible values "pro"
 
 ## tool-rectangle
 
-Select shape tool with rectangle shape. Optional value mode. Possible values "pro" or "none".
+Select shape tool with rectangle mode. Optional value mode. Possible values "pro" or "none".
 
 `tool-rectangle`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=tool-rectangle)
@@ -1734,7 +1734,7 @@ Open secondary tool (if exists). Optional value mode. Possible values "pro" or "
 
 ## tool-select
 
-Select select tool. Optional value mode. Possible values "pro" or "none".
+Choose select tool. Optional value mode. Possible values "pro" or "none".
 
 `tool-select`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=tool-select)
@@ -1760,7 +1760,7 @@ Select smudge tool. Optional value mode. Possible values "pro" or "none".
 
 ## tool-star
 
-Select shape tool with star shape. Optional value mode. Possible values "pro" or "none".
+Select shape tool with star mode. Optional value mode. Possible values "pro" or "none".
 
 `tool-star`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=tool-star)
