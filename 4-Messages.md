@@ -370,11 +370,13 @@ function message(message,data={}) {
 
 ## Shape
 
+Messages from shapes.
+
 ```javascript
 {
-  'shape-bring-to-front': {} // 
-  'shape-delete': {} // 
-  'shape-send-to-back': {} // 
+  'shape-bring-to-front': {} // shape was brought to front
+  'shape-delete': {} // shape or form was deleted
+  'shape-send-to-back': {} // shape was sent to back
 }
 ```
 
