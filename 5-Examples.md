@@ -129,6 +129,8 @@ Use this template for custom header and own event listeners for commands and mes
 </html>
 ```
 
+As you can see, you can add any [Query Parameters](https://github.com/sumo-apps/custom-docs/wiki/3-Query-Parameters) to the iframe url.
+
 # Sending and receiving events in Sumo
 
 Here's a quick summary how Sumo handles the messages and commands.
