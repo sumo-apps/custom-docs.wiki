@@ -135,8 +135,24 @@ Here's a quick summary how Sumo handles the messages and commands.
 
 Sumo Custom is full of window.parent.postMessage calls, where it sends the message and the data to parent document.
 
-Here is an example what is sends when the new layer is added:
+Here is an example what is sends when the new layer is added: (it will also send the modified layers array with all the layer objects.
 
 ```javascript
 window.parent.postMessage({ 'f': 'message', 'm': 'layer-add', 'd': { layers:[{...},{...}] } }, '*')
 ```
+
+You can find the complete list of messages from [Messages](https://github.com/sumo-apps/custom-docs/wiki/4-Messages) page.
+
+Sumo custom is also listening the messages received from your parent document and performing actions when it receives them:
+
+```javascript
+window.addEventListener('message', (e) => {
+  if(e.data.command) {
+    switch (e.data.command) {
+      case 'layer-add': addNewLayer(); break
+    }
+  }
+})
+```
+
+In some cases it will get the command parameters and send it to the method. Command "layer-add" doesn't have any parameters. It will always just add a new layer on top of the layer stack, that you can select, move or modify with other commands. But for ex. "layer-add-color:hex" has the hex color as parameter, so you can add a new layer with red color using "layer-add-color:ff0000" command.
