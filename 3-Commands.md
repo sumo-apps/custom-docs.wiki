@@ -127,13 +127,6 @@ Open AI tool with create mode. Optional parameter prompt.
 `ai-create:lion`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=ai-create:lion)
 
-## ai-fix-face
-
-Perform AI fix face command.
-
-`ai-fix-face`
-[dev](https://custom.dev.sumo.app/?mode=dev&commands=ai-fix-face)
-
 ## ai-generate
 
 Generate AI image based on the mode and prompt.
@@ -1158,6 +1151,13 @@ Show adjust colors modal.
 
 `modal-adjust-colors`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=modal-adjust-colors)
+
+## modal-ai-fix-face
+
+Show AI fix face modal.
+
+`ai-fix-face`
+[dev](https://custom.dev.sumo.app/?mode=dev&commands=ai-fix-face)
 
 ## modal-ai-images-browser
 
