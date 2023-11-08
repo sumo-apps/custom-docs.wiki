@@ -65,323 +65,357 @@ function message(message,data={}) {
 ## AI
 
 ```javascript
-ai-create { prompt:'text' } // create mode selected - returning prompt value
-ai-fix-face {}
-ai-generate
-ai-instruct
-ai-prompt
-ai-prompt-negative
-ai-prompt-randomize
-ai-reimagine
-ai-remove-background
-ai-scale-and-enhance
-ai-scale-up
+{
+  'ai-create { prompt:'text' } // create mode selected - returning prompt value
+  'ai-fix-face': {} // AI fix face command applied
+  'ai-generate': {} // 
+  'ai-instruct': {} // 
+  'ai-prompt': {} // 
+  'ai-prompt-negative': {} // 
+  'ai-prompt-randomize': {} // 
+  'ai-reimagine': {} // 
+  'ai-remove-background': {} // 
+  'ai-scale-and-enhance': {} // 
+  'ai-scale-up': {} // 
+}
 ```
 
 ## API
 
 ```javascript
-api-data
-api-save
+{
+  'api-data': {} // 
+  'api-save': {} // 
+}
 ```
 
 ## App
 
 ```javascript
-app-alert
-app-install
-app-language
-app-login
-app-login-2fa
-app-logout
-app-message
-app-notification-all
-app-notification-seen
-app-ready
-app-reset
-app-reset-user-data
-app-robot
-app-shortcut
-app-start
-app-style
-app-user
-app-view-toggle
-app-work
-app-work-name
-app-work-status
-app-work-delete
+{
+  'app-alert': {} // 
+  'app-install': {} // 
+  'app-language': {} // 
+  'app-login': {} // 
+  'app-login-2fa': {} // 
+  'app-logout': {} // 
+  'app-message': {} // 
+  'app-notification-all': {} // 
+  'app-notification-see': {} // 
+  'app-ready': {} // 
+  'app-reset': {} // 
+  'app-reset-user-data': {} // 
+  'app-robot': {} // 
+  'app-shortcut': {} // 
+  'app-start': {} // 
+  'app-style': {} // 
+  'app-user': {} // 
+  'app-view-toggle': {} // 
+  'app-work': {} // 
+  'app-work-name': {} // 
+  'app-work-status': {} // 
+  'app-work-delete': {} // 
+}
 ```
 
 ## Brush
 
 ```javascript
-brush-angle-random
-brush-color
-brush-color-random
-brush-color-shortcut
-brush-drawing-assists
-brush-dynamics
-brush-dynamics-scale
-brush-fade-in
-brush-fade-out
-brush-gravity
-brush-hue
-brush-ink-fade
-brush-jitter
-brush-light
-brush-livestroke
-brush-load
-brush-opacity
-brush-perspective
-brush-preset
-brush-preset-delete
-brush-preset-save
-brush-pressure
-brush-rotate
-brush-saturation
-brush-save-color-swatch
-brush-scale-random
-brush-set-color
-brush-size
-brush-spacing
-brush-spinner
-brush-symmetry
+{
+  'brush-angle-random': {} // 
+  'brush-color': {} // 
+  'brush-color-random': {} // 
+  'brush-color-shortcut': {} // 
+  'brush-drawing-assist': {} // 
+  'brush-dynamics': {} // 
+  'brush-dynamics-scale': {} // 
+  'brush-fade-in': {} // 
+  'brush-fade-out': {} // 
+  'brush-gravity': {} // 
+  'brush-hue': {} // 
+  'brush-ink-fade': {} // 
+  'brush-jitter': {} // 
+  'brush-light': {} // 
+  'brush-livestroke': {} // 
+  'brush-load': {} // 
+  'brush-opacity': {} // 
+  'brush-perspective': {} // 
+  'brush-preset': {} // 
+  'brush-preset-delete': {} // 
+  'brush-preset-save': {} // 
+  'brush-pressure': {} // 
+  'brush-rotate': {} // 
+  'brush-saturation': {} // 
+  'brush-save-color-swa': {} // 
+  'brush-scale-random': {} // 
+  'brush-set-color': {} // 
+  'brush-size': {} // 
+  'brush-spacing': {} // 
+  'brush-spinner': {} // 
+  'brush-symmetry': {} // 
+}
 ```
 
 ## Canvas
 
 ```javascript
-canvas-click
-canvas-drop-image
-canvas-drop-pdf
-canvas-drop-zip
-canvas-new
+{
+  'canvas-click': {} // 
+  'canvas-drop-image': {} // 
+  'canvas-drop-pdf': {} // 
+  'canvas-drop-zip': {} // 
+  'canvas-new': {} // 
+}
 ```
 
 ## File
 
 ```javascript
-file-analyze-colors
-file-analyze-colors-from-layer
-file-backup
-file-backup-schedule
-file-download
-file-export-project
-file-import-coloring
-file-import-object
-file-import-image
-file-import-pdf
-file-import-sumo
-file-load
-file-new
-file-open-from-cloud
-file-open-from-device
-file-open-object
-file-open-pricing
-file-open-url
-file-open-work
-file-open-work-page
-file-restore
-file-save-to-cloud
+{
+  'file-analyze-colors': {} // 
+  'file-analyze-colors-from-layer': {} // 
+  'file-backup': {} // 
+  'file-backup-schedule': {} // 
+  'file-download': {} // 
+  'file-export-project': {} // 
+  'file-import-coloring': {} // 
+  'file-import-object': {} // 
+  'file-import-image': {} // 
+  'file-import-pdf': {} // 
+  'file-import-sumo': {} // 
+  'file-load': {} // 
+  'file-new': {} // 
+  'file-open-from-cloud': {} // 
+  'file-open-from-device': {} // 
+  'file-open-object': {} // 
+  'file-open-pricing': {} // 
+  'file-open-url': {} // 
+  'file-open-work': {} // 
+  'file-open-work-page': {} // 
+  'file-restore': {} // 
+  'file-save-to-cloud': {} // 
+}
 ```
 
 ## Gradient
 
 ```javascript
-gradient-randomize
-gradient-reverse
+{
+  'gradient-randomize': {} // 
+  'gradient-reverse': {} // 
+}
 ```
 
 ## Image
 
 ```javascript
-image-canvas
-image-convert-to-coloring
-image-copy
-image-copy-selection
-image-create-coloring-project
-image-crop
-image-crop-auto
-image-export
-image-export-preview
-image-flatten
-image-flip-horizontal
-image-flip-vertical
-image-layer-from-selection
-image-redo
-image-reset
-image-rotate-180
-image-rotate-90
-image-rotate-90-ccw
-image-size
-image-undo
+{
+  'image-canvas': {} // 
+  'image-convert-to-coloring': {} // 
+  'image-copy': {} // 
+  'image-copy-selection': {} // 
+  'image-create-coloring-project': {} // 
+  'image-crop': {} // 
+  'image-crop-auto': {} // 
+  'image-export': {} // 
+  'image-export-preview': {} // 
+  'image-flatten': {} // 
+  'image-flip-horizontal': {} // 
+  'image-flip-vertical': {} // 
+  'image-layer-from-selection': {} // 
+  'image-redo': {} // 
+  'image-reset': {} // 
+  'image-rotate-180': {} // 
+  'image-rotate-90': {} // 
+  'image-rotate-90-ccw': {} // 
+  'image-size': {} // 
+  'image-undo': {} // 
+}
 ```
 
 ## Layer
 
 ```javascript
-layer-add
-layer-add-color
-layer-add-mask
-layer-analyze-colors
-layer-blending-mode
-layer-brush-texture
-layer-brush-tip
-layer-center
-layer-clear
-layer-copy
-layer-copy-selection
-layer-cut
-layer-delete
-layer-duplicate
-layer-export
-layer-export-all
-layer-flip-horizontal
-layer-flip-vertical
-layer-generate
-layer-hide
-layer-import
-layer-import-mask
-layer-import-url
-layer-invert-colors
-layer-lock
-layer-merge-down
-layer-name
-layer-move
-layer-paste
-layer-rotate-180
-layer-rotate-90
-layer-rotate-90-ccw
-layer-scale-to-cover
-layer-scale-to-fit
-layer-select
-layer-show
-layer-toggle
-layer-toggle-lock
-layer-unlock
+{
+  'layer-add': {} // 
+  'layer-add-color': {} // 
+  'layer-add-mask': {} // 
+  'layer-analyze-colors': {} // 
+  'layer-blending-mode': {} // 
+  'layer-brush-texture': {} // 
+  'layer-brush-tip': {} // 
+  'layer-center': {} // 
+  'layer-clear': {} // 
+  'layer-copy': {} // 
+  'layer-copy-selection': {} // 
+  'layer-cut': {} // 
+  'layer-delete': {} // 
+  'layer-duplicate': {} // 
+  'layer-export': {} // 
+  'layer-export-all': {} // 
+  'layer-flip-horizontal': {} // 
+  'layer-flip-vertical': {} // 
+  'layer-generate': {} // 
+  'layer-hide': {} // 
+  'layer-import': {} // 
+  'layer-import-mask': {} // 
+  'layer-import-url': {} // 
+  'layer-invert-colors': {} // 
+  'layer-lock': {} // 
+  'layer-merge-down': {} // 
+  'layer-name': {} // 
+  'layer-move': {} // 
+  'layer-paste': {} // 
+  'layer-rotate-180': {} // 
+  'layer-rotate-90': {} // 
+  'layer-rotate-90-ccw': {} // 
+  'layer-scale-to-cover': {} // 
+  'layer-scale-to-fit': {} // 
+  'layer-select': {} // 
+  'layer-show': {} // 
+  'layer-toggle': {} // 
+  'layer-toggle-lock': {} // 
+  'layer-unlock': {} // 
+}
 ```
 
 ## Lens
 
 ```javascript
-lens-burn
-lens-clarity
-lens-clear
-lens-cmyk-halftone
-lens-difference-of-gaussian
-lens-directional-blur
-lens-displace
-lens-hexallate
-lens-kaleidoscope
-lens-pixelate
-lens-spin-blur
+{
+  'lens-burn': {} // 
+  'lens-clarity': {} // 
+  'lens-clear': {} // 
+  'lens-cmyk-halftone': {} // 
+  'lens-difference-of-gaussian': {} // 
+  'lens-directional-blur': {} // 
+  'lens-displace': {} // 
+  'lens-hexallate': {} // 
+  'lens-kaleidoscope': {} // 
+  'lens-pixelate': {} // 
+  'lens-spin-blur': {} // 
+}
 ```
 
 ## Modal
 
 ```javascript
-modal-about
-modal-adjust-colors
-modal-ai-fix-face
-modal-ai-images-browser
-modal-analyze-colors
-modal-canvas-size
-modal-convert-to-coloring
-modal-image-size
-modal-import-coloring
-modal-import-mask
-modal-import-object
-modal-lenses
-modal-login
-modal-new
-modal-new-coloring
-modal-object-browser
-modal-open-from-cloud
-modal-open-from-device
-modal-open-from-url
-modal-photo
-modal-save-to-cloud
-modal-save-to-device
-modal-share
-modal-two-factor-auth
+{
+  'modal-about': {} // 
+  'modal-adjust-colors': {} // 
+  'modal-ai-fix-face': {} // 
+  'modal-ai-images-browser': {} // 
+  'modal-analyze-colors': {} // 
+  'modal-canvas-size': {} // 
+  'modal-convert-to-coloring': {} // 
+  'modal-image-size': {} // 
+  'modal-import-coloring': {} // 
+  'modal-import-mask': {} // 
+  'modal-import-object': {} // 
+  'modal-lenses': {} // 
+  'modal-login': {} // 
+  'modal-new': {} // 
+  'modal-new-coloring': {} // 
+  'modal-object-browser': {} // 
+  'modal-open-from-cloud': {} // 
+  'modal-open-from-device': {} // 
+  'modal-open-from-url': {} // 
+  'modal-photo': {} // 
+  'modal-save-to-cloud': {} // 
+  'modal-save-to-device': {} // 
+  'modal-share': {} // 
+  'modal-two-factor-auth': {} // 
+}
 ```
 
 ## Object
 
 ```javascript
-object-mesh
-object-ready
+{
+  'object-mesh': {} // 
+  'object-ready': {} // 
+}
 ```
 
 ## Panel
 
 ```javascript
-panel-close
-panel-info
-panel-layers
-panel-user
+{
+  'panel-close': {} // 
+  'panel-info': {} // 
+  'panel-layers': {} // 
+  'panel-user': {} // 
+}
 ```
 
 ## Select
 
 ```javascript
-select-all
-select-alpha
-select-area
-select-deselect
-select-duplicate
-select-erase
-select-invert
-select-magic-fill
-select-mode-color
-select-mode-ellipsoid
-select-mode-lasso
-select-mode-polygon
-select-mode-rectangle
+{
+  'select-all': {} // 
+  'select-alpha': {} // 
+  'select-area': {} // 
+  'select-deselect': {} // 
+  'select-duplicate': {} // 
+  'select-erase': {} // 
+  'select-invert': {} // 
+  'select-magic-fill': {} // 
+  'select-mode-color': {} // 
+  'select-mode-ellipsoid': {} // 
+  'select-mode-lasso': {} // 
+  'select-mode-polygon': {} // 
+  'select-mode-rectangle': {} // 
+}
 ```
 
 ## Shape
 
 ```javascript
-shape-bring-to-front
-shape-delete
-shape-send-to-back
+{
+  'shape-bring-to-front': {} // 
+  'shape-delete': {} // 
+  'shape-send-to-back': {} // 
+}
 ```
 
 ## Text
 
 ```javascript
-text-add
-text-align-bottom
-text-align-center
-text-align-left
-text-align-middle
-text-align-right
-text-align-top
+{
+  'text-add': {} // 
+  'text-align-bottom': {} // 
+  'text-align-center': {} // 
+  'text-align-left': {} // 
+  'text-align-middle': {} // 
+  'text-align-right': {} // 
+  'text-align-top': {} // 
+}
 ```
 
 ## Tool
 
 ```javascript
-tool-adjustmentbrush
-tool-ai
-tool-brush
-tool-circle
-tool-color
-tool-crop
-tool-dashedline
-tool-ellipsoid
-tool-eraser
-tool-eyedropper
-tool-gradient
-tool-lasso
-tool-move
-tool-paintbucket
-tool-polygon
-tool-rectangle
-tool-secondary
-tool-select
-tool-smudge
-tool-star
-tool-text
+{
+  'tool-adjustmentbrush': {} // 
+  'tool-ai': {} // 
+  'tool-brush': {} // 
+  'tool-circle': {} // 
+  'tool-color': {} // 
+  'tool-crop': {} // 
+  'tool-dashedline': {} // 
+  'tool-ellipsoid': {} // 
+  'tool-eraser': {} // 
+  'tool-eyedropper': {} // 
+  'tool-gradient': {} // 
+  'tool-lasso': {} // 
+  'tool-move': {} // 
+  'tool-paintbucket': {} // 
+  'tool-polygon': {} // 
+  'tool-rectangle': {} // 
+  'tool-secondary': {} // 
+  'tool-select': {} // 
+  'tool-smudge': {} // 
+  'tool-star': {} // 
+  'tool-text': {} // 
+}
 ```
