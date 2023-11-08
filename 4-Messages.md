@@ -46,28 +46,24 @@ function message(message,data={}) {
 
 ## Adjustment
 
-* adjustment-b
-* adjustment-brightness
-* adjustment-contrast
-
+```html
+adjustment-b { value:float } // yellow-blue value of color adjustments - returning value - possible values from -1 to 1
+adjustment-brightness
+adjustment-contrast
 adjustment-exposure
-
 adjustment-g
-
 adjustment-hue
-
-- adjustment-r
-- adjustment-saturation
-- adjustment-temperature
-
-```
-adjustment-tint (value)
+adjustment-r
+adjustment-saturation
+adjustment-temperature
+adjustment-tint
 adjustment-vibrance
 ```
 
 ## AI
 
-ai-create
+```javascript
+ai-create { prompt:text } // create mode selected from AI tool - returning prompt value
 ai-fix-face
 ai-generate
 ai-instruct
@@ -78,6 +74,7 @@ ai-reimagine
 ai-remove-background
 ai-scale-and-enhance
 ai-scale-up
+```
 
 ## API
 
