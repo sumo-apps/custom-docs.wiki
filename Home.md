@@ -8,7 +8,7 @@
 
 [Download our example file](https://cdn.sumo.app/docs/custom-example.html) and get things up and running in seconds.
 
-Check out the example integrations from https://kuusamo.app/, https://polarbait.app/ or https://customine.app.
+Check out the example integrations from https://kuusamo.app/beta, https://polarbait.app/ or https://customine.app.
 
 ### Screenshots
 
