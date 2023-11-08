@@ -298,27 +298,27 @@ Target url where the API save will send the saved image. This is a required fiel
 When an iframe is used, you can use “parent” for saving to the parent document.
 
 ```javascript
-  'image': base64Image, 		// image in PNG format
+  'image': base64Image, 	// image in PNG format
 
   'preview': base64Preview,	// preview in PNG format 
 
-  'name': 'documentName',		// document title
+  'name': 'documentName',	// document title
 
-  'color': 'brushColor',		// brush color 6-digit hex
+  'color': 'brushColor',	// brush color 6-digit hex
 
   'bgcolor': 'bgColor',		// background color 8-digit hex
 
-  'opt': 'optionalData',		// optional data passed to the app
+  'opt': 'optionalData',	// optional data passed to the app
 
   'layers': layerData,		// layer data (name, opacity etc.) 
 
-  'width': documentWidth,		// document width in pixels
+  'width': documentWidth,	// document width in pixels
 
   'height': documentHeight,	// document height in pixels
 
-  'mask': 'documentMask',		// document mask url
+  'mask': 'documentMask',	// document mask url
 
-  'maskmode': 'maskMode',		// mask mode (0, 1 or 2)
+  'maskmode': 'maskMode',	// mask mode (0, 1 or 2)
 
   'obj': 'objectSlug'		// object slug
 ```
