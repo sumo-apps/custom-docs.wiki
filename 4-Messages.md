@@ -415,7 +415,7 @@ Messages for text.
 
 ```javascript
 {
-  'text-add': {}, // 
+  'text-add': textObject, // new text was added - see Objects section from the bottom
   'text-align-bottom': {}, // 
   'text-align-center': {}, // 
   'text-align-left': {}, // 
@@ -432,25 +432,76 @@ Messages for tool.
 ```javascript
 {
   'tool-adjustmentbrush': { mode:'' }, // tool changed to adjustment brush - possible values '' or 'pro'
-  'tool-ai': {}, // tool changed to ai - possible values '' or 'pro'
-  'tool-brush': {}, // tool changed to brush - possible values '' or 'pro'
-  'tool-circle': {}, // shape tool changed to circle mode - possible values '' or 'pro'
-  'tool-color': {}, // select tool changed to color mode - possible values '' or 'pro'
-  'tool-crop': {}, // tool changed to crop - possible values '' or 'pro'
-  'tool-dashedline': {}, // tool changed to dashed line - possible values '' or 'pro'
-  'tool-ellipsoid': {}, // select tool changed to ellipsoid mode - possible values '' or 'pro'
-  'tool-eraser': {}, // tool changed to eraser - possible values '' or 'pro'
-  'tool-eyedropper': {}, // tool changed to eye dropper - possible values '' or 'pro'
-  'tool-gradient': {}, // tool changed to gradient - possible values '' or 'pro'
-  'tool-lasso': {}, // select tool changed to lasso mode - possible values '' or 'pro'
-  'tool-move': {}, // tool changed to move - possible values '' or 'pro'
-  'tool-paintbucket': {}, // tool changed to paint bucket - possible values '' or 'pro'
-  'tool-polygon': {}, // shape tool changed to polygon mode - possible values '' or 'pro'
-  'tool-rectangle': {}, // shape tool changed to rectangle mode - possible values '' or 'pro'
-  'tool-secondary': {}, // selected tool changed to secondary tool - possible values '' or 'pro'
-  'tool-select': {}, // tool changed to select - possible values '' or 'pro'
-  'tool-smudge': {}, // tool changed to smudge - possible values '' or 'pro'
-  'tool-star': {}, // shape tool changed to star mode - possible values '' or 'pro'
-  'tool-text': {} // tool changed to text - possible values '' or 'pro'
+  'tool-ai': { mode:'' }, // tool changed to ai - possible values '' or 'pro'
+  'tool-brush': { mode:'' }, // tool changed to brush - possible values '' or 'pro'
+  'tool-circle': { mode:'' }, // shape tool changed to circle mode - possible values '' or 'pro'
+  'tool-color': { mode:'' }, // select tool changed to color mode - possible values '' or 'pro'
+  'tool-crop': { mode:'' }, // tool changed to crop - possible values '' or 'pro'
+  'tool-dashedline': { mode:'' }, // tool changed to dashed line - possible values '' or 'pro'
+  'tool-ellipsoid': { mode:'' }, // select tool changed to ellipsoid mode - possible values '' or 'pro'
+  'tool-eraser': { mode:'' }, // tool changed to eraser - possible values '' or 'pro'
+  'tool-eyedropper': { mode:'' }, // tool changed to eye dropper - possible values '' or 'pro'
+  'tool-gradient': { mode:'' }, // tool changed to gradient - possible values '' or 'pro'
+  'tool-lasso': { mode:'' }, // select tool changed to lasso mode - possible values '' or 'pro'
+  'tool-move': { mode:'' }, // tool changed to move - possible values '' or 'pro'
+  'tool-paintbucket': { mode:'' }, // tool changed to paint bucket - possible values '' or 'pro'
+  'tool-polygon': { mode:'' }, // shape tool changed to polygon mode - possible values '' or 'pro'
+  'tool-rectangle': { mode:'' }, // shape tool changed to rectangle mode - possible values '' or 'pro'
+  'tool-secondary': { mode:'' }, // selected tool changed to secondary tool - possible values '' or 'pro'
+  'tool-select': { mode:'' }, // tool changed to select - possible values '' or 'pro'
+  'tool-smudge': { mode:'' }, // tool changed to smudge - possible values '' or 'pro'
+  'tool-star': { mode:'' }, // shape tool changed to star mode - possible values '' or 'pro'
+  'tool-text': { mode:'' } // tool changed to text - possible values '' or 'pro'
+}
+```
+
+# Objects
+
+## textObject
+
+```javascript
+{
+    "form": "text",
+    "auto_size": false,
+    "fill_color": [
+        0.25098039215686274,
+        0.25098039215686274,
+        0.25098039215686274,
+        1
+    ],
+    "stroke_color": [
+        0,
+        0,
+        0,
+        1
+    ],
+    "pos_x": 671.6776733398438,
+    "pos_y": 194.43267822265625,
+    "width": 256,
+    "height": 128,
+    "params": {
+        "align_horizontal": "center",
+        "align_vertical": "middle",
+        "font_face": "tatami/fonts/default",
+        "letter_spacing": 0,
+        "line_height": 1,
+        "shadow": {
+            "blur_amount": 0,
+            "color": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "enabled": false,
+            "offset": [
+                0.25,
+                0.25
+            ],
+            "strength": 0
+        },
+        "size": 64,
+        "text": "Text"
+    }
 }
 ```
