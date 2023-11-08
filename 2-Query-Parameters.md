@@ -298,6 +298,7 @@ Target url where the API save will send the saved image. This is a required fiel
 When an iframe is used, you can use “parent” for saving to the parent document.
 
 ```javascript
+{
   'image': base64Image, 	// image in PNG format
 
   'preview': base64Preview,	// preview in PNG format 
@@ -321,6 +322,7 @@ When an iframe is used, you can use “parent” for saving to the parent docume
   'maskmode': 'maskMode',	// mask mode (0, 1 or 2)
 
   'obj': 'objectSlug'		// object slug
+}
 ```
 
 Example: https://custom.sumo.app/?mode=dev&target=parent&opt=data
