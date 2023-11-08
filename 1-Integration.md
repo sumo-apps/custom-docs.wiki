@@ -12,6 +12,7 @@ Use any of the query parameters and commands to make it perfect for you. You can
 
 ```html
 <iframe id="sumo" title="My Custom Studio" src="https://custom.sumo.app?app=custom"></iframe>
+```
 
 ## Placement
 
@@ -21,6 +22,7 @@ If you want to show your own navigation menu or banner, you might want to use di
 <div style="position:absolute;top:64px;left:0px;right:0px;bottom:0px">
   <iframe id="sumo" title="My Custom Studio" src="https://custom.sumo.app?app=aracing"></iframe>
 </div>
+```
 
 ## Query parameters
 
