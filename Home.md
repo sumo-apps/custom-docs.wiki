@@ -2,7 +2,7 @@
 
 ## Introduction
 
-[Sumo Custom](https://custom.sumo.app/) is a fully customisable Sumo application that you can integrate to your web application or website for free.
+[Sumo Custom](https://custom.sumo.app/) is a fully customizable Sumo application that you can integrate to your web application or website for free.
 
 [Contact us](mailto:partners@sumo.app) for white label solutions or other collaboration ideas.
 
@@ -12,11 +12,11 @@ Check out the example integrations from https://kuusamo.app/beta, https://polarb
 
 ### Screenshots
 
-Kuusamo Unique:
+Kuusamo Unique: (Customizing 3D Lures using UV printing)
 
 ![Kuusamo Example](https://cdn.sumo.app/images/custom/kuusamo-example.png)
 
-Polarbait Studio:
+Polarbait Studio: (Customizing lure stickers, 2D editing)
 
 ![Polarbait Example](https://cdn.sumo.app/images/custom/polarbait-example.png)
 
