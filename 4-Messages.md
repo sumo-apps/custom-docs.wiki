@@ -46,24 +46,24 @@ function message(message,data={}) {
 
 ## Adjustment
 
-```html
-adjustment-b { value:float } // yellow-blue value of color adjustments - returning value - possible values from -1 to 1
-adjustment-brightness
-adjustment-contrast
-adjustment-exposure
-adjustment-g
-adjustment-hue
-adjustment-r
-adjustment-saturation
-adjustment-temperature
-adjustment-tint
-adjustment-vibrance
+```javascript
+adjustment-b { value:float } // yellow-blue value changed from color adjustments - possible values from -1 to 1
+adjustment-brightness { value:float } // yellow-blue value changed from color adjustments - possible values from -1 to 1
+adjustment-contrast { value:float } // yellow-blue value changed from color adjustments - possible values from -1 to 1
+adjustment-exposure { value:float } // yellow-blue value changed from color adjustments - possible values from -1 to 1
+adjustment-g { value:float } // yellow-blue value changed from color adjustments - possible values from -1 to 1
+adjustment-hue { value:float } // yellow-blue value changed from color adjustments - possible values from -1 to 1
+adjustment-r { value:float } // yellow-blue value changed from color adjustments - possible values from -1 to 1
+adjustment-saturation { value:float } // yellow-blue value changed from color adjustments - possible values from -1 to 1
+adjustment-temperature { value:float } // yellow-blue value changed from color adjustments - possible values from -1 to 1
+adjustment-tint { value:float } // yellow-blue value changed from color adjustments - possible values from -1 to 1
+adjustment-vibrance { value:float } // yellow-blue value changed from color adjustments - possible values from -1 to 1
 ```
 
 ## AI
 
 ```javascript
-ai-create { prompt:text } // create mode selected from AI tool - returning prompt value
+ai-create { prompt:'text' } // create mode selected from AI tool - returning prompt value
 ai-fix-face
 ai-generate
 ai-instruct
@@ -78,11 +78,14 @@ ai-scale-up
 
 ## API
 
+```javascript
 api-data
 api-save
+```
 
 ## App
 
+```javascript
 app-alert
 app-install
 app-language
@@ -105,9 +108,11 @@ app-work
 app-work-name
 app-work-status
 app-work-delete
+```
 
 ## Brush
 
+```javascript
 brush-angle-random
 brush-color
 brush-color-random
@@ -139,17 +144,21 @@ brush-size
 brush-spacing
 brush-spinner
 brush-symmetry
+```
 
 ## Canvas
 
+```javascript
 canvas-click
 canvas-drop-image
 canvas-drop-pdf
 canvas-drop-zip
 canvas-new
+```
 
 ## File
 
+```javascript
 file-analyze-colors
 file-analyze-colors-from-layer
 file-backup
@@ -172,14 +181,18 @@ file-open-work
 file-open-work-page
 file-restore
 file-save-to-cloud
+```
 
 ## Gradient
 
+```javascript
 gradient-randomize
 gradient-reverse
+```
 
 ## Image
 
+```javascript
 image-canvas
 image-convert-to-coloring
 image-copy
@@ -200,9 +213,11 @@ image-rotate-90
 image-rotate-90-ccw
 image-size
 image-undo
+```
 
 ## Layer
 
+```javascript
 layer-add
 layer-add-color
 layer-add-mask
@@ -242,9 +257,11 @@ layer-show
 layer-toggle
 layer-toggle-lock
 layer-unlock
+```
 
 ## Lens
 
+```javascript
 lens-burn
 lens-clarity
 lens-clear
@@ -256,9 +273,11 @@ lens-hexallate
 lens-kaleidoscope
 lens-pixelate
 lens-spin-blur
+```
 
 ## Modal
 
+```javascript
 modal-about
 modal-adjust-colors
 modal-ai-images-browser
@@ -282,21 +301,27 @@ modal-save-to-cloud
 modal-save-to-device
 modal-share
 modal-two-factor-auth
+```
 
 ## Object
 
+```javascript
 object-mesh
 object-ready
+```
 
 ## Panel
 
+```javascript
 panel-close
 panel-info
 panel-layers
 panel-user
+```
 
 ## Select
 
+```javascript
 select-all
 select-alpha
 select-area
@@ -310,15 +335,19 @@ select-mode-ellipsoid
 select-mode-lasso
 select-mode-polygon
 select-mode-rectangle
+```
 
 ## Shape
 
+```javascript
 shape-bring-to-front
 shape-delete
 shape-send-to-back
+```
 
 ## Text
 
+```javascript
 text-add
 text-align-bottom
 text-align-center
@@ -326,9 +355,11 @@ text-align-left
 text-align-middle
 text-align-right
 text-align-top
+```
 
 ## Tool
 
+```javascript
 tool-adjustmentbrush
 tool-ai
 tool-brush
@@ -350,3 +381,4 @@ tool-select
 tool-smudge
 tool-star
 tool-text
+```
