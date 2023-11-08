@@ -1,3 +1,5 @@
+# Introduction
+
 Use these examples to get started with the integration and understanding the logic behind commands and messages.
 
 # Integration
