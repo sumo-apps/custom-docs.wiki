@@ -10,7 +10,13 @@
 
 Check out the example integrations from https://kuusamo.app/, https://polarbait.app/ or https://customine.app.
 
+### Screenshots
+
+Kuusamo Unique:
+
 ![Kuusamo Example](https://cdn.sumo.app/images/custom/kuusamo-example.png)
+
+Polarbait Studio:
 
 ![Polarbait Example](https://cdn.sumo.app/images/custom/polarbait-example.png)
 
