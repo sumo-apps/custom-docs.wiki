@@ -416,12 +416,12 @@ Messages for text.
 ```javascript
 {
   'text-add': textObject, // new text was added - see Objects section from the bottom
-  'text-align-bottom': {}, // 
-  'text-align-center': {}, // 
-  'text-align-left': {}, // 
-  'text-align-middle': {}, // 
-  'text-align-right': {}, // 
-  'text-align-top': {} // 
+  'text-align-bottom': {}, // text was aligned to bottom of the text box
+  'text-align-center': {}, // text was aligned to center of the text box
+  'text-align-left': {}, // text was aligned to left of the text box
+  'text-align-middle': {}, // text was aligned to middle of the text box
+  'text-align-right': {}, // text was aligned to right of the text box
+  'text-align-top': {} // text was aligned to top of the text box
 }
 ```
 
@@ -458,6 +458,8 @@ Messages for tool.
 # Objects
 
 ## textObject
+
+Example of the default text object, when a user clicks on canvas:
 
 ```javascript
 {
