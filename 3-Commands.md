@@ -1,3 +1,5 @@
+# Introduction
+
 With commands, you can send messages to custom paint run time. Command is a postMessage call with Javascript from another window, tab or document, to tell custom paint to perform actions. You can control the image, layers, effects, undo history and almost everything that is inside your custom paint application.
 
 You can also chain the commands with semicolons (;) if you use the [query parameter](https://github.com/sumo-apps/custom-docs/wiki/2-Query-Parameters#commands).
