@@ -1,4 +1,4 @@
-# Integration
+# Introduction
 
 Sumo Custom is very easy to integrate with any web application or website. Easiest way is to use the <iframe> tag. Just add iframe-tag to body of your html:
 
