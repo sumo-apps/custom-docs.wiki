@@ -2,35 +2,43 @@ Messages are calls from the app to outside listeners, like the parent document.
 
 Easiest way to integrate messages is to use iframe and include this script:
 
-`<script src="https://cdn.sumo.app/scripts/postmessage.js"></script>`
+```html
+<script src="https://cdn.sumo.app/scripts/postmessage.js"></script>
+```
 
 This script (postmessage.js) has event listeners and message receivers:
 
-`// add event listener for listening messages from sumo custom`
-`if(window.addEventListener) window.addEventListener("message", onMessage, false);`
-`else if (window.attachEvent) window.attachEvent("onmessage", onMessage);`
+```javascript
+// add event listener for listening messages from sumo custom
+if(window.addEventListener) window.addEventListener("message", onMessage, false);
+else if (window.attachEvent) window.attachEvent("onmessage", onMessage);
 
-`// message receiver for sumo custom and send it to message function`
-`function onMessage(e) {`
-`	if (typeof(window[e.data.f]) == "function") {`
-`		if(e.data.d) window[e.data.f].call(null, e.data.m, e.data.d);`
-`		else window[e.data.f].call(null, e.data.m);`
-`	}`
-`}`
+// message receiver for sumo custom and send it to message function
+function onMessage(e) {
+  if (typeof(window[e.data.f]) == "function") {
+    if(e.data.d) window[e.data.f].call(null, e.data.m, e.data.d);
+    else window[e.data.f].call(null, e.data.m);
+  }
+}
+```
 
 Only thing you need to add is the function where it will pass the events and data:
 
-`// receive message from custom
+```javascript
+// receive message from custom
 function message(message,data={}) {
-	console.log(message,JSON.stringify(data));
-}`
+  console.log(message,JSON.stringify(data));
+}
+```
 
 You can pass the data to your custom logic, here we receive the image data:
 
-`function message(message,data={}) {
-	if(message==='paint-ready') console.log('Sumo Custom is ready')
-	else if(message==='paint-api-save') saveImageToMyService(data)
-}`
+```javascript
+function message(message,data={}) {
+  if(message==='paint-ready') console.log('Sumo Custom is ready')
+  else if(message==='paint-api-save') saveImageToMyService(data)
+}
+```
 
 # paint-adjustment-b
 
