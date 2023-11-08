@@ -6,6 +6,22 @@ Sumo Custom is very easy to integrate with any web application or website. Easie
 <iframe id="sumo" src="https://custom.sumo.app"></iframe>
 ```
 
+## Customization
+
+Use any of the query parameters and commands to make it perfect for you. You can also save all the settings to your reserved Sumo app using the app parameter. Read more from the next chapter: [Query Parameters](https://github.com/sumo-apps/custom-docs/wiki/2-Query-Parameters)
+
+```html
+<iframe id="sumo" title="My Custom Studio" src="https://custom.sumo.app?app=custom"></iframe>
+
+## Placement
+
+If you want to show your own navigation menu or banner, you might want to use div around to control the size of the element.
+
+```html
+<div style="position:absolute;top:64px;left:0px;right:0px;bottom:0px">
+  <iframe id="sumo" title="My Custom Studio" src="https://custom.sumo.app?app=aracing"></iframe>
+</div>
+
 ## Query parameters
 
 [Query parameters](https://github.com/sumo-apps/custom-docs/wiki/2-Query-Parameters) allow you to initialize the application with your own settings. You can change how the app looks, which tools are available, what are the default values, change the image parameters and much more.
