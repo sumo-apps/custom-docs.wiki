@@ -70,7 +70,7 @@ Messages for AI.
 
 ```javascript
 {
-  'ai-create { prompt:'text' } // create mode selected - returning prompt value
+  'ai-create { prompt:'' } // create mode selected - returning prompt value
   'ai-fix-face': {}, // AI fix face command applied
   'ai-generate': {}, // 
   'ai-instruct': {}, // 
@@ -431,26 +431,26 @@ Messages for tool.
 
 ```javascript
 {
-  'tool-adjustmentbrush': {}, // 
-  'tool-ai': {}, // 
-  'tool-brush': {}, // 
-  'tool-circle': {}, // 
-  'tool-color': {}, // 
-  'tool-crop': {}, // 
-  'tool-dashedline': {}, // 
-  'tool-ellipsoid': {}, // 
-  'tool-eraser': {}, // 
-  'tool-eyedropper': {}, // 
-  'tool-gradient': {}, // 
-  'tool-lasso': {}, // 
-  'tool-move': {}, // 
-  'tool-paintbucket': {}, // 
-  'tool-polygon': {}, // 
-  'tool-rectangle': {}, // 
-  'tool-secondary': {}, // 
-  'tool-select': {}, // 
-  'tool-smudge': {}, // 
-  'tool-star': {}, // 
-  'tool-text': {} // 
+  'tool-adjustmentbrush': { mode:'' }, // tool changed to adjustment brush - possible values '' or 'pro'
+  'tool-ai': {}, // tool changed to ai - possible values '' or 'pro'
+  'tool-brush': {}, // tool changed to brush - possible values '' or 'pro'
+  'tool-circle': {}, // shape tool changed to circle mode - possible values '' or 'pro'
+  'tool-color': {}, // select tool changed to color mode - possible values '' or 'pro'
+  'tool-crop': {}, // tool changed to crop - possible values '' or 'pro'
+  'tool-dashedline': {}, // tool changed to dashed line - possible values '' or 'pro'
+  'tool-ellipsoid': {}, // select tool changed to ellipsoid mode - possible values '' or 'pro'
+  'tool-eraser': {}, // tool changed to eraser - possible values '' or 'pro'
+  'tool-eyedropper': {}, // tool changed to eye dropper - possible values '' or 'pro'
+  'tool-gradient': {}, // tool changed to gradient - possible values '' or 'pro'
+  'tool-lasso': {}, // select tool changed to lasso mode - possible values '' or 'pro'
+  'tool-move': {}, // tool changed to move - possible values '' or 'pro'
+  'tool-paintbucket': {}, // tool changed to paint bucket - possible values '' or 'pro'
+  'tool-polygon': {}, // shape tool changed to polygon mode - possible values '' or 'pro'
+  'tool-rectangle': {}, // shape tool changed to rectangle mode - possible values '' or 'pro'
+  'tool-secondary': {}, // selected tool changed to secondary tool - possible values '' or 'pro'
+  'tool-select': {}, // tool changed to select - possible values '' or 'pro'
+  'tool-smudge': {}, // tool changed to smudge - possible values '' or 'pro'
+  'tool-star': {}, // shape tool changed to star mode - possible values '' or 'pro'
+  'tool-text': {} // tool changed to text - possible values '' or 'pro'
 }
 ```
