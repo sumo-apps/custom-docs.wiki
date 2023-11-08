@@ -1,10 +1,60 @@
-# Examples
+Use these examples to get started with the integration and understanding the logic behind commands and messages.
 
-Use these examples to get started.
+# Integration
+
+Integrating Sumo custom is very easy. See [Integration](https://github.com/sumo-apps/custom-docs/wiki/1-Integration/) chapter for more info.
 
 ## Basic setup
 
 Use this template for adding support for commands and messages.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+
+    <meta charset="utf-8" />
+    <title>Sumo Custom Example</title>
+    <script src="https://cdn.sumopaint.com/assets/postmessage.js"></script>
+
+    <style>
+    * { margin:0; padding:0; border:0; }
+    #custom { position: absolute; top: 0px; bottom:0px; left:0px; right:0px; }
+    #sumo { width:100%; height:100%; }
+    </style>
+
+  </head>
+
+  <body>
+
+    <div id="custom">
+      <iframe id="sumo" src="https://custom.sumo.app?target=parent&app=custom"></iframe>
+    </div>
+
+    <script>
+
+      // get messages from sumo
+      function message(m,d={}) {
+        // show layers panel when the app is loaded
+        if(m==='app-ready') command('panel-layers')
+      }
+
+      // send commands to sumo
+      function command(c) {
+        // send command to sumo using post message method
+        document.getElementById('sumo').contentWindow.postMessage({'command': c }, "*");
+      }
+
+    </script>
+
+  </body>
+
+</html>
+
+## All inclusive
+
+Use this template for custom header and own event listeners for commands and messages.
 
 ```html
 <!DOCTYPE html>
@@ -76,4 +126,16 @@ Use this template for adding support for commands and messages.
   </body>
 
 </html>
+```
+
+# Sending and receiving events in Sumo
+
+Here's a quick summary how Sumo handles the messages and commands.
+
+Sumo Custom is full of window.parent.postMessage calls, where it sends the message and the data to parent document.
+
+Here is an example what is sends when the new layer is added:
+
+```javascript
+window.parent.postMessage({ 'f': 'message', 'm': 'layer-add', 'd': { layers:[{ ... },{ ... },{ ... }] } }, '*')
 ```
