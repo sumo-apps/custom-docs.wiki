@@ -46,17 +46,24 @@ function message(message,data={}) {
 
 ## Adjustment
 
-adjustment-b
-adjustment-brightness
-adjustment-contrast
+* adjustment-b
+* adjustment-brightness
+* adjustment-contrast
+
 adjustment-exposure
+
 adjustment-g
+
 adjustment-hue
-adjustment-r
-adjustment-saturation
-adjustment-temperature
-adjustment-tint
+
+- adjustment-r
+- adjustment-saturation
+- adjustment-temperature
+
+```
+adjustment-tint (value)
 adjustment-vibrance
+```
 
 ## AI
 
