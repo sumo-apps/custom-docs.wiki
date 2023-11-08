@@ -51,6 +51,7 @@ Use this template for adding support for commands and messages.
   </body>
 
 </html>
+```
 
 ## All inclusive
 
@@ -137,5 +138,5 @@ Sumo Custom is full of window.parent.postMessage calls, where it sends the messa
 Here is an example what is sends when the new layer is added:
 
 ```javascript
-window.parent.postMessage({ 'f': 'message', 'm': 'layer-add', 'd': { layers:[{ ... },{ ... },{ ... }] } }, '*')
+window.parent.postMessage({ 'f': 'message', 'm': 'layer-add', 'd': { layers:[{...},{...}] } }, '*')
 ```
