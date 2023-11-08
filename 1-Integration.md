@@ -24,6 +24,12 @@ If you want to show your own navigation menu or banner, you might want to use di
 </div>
 ```
 
+Tip: You might want to modify the iframe element styles to fit the parent div without any borders or margins. 
+
+```css
+iframe { width:100%; height:100%; margin:0; padding:0; vertical-align:bottom; display:block; frameborder:0; border:none; margin:0 }
+```
+
 ## Query parameters
 
 [Query parameters](https://github.com/sumo-apps/custom-docs/wiki/2-Query-Parameters) allow you to initialize the application with your own settings. You can change how the app looks, which tools are available, what are the default values, change the image parameters and much more.
