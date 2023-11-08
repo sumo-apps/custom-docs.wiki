@@ -383,8 +383,8 @@ Messages for select.
 {
   'select-all': {}, // user selected all pixels from the layer
   'select-alpha': {}, // user selected all transparent pixels from the layer
-  'select-area': {}, // user selected an rectangle area...
-  'select-deselect': {}, // 
+  'select-area': areaObject, // user selected an rectangle area with select tool
+  'select-deselect': {}, // deselect the current selection if it exists
   'select-duplicate': {}, // 
   'select-erase': {}, // 
   'select-invert': {}, // 
@@ -456,6 +456,21 @@ Messages for tool.
 ```
 
 # Objects
+
+## areaObject
+
+Example of the default area object, when a user creates a selection:
+
+```javascript
+{
+    "width": 512,
+    "height": 512,
+    "top": 256,
+    "right": 256,
+    "bottom": 256,
+    "left": 256
+}
+```
 
 ## textObject
 
