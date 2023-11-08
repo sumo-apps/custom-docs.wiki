@@ -24,7 +24,7 @@ command('ai-create:dog')
 command('ai-generate')
 ```
 
-# ADJUSTMENTS
+# Adjustment
 
 Commands for adjusting the colors.
 
@@ -212,7 +212,7 @@ Perform API save command. See api-start and api-data messages.
 `api-save`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=api-save)
 
-# APP
+# App
 
 General commands for the app.
 
@@ -280,7 +280,7 @@ Removes all user saved gradients, color swatches and shortcut buttons on cloud.
 `app-reset-user-data`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=app-reset-user-data)
 
-# BRUSH
+# Brush
 
 Brush related commands.
 
@@ -487,7 +487,7 @@ Activate symmetry drawing assist. Optional parameter points.
 `brush-symmetry:0` (deactivate symmetry drawing assist)
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=brush-symmetry:0)
 
-# FILE
+# File
 
 Commands for file handling.
 
@@ -584,7 +584,7 @@ Save to cloud. Required parameters work name and status separated with colon (:)
 `file-save-to-cloud:work:1`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=file-save-to-cloud:work:1)
 
-# GRADIENT
+# Gradient
 
 Commands for gradient tool.
 
@@ -602,7 +602,7 @@ Reverse gradient.
 `gradient-reverse`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=gradient-reverse)
 
-# IMAGE
+# Image
 
 Commands for the image.
 
@@ -742,7 +742,7 @@ Undo last step.
 `image-undo`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=image-undo)
 
-# LAYER
+# Layer
 
 Commands for layers.
 
@@ -1058,7 +1058,7 @@ Unlock layer. Optional parameter index. If not set the selected layer will be un
 `layer-unlock:0` (unlock the bottom layer)
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=layer-unlock:0)
 
-# LENSES
+# Lens
 
 Commands for lenses.
 
@@ -1139,7 +1139,7 @@ Open spin blur lens.
 `lens-spin-blur`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=lens-spin-blur)
 
-# MODALS
+# Modal
 
 Commands for modals.
 
@@ -1326,7 +1326,7 @@ Update object mesh. Requires new mesh data as JSON object.
 `object-mesh:{ "object1": {}, "object2": {} }`
 [dev](https://custom.dev.sumo.app/?mode=dev&obj=zippo5&commands=object-mesh:{ "zippo": { "metal":0.1 } })
 
-# PANEL
+# Panel
 
 Commands for panels.
 
@@ -1361,7 +1361,7 @@ Select user panel.
 `panel-user`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=panel-user)
 
-# SELECT
+# Select
 
 Commands for select tool and selecting objects.
 
@@ -1421,7 +1421,7 @@ Perform select magic fill action.
 `select-magic-fill`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=select-magic-fill)
 
-# SHAPE
+# Shape
 
 Commands for shapes.
 
@@ -1449,7 +1449,7 @@ Send shape to back.
 `shape-send-to-back`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=shape-send-to-back)
 
-# TEXT
+# Text
 
 Commands for texts.
 
@@ -1505,7 +1505,7 @@ Align text to top of the text box.
 `text-align-top`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=text-align-top)
 
-# TOOL
+# Tool
 
 Commands for tools.
 
