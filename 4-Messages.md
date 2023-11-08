@@ -381,9 +381,9 @@ Messages for select.
 
 ```javascript
 {
-  'select-all': {}, // 
-  'select-alpha': {}, // 
-  'select-area': {}, // 
+  'select-all': {}, // user selected all pixels from the layer
+  'select-alpha': {}, // user selected all transparent pixels from the layer
+  'select-area': {}, // user selected an rectangle area...
   'select-deselect': {}, // 
   'select-duplicate': {}, // 
   'select-erase': {}, // 
