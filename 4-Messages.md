@@ -47,24 +47,24 @@ function message(message,data={}) {
 ## Adjustment
 
 ```javascript
-adjustment-b { value:float } // yellow-blue value changed from color adjustments - possible values from -1 to 1
-adjustment-brightness { value:float } // yellow-blue value changed from color adjustments - possible values from -1 to 1
-adjustment-contrast { value:float } // yellow-blue value changed from color adjustments - possible values from -1 to 1
-adjustment-exposure { value:float } // yellow-blue value changed from color adjustments - possible values from -1 to 1
-adjustment-g { value:float } // yellow-blue value changed from color adjustments - possible values from -1 to 1
-adjustment-hue { value:float } // yellow-blue value changed from color adjustments - possible values from -1 to 1
-adjustment-r { value:float } // yellow-blue value changed from color adjustments - possible values from -1 to 1
-adjustment-saturation { value:float } // yellow-blue value changed from color adjustments - possible values from -1 to 1
-adjustment-temperature { value:float } // yellow-blue value changed from color adjustments - possible values from -1 to 1
-adjustment-tint { value:float } // yellow-blue value changed from color adjustments - possible values from -1 to 1
-adjustment-vibrance { value:float } // yellow-blue value changed from color adjustments - possible values from -1 to 1
+adjustment-b { value:float } // yellow-blue value changed - possible values from -1 to 1
+adjustment-brightness { value:float } // brightness value changed - possible values from -1 to 1
+adjustment-contrast { value:float } // contrast value changed - possible values from -1 to 1
+adjustment-exposure { value:float } // exposure value changed - possible values from -1 to 1
+adjustment-g { value:float } // magenta-green value changed - possible values from -1 to 1
+adjustment-hue { value:float } // hue value changed - possible values from -1 to 1
+adjustment-r { value:float } // cyan-red value changed - possible values from -1 to 1
+adjustment-saturation { value:float } // saturation value changed - possible values from -1 to 1
+adjustment-temperature { value:float } // temperature value changed - possible values from -1 to 1
+adjustment-tint { value:float } // tint value changed - possible values from -1 to 1
+adjustment-vibrance { value:float } // vibrance value changed - possible values from -1 to 1
 ```
 
 ## AI
 
 ```javascript
-ai-create { prompt:'text' } // create mode selected from AI tool - returning prompt value
-ai-fix-face
+ai-create { prompt:'text' } // create mode selected - returning prompt value
+ai-fix-face {}
 ai-generate
 ai-instruct
 ai-prompt
@@ -280,6 +280,7 @@ lens-spin-blur
 ```javascript
 modal-about
 modal-adjust-colors
+modal-ai-fix-face
 modal-ai-images-browser
 modal-analyze-colors
 modal-canvas-size
