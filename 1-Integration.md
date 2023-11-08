@@ -27,7 +27,7 @@ If you want to show your own navigation menu or banner, you might want to use di
 Tip: You might want to modify the iframe element styles to fit the parent div without any borders or margins. 
 
 ```css
-iframe { width:100%; height:100%; margin:0; padding:0; vertical-align:bottom; display:block; frameborder:0; border:none; margin:0 }
+iframe { width:100%; height:100%; margin:0; padding:0; vertical-align:bottom; display:block; border:none; }
 ```
 
 ## Query parameters
