@@ -381,19 +381,19 @@ Messages for select.
 
 ```javascript
 {
-  'select-all': {}, // user selected all pixels from the layer
-  'select-alpha': {}, // user selected all transparent pixels from the layer
-  'select-area': areaObject, // user selected an rectangle area with select tool
-  'select-deselect': {}, // deselect the current selection if it exists
-  'select-duplicate': {}, // 
-  'select-erase': {}, // 
-  'select-invert': {}, // 
-  'select-magic-fill': {}, // 
-  'select-mode-color': {}, // 
-  'select-mode-ellipsoid': {}, // 
-  'select-mode-lasso': {}, // 
-  'select-mode-polygon': {}, // 
-  'select-mode-rectangle': {} // 
+  'select-all': {}, // all pixels was selected
+  'select-alpha': {}, // all transparent pixels was selected
+  'select-area': areaObject, // selection was made
+  'select-deselect': {}, // selection was deselected
+  'select-duplicate': {}, // content inside selection was duplicated
+  'select-erase': {}, // content inside selection was deleted
+  'select-invert': {}, // selection was inverted
+  'select-magic-fill': {}, // magic fill was performed for selection
+  'select-mode-color': {}, // tool changed to select, and mode to color
+  'select-mode-ellipsoid': {}, // tool changed to select, and mode to ellipsoid
+  'select-mode-lasso': {}, // tool changed to select, and mode to lasso
+  'select-mode-polygon': {}, // tool changed to select, and mode to polygon
+  'select-mode-rectangle': {} // tool changed to select, and mode to rectangle
 }
 ```
 
