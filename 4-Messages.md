@@ -70,7 +70,7 @@ Messages for AI.
 
 ```javascript
 {
-  'ai-create { prompt:text }, // create mode selected - returning prompt value
+  'ai-create': { prompt:text }, // create mode selected - returning prompt value
   'ai-fix-face': {}, // AI fix face command applied
   'ai-generate': { mode:text }, // AI generate button pressed
   'ai-instruct': { prompt:text }, // AI instruct mode changed
