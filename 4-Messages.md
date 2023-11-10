@@ -315,6 +315,7 @@ Messages for lens.
   'lens-kaleidoscope': {}, // kaleidoscope lens was activated
   'lens-pixelate': {}, // pixelate lens was activated
   'lens-spin-blur': {} // spin blur lens was activated
+  'lens-update': { lensObject } // lens was modified
 }
 ```
 
@@ -495,6 +496,23 @@ Example of the default area object, when a user creates a selection:
     "left": 256
 }
 ```
+
+## lensObject
+
+Example data when lens is modified:
+
+{
+    "lens": "directional-blur",
+    "control": "$blurAmount",
+    "data": {
+        "$blurAmount": 36,
+        "$blurDirection": [
+            1,
+            1
+        ],
+        "$mainInput": "user_sampler"
+    }
+}
 
 ## textObject
 
