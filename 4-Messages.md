@@ -70,7 +70,7 @@ Messages for AI.
 
 ```javascript
 {
-  'ai-create { prompt:text } // create mode selected - returning prompt value
+  'ai-create { prompt:text }, // create mode selected - returning prompt value
   'ai-fix-face': {}, // AI fix face command applied
   'ai-generate': { mode:text }, // AI generate button pressed
   'ai-instruct': { prompt:text }, // AI instruct mode changed
@@ -101,8 +101,8 @@ Messages for app.
 
 ```javascript
 {
-  'app-alert': {}, // 
-  'app-install': {}, // 
+  'app-alert': { message:text }, // alert notification was created
+  'app-install': {}, // link for app install was clicked from the modal
   'app-language': {}, // 
   'app-login': {}, // 
   'app-login-2fa': {}, // 
@@ -324,30 +324,31 @@ Messages for modal.
 
 ```javascript
 {
-  'modal-about': {}, // 
-  'modal-adjust-colors': {}, // 
-  'modal-ai-fix-face': {}, // 
-  'modal-ai-images-browser': {}, // 
-  'modal-analyze-colors': {}, // 
-  'modal-canvas-size': {}, // 
-  'modal-convert-to-coloring': {}, // 
-  'modal-image-size': {}, // 
-  'modal-import-coloring': {}, // 
-  'modal-import-mask': {}, // 
-  'modal-import-object': {}, // 
-  'modal-lenses': {}, // 
-  'modal-login': {}, // 
-  'modal-new': {}, // 
-  'modal-new-coloring': {}, // 
-  'modal-object-browser': {}, // 
-  'modal-open-from-cloud': {}, // 
-  'modal-open-from-device': {}, // 
-  'modal-open-from-url': {}, // 
-  'modal-photo': {}, // 
-  'modal-save-to-cloud': {}, // 
-  'modal-save-to-device': {}, // 
-  'modal-share': {}, // 
-  'modal-two-factor-auth': {} // 
+  'modal-about': {}, // about modal was opened
+  'modal-adjust-colors': {}, // adjust colors modal was opened
+  'modal-ai-fix-face': {}, // AI fix face modal was opened
+  'modal-ai-images-browser': {}, // AI images browser modal was opened
+  'modal-analyze-colors': {}, // analyze colors modal was opened
+  'modal-canvas-size': {}, // canvas size modal was opened
+  'modal-convert-to-coloring': {}, // convert to coloring modal was opened
+  'modal-image-size': {}, // install image size was opened
+  'modal-import-coloring': {}, // import coloring modal was opened
+  'modal-import-mask': {}, // import mask modal was opened
+  'modal-import-object': {}, // import object modal was opened
+  'modal-install': {}, // install modal was opened
+  'modal-lenses': {}, // lenses modal was opened
+  'modal-login': {}, // login modal was opened
+  'modal-new': {}, // new modal was opened
+  'modal-new-coloring': {}, // new coloring modal was opened
+  'modal-object-browser': {}, // object browser modal was opened
+  'modal-open-from-cloud': {}, // open from cloud modal was opened
+  'modal-open-from-device': {}, // open from device modal was opened
+  'modal-open-from-url': {}, // open from url modal was opened
+  'modal-photo': {}, // photo modal was opened
+  'modal-save-to-cloud': {}, // save to cloud modal was opened
+  'modal-save-to-device': {}, // save to device modal was opened
+  'modal-share': {}, // share modal was opened
+  'modal-two-factor-auth': {} // two factor auth modal was opened
 }
 ```
 
