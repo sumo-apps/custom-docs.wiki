@@ -256,9 +256,8 @@ Messages for layer.
 
 ```javascript
 {
-  'layer-add': {}, // 
-  'layer-add-color': {}, // 
-  'layer-add-mask': {}, // 
+  'layer-add': {}, // new layer was added
+  'layer-add-color': {}, // new color layer was added
   'layer-analyze-colors': {}, // 
   'layer-blending-mode': {}, // 
   'layer-brush-texture': {}, // 
@@ -290,7 +289,7 @@ Messages for layer.
   'layer-rotate-90-ccw': {}, // 
   'layer-scale-to-cover': {}, // 
   'layer-scale-to-fit': {}, // 
-  'layer-select': {}, // 
+  'layer-select': { id:int, layers:layersObject }, // layer was selected
   'layer-show': {}, // 
   'layer-toggle': {}, // 
   'layer-toggle-lock': {}, // 
@@ -497,10 +496,45 @@ Example of the default area object, when a user creates a selection:
 }
 ```
 
+## layersObject
+
+Example of layers object with only one layer:
+
+```javascript
+[
+    {
+        "active": false,
+        "deleted": false,
+        "height": 1080,
+        "id": 1,
+        "locked": false,
+        "matrix": [
+            1080,
+            0,
+            0,
+            1080,
+            0,
+            0
+        ],
+        "mode": "normal",
+        "name": "Layer 1",
+        "opacity": 1,
+        "transformed": false,
+        "transformed_angle": 0,
+        "transformed_height": 1080,
+        "transformed_width": 1080,
+        "type": "raster",
+        "visible": true,
+        "width": 1080
+    }
+]
+```
+
 ## lensObject
 
 Example data when lens is modified:
 
+```javascript
 {
     "lens": "directional-blur",
     "control": "$blurAmount",
@@ -513,6 +547,7 @@ Example data when lens is modified:
         "$mainInput": "user_sampler"
     }
 }
+```
 
 ## textObject
 
