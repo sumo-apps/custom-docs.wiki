@@ -90,8 +90,8 @@ Messages for API.
 
 ```javascript
 {
-  'api-data': {}, // 
-  'api-save': {} // 
+  'api-data': { apiObject }, // API saving was competed
+  'api-save': {} // API saving was initiated via command
 }
 ```
 
@@ -456,6 +456,29 @@ Messages for tool.
 ```
 
 # Objects
+
+Examples of objects returned by some messages.
+
+## apiObject
+
+Example of the API object when saving the default image:
+
+```javascript
+{
+    "bg": "#ffffff",
+    "blend": "normal",
+    "color": "",
+    "height": 1080,
+    "mask": "",
+    "maskmode": 0,
+    "name": "Untitled",
+    "obj": "",
+    "opt": "",
+    "target": "parent",
+    "width": 1080,
+    "image": "data:image/png;base64,..."
+}
+```
 
 ## areaObject
 
