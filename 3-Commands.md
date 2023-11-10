@@ -758,13 +758,6 @@ Show add color layer modal or add new color layer using hex color as parameter.
 `layer-add-color:ff0000`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=layer-add-color:ff0000)
 
-## layer-add-mask
-
-Add layer mask from url. Required parameter url to png image to use as a mask.
-
-`layer-add-mask:url`
-[dev](https://custom.dev.sumo.app/?mode=dev&commands=layer-add-mask:https://inni.com/images/mask.png)
-
 ## layer-analyze-colors
 
 Analyze layer colors and add them to used colors for the color picker.
@@ -914,10 +907,10 @@ Import image to layer from device.
 
 ## layer-import-mask
 
-Import mask to layer.
+Add layer mask from url. Required parameter url to png image to use as a mask.
 
-`layer-import-mask`
-[dev](https://custom.dev.sumo.app/?mode=dev&commands=layer-import-mask)
+`layer-import-mask:url`
+[dev](https://custom.dev.sumo.app/?mode=dev&commands=layer-import-mask:https://inni.com/images/mask.png)
 
 ## layer-import-url
 
@@ -1216,6 +1209,13 @@ Show import coloring modal.
 
 `modal-import-coloring`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=modal-import-coloring)
+
+## modal-import-mask
+
+Show import mask file system modal. 
+
+`modal-import-mask`
+[dev](https://custom.dev.sumo.app/?mode=dev&commands=modal-import-mask)
 
 ## modal-import-object
 
