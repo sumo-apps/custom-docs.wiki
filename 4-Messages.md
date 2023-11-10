@@ -357,7 +357,7 @@ Messages for object.
 
 ```javascript
 {
-  'object-mesh': {}, // mesh was updated via [command](https://github.com/sumo-apps/custom-docs/wiki/3-Commands#object-mesh)
+  'object-mesh': {}, // mesh was updated via command
   'object-ready': {} // object was loaded and generated
 }
 ```
@@ -368,7 +368,7 @@ Messages for panel.
 
 ```javascript
 {
-  'panel-close': { panel:'' }, // panel was closed via [command](https://github.com/sumo-apps/custom-docs/wiki/3-Commands#panel-close)
+  'panel-close': { panel:'' }, // panel was closed via command
   'panel-info': { visible:boolean }, // info panel was opened or closed
   'panel-layers': { visible:boolean }, // layer panel was opened or closed
   'panel-user': { visible:boolean } // user panel was opened or closed
