@@ -70,17 +70,17 @@ Messages for AI.
 
 ```javascript
 {
-  'ai-create { prompt:'' } // create mode selected - returning prompt value
+  'ai-create { prompt:text } // create mode selected - returning prompt value
   'ai-fix-face': {}, // AI fix face command applied
-  'ai-generate': {}, // 
-  'ai-instruct': {}, // 
-  'ai-prompt': {}, // 
-  'ai-prompt-negative': {}, // 
-  'ai-prompt-randomize': {}, // 
-  'ai-reimagine': {}, // 
-  'ai-remove-background': {}, // 
-  'ai-scale-and-enhance': {}, // 
-  'ai-scale-up': {} // 
+  'ai-generate': { mode:text }, // AI generate button pressed
+  'ai-instruct': { prompt:text }, // AI instruct mode changed
+  'ai-prompt': { prompt:text }, // AI prompt was changed via command
+  'ai-prompt-negative': { prompt:text }, // AI negative prompt was changed via command
+  'ai-prompt-randomize': {}, // AI prompt was randomised
+  'ai-reimagine': { prompt:text }, // // AI reimagine mode changed
+  'ai-remove-background': {}, // AI remove background command was performed
+  'ai-scale-and-enhance': {}, // AI scale and enhance command was performed
+  'ai-scale-up': {} // AI scale up command was performed
 }
 ```
 
