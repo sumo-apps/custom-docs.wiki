@@ -304,17 +304,17 @@ Messages for lens.
 
 ```javascript
 {
-  'lens-burn': {}, // 
-  'lens-clarity': {}, // 
-  'lens-clear': {}, // 
-  'lens-cmyk-halftone': {}, // 
-  'lens-difference-of-gaussian': {}, // 
-  'lens-directional-blur': {}, // 
-  'lens-displace': {}, // 
-  'lens-hexallate': {}, // 
-  'lens-kaleidoscope': {}, // 
-  'lens-pixelate': {}, // 
-  'lens-spin-blur': {} // 
+  'lens-burn': {}, // lenses was burnt to layer
+  'lens-clarity': {}, // clarity lens was activated
+  'lens-clear': {}, // clear lens was activated
+  'lens-cmyk-halftone': {}, // cmyk halftone lens was activated
+  'lens-difference-of-gaussian': {}, // difference of gaussian lens was activated
+  'lens-directional-blur': {}, // directional blur lens was activated
+  'lens-displace': {}, // displace lens was activated
+  'lens-hexallate': {}, // hexallate lens was activated
+  'lens-kaleidoscope': {}, // kaleidoscope lens was activated
+  'lens-pixelate': {}, // pixelate lens was activated
+  'lens-spin-blur': {} // spin blur lens was activated
 }
 ```
 
