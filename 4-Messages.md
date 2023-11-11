@@ -274,26 +274,26 @@ Messages for layer.
   'layer-flip-horizontal': {}, // layer was flipped horizontal
   'layer-flip-vertical': {}, // layer was flipped vertical
   'layer-generate': {}, // layer list was generated
-  'layer-hide': {}, // layer was hided
+  'layer-hide': { id:int, index:int }, // layer was hided
   'layer-import': {}, // image import for layer was initiated
   'layer-import-mask': {}, // mask was imported to layer
   'layer-import-url': { url:text }, // image was imported from url to layer 
   'layer-invert-colors': {}, // layer colors were inverted
   'layer-lock': { layers: layersObject }, // layer was locked
   'layer-merge-down': {}, // layer was merged down
-  'layer-name': {}, // 
-  'layer-move': {}, // 
-  'layer-paste': {}, // 
-  'layer-rotate-180': {}, // 
-  'layer-rotate-90': {}, // 
-  'layer-rotate-90-ccw': {}, // 
-  'layer-scale-to-cover': {}, // 
-  'layer-scale-to-fit': {}, // 
+  'layer-name': {}, // layer name was changed
+  'layer-move': {}, // layer was moved via commands
+  'layer-paste': {}, // clipboard was pasted to layer
+  'layer-rotate-180': {}, // layer was rotated 180 degrees
+  'layer-rotate-90': {}, // layer was rotated 90 degrees clockwise
+  'layer-rotate-90-ccw': {}, // layer was rotated 90 degrees counter clockwise
+  'layer-scale-to-cover': {}, // layer was scaled to cover the canvas
+  'layer-scale-to-fit': {}, // layer was scaled to fit inside the canvas
   'layer-select': { id:int, layers:layersObject }, // layer was selected
-  'layer-show': {}, // 
-  'layer-toggle': {}, // 
-  'layer-toggle-lock': {}, // 
-  'layer-unlock': {} // 
+  'layer-show': { id:int, index:int }, // layer was made visible
+  'layer-toggle': {}, // layer was toggled (show/hide) via command
+  'layer-toggle-lock': {}, // layer was toggled (lock) via command
+  'layer-unlock': {} // layer was unlocked via command
 }
 ```
 
