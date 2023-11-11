@@ -257,30 +257,30 @@ Messages for layer.
 ```javascript
 {
   'layer-add': {}, // new layer was added
-  'layer-add-color': {}, // new color layer was added
-  'layer-analyze-colors': {}, // 
-  'layer-blending-mode': {}, // 
-  'layer-brush-texture': {}, // 
-  'layer-brush-tip': {}, // 
-  'layer-center': {}, // 
-  'layer-clear': {}, // 
-  'layer-copy': {}, // 
-  'layer-copy-selection': {}, // 
-  'layer-cut': {}, // 
-  'layer-delete': {}, // 
-  'layer-duplicate': {}, // 
-  'layer-export': {}, // 
-  'layer-export-all': {}, // 
-  'layer-flip-horizontal': {}, // 
-  'layer-flip-vertical': {}, // 
-  'layer-generate': {}, // 
-  'layer-hide': {}, // 
-  'layer-import': {}, // 
-  'layer-import-mask': {}, // 
-  'layer-import-url': {}, // 
-  'layer-invert-colors': {}, // 
-  'layer-lock': {}, // 
-  'layer-merge-down': {}, // 
+  'layer-add-color': { color:hex }, // new color layer was added
+  'layer-analyze-colors': {}, // colors was analysed from the layer
+  'layer-blending-mode': { mode:text }, // blending mode for layer was changed
+  'layer-brush-texture': {}, // layer was converted into texture brush
+  'layer-brush-tip': {}, // layer was converted into brush tip
+  'layer-center': {}, // layer was centered
+  'layer-clear': {}, // layer content was cleared
+  'layer-copy': {}, // layer content was copied
+  'layer-copy-selection': {}, // selection was copied from the layer
+  'layer-cut': {}, // layer content was cut
+  'layer-delete': {}, // layer was deleted
+  'layer-duplicate': {}, // layer was duplicated
+  'layer-export': {}, // layer was exported
+  'layer-export-all': {}, // all layers were exported
+  'layer-flip-horizontal': {}, // layer was flipped horizontal
+  'layer-flip-vertical': {}, // layer was flipped vertical
+  'layer-generate': {}, // layer list was generated
+  'layer-hide': {}, // layer was hided
+  'layer-import': {}, // image import for layer was initiated
+  'layer-import-mask': {}, // mask was imported to layer
+  'layer-import-url': { url:text }, // image was imported from url to layer 
+  'layer-invert-colors': {}, // layer colors were inverted
+  'layer-lock': { layers: layersObject }, // layer was locked
+  'layer-merge-down': {}, // layer was merged down
   'layer-name': {}, // 
   'layer-move': {}, // 
   'layer-paste': {}, // 
