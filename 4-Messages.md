@@ -132,37 +132,37 @@ Messages for brush.
 
 ```javascript
 {
-  'brush-angle-random': { value:int }, // brush angle random value was modified - value is from 0 to 100.
+  'brush-angle-random': { value:int }, // brush angle random value was modified - value is from 0 to 100
   'brush-color': { hex:hex, rgb:rgbObject }, // main (brush) color was changed
-  'brush-color-random': {}, // 
-  'brush-color-shortcut': {}, // 
-  'brush-drawing-assist': {}, // 
-  'brush-dynamics': {}, // 
-  'brush-dynamics-scale': {}, // 
-  'brush-fade-in': {}, // 
-  'brush-fade-out': {}, // 
-  'brush-gravity': {}, // 
-  'brush-hue': {}, // 
-  'brush-ink-fade': {}, // 
-  'brush-jitter': {}, // 
-  'brush-light': {}, // 
-  'brush-livestroke': {}, // 
+  'brush-color-random': { value:int }, // brush color random value was modified - value is from 0 to 100
+  'brush-color-shortcut': { hex:hex, rgb:rgbObject }, // brush color shortcut added
+  'brush-drawing-assist': {}, // drawing assist was opened via command
+  'brush-dynamics': { value:int }, // brush dynamics value was modified - value is from -100 to 100
+  'brush-dynamics-scale': { value:int }, // brush dynamics scale value was modified - value is from 0 to 100
+  'brush-fade-in': { value:int }, // brush fade in value was modified - value is from 0 to 512
+  'brush-fade-out': { value:int }, // brush fade out value was modified - value is from 0 to 512
+  'brush-gravity': { enabled:boolean }, // brush gravity drawing assist was enabled or disabled
+  'brush-hue': { value:degrees }, // brush hue was modified - value is from 0 to 360
+  'brush-ink-fade': { value:int }, // brush ink fade value was modified - value is from 0 to 100
+  'brush-jitter': { value:int }, // brush jitter value was modified - value is from 0 to 30
+  'brush-light': { value:int }, // brush lightness was modified - value is from 0 to 30
+  'brush-livestroke': { enabled:boolean }, // brush live stroke drawing assist was enabled or disabled
   'brush-load': {}, // 
   'brush-opacity': {}, // 
-  'brush-perspective': {}, // 
+  'brush-perspective': { enabled:boolean }, // brush perspective drawing assist was enabled or disabled
   'brush-preset': {}, // 
   'brush-preset-delete': {}, // 
   'brush-preset-save': {}, // 
   'brush-pressure': {}, // 
-  'brush-rotate': {}, // 
+  'brush-rotate': { value:int }, // brush rotate value was modified - value is from 0 to 100
   'brush-saturation': {}, // 
   'brush-save-color-swa': {}, // 
   'brush-scale-random': {}, // 
   'brush-set-color': {}, // 
   'brush-size': {}, // 
   'brush-spacing': {}, // 
-  'brush-spinner': {}, // 
-  'brush-symmetry': {} // 
+  'brush-spinner': { enabled:boolean }, // brush spinner drawing assist was enabled or disabled
+  'brush-symmetry': { points:int }, // brush symmetry drawing assist was modified (amount of points)
 }
 ```
 
