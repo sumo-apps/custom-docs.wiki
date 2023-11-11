@@ -132,8 +132,8 @@ Messages for brush.
 
 ```javascript
 {
-  'brush-angle-random': {}, // 
-  'brush-color': {}, // 
+  'brush-angle-random': { value:int }, // brush angle random value was modified - value is from 0 to 100.
+  'brush-color': { hex:hex, rgb:rgbObject }, // main (brush) color was changed
   'brush-color-random': {}, // 
   'brush-color-shortcut': {}, // 
   'brush-drawing-assist': {}, // 
@@ -652,6 +652,18 @@ Example data when lens is modified:
         ],
         "$mainInput": "user_sampler"
     }
+}
+```
+
+## rgbObject
+
+Example of rgb object:
+
+```javascript
+{
+    "r": 255,
+    "g": 0,
+    "b": 0
 }
 ```
 
