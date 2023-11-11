@@ -693,7 +693,26 @@ Example of user object:
 
 Example of work object:
 
+```javascript
 {
-    "slug": "kuusamo",
-    "snapshot": null
+    "app": "paint",
+    "format": "sumo",
+    "version": 10,
+    "image": "data:image/png;base64,...",
+    "date": "2022-09-19T15:53:54.784Z",
+    "name": "Kuusamo",
+    "description": "",
+    "user": {
+        "slug": "laurikou",
+        "profile_url": "https://sumo.app/users/laurikou",
+        "description": null,
+        "license": "edu",
+        "name": "Lauri",
+        "username": "Laurikou",
+        "email_verified": true,
+        "profile_photo_url": "https://gravatar.com/userimage/151801248/c5503ee9acd901861daccb5e95788ea3.jpeg?size=256"
+    },
+    "data": "data:application/octet-stream;base64,...",
+    "uiStuff": "{\"currentColor\":\"#004c99\",\"latestColorsUsed\":[\"#004c99\"],...}"
 }
+```
