@@ -90,7 +90,7 @@ Messages for API.
 
 ```javascript
 {
-  'api-data': { apiObject }, // API saving was competed
+  'api-data': apiObject, // API saving was competed
   'api-save': {} // API saving was initiated via command
 }
 ```
@@ -116,8 +116,8 @@ Messages for app.
   'app-robot': { element:string, action:string }, // automated action was performed
   'app-shortcut': { id:string, command:sting }, // shortcut action was performed
   'app-start': { parameters:string, defaults:kimonoObject }, // app was started
-  'app-style': {}, // 
-  'app-user': {}, // 
+  'app-style': { element:string, parameter:string, value:string }, // element style was updated
+  'app-user': userData, // user data received from sumo
   'app-view-toggle': {}, // 
   'app-work': {}, // 
   'app-work-name': {}, // 
@@ -314,7 +314,7 @@ Messages for lens.
   'lens-kaleidoscope': {}, // kaleidoscope lens was activated
   'lens-pixelate': {}, // pixelate lens was activated
   'lens-spin-blur': {} // spin blur lens was activated
-  'lens-update': { lensObject } // lens was modified
+  'lens-update': lensObject // lens was modified
 }
 ```
 
@@ -665,5 +665,26 @@ Example of the default text object, when a user clicks on canvas:
         "size": 64,
         "text": "Text"
     }
+}
+```
+
+## userObject
+
+Example of user object:
+
+```javascript
+{
+    "slug": "laurikou",
+    "profile_url": "https://sumo.app/users/laurikou",
+    "description": null,
+    "license": "edu",
+    "name": "Lauri",
+    "email": "l***@koutaniemi.com",
+    "username": "Laurikou",
+    "email_verified": true,
+    "payment_ok": true,
+    "profile_photo_url": "https://gravatar.com/userimage/151801248/c5503ee9acd901861daccb5e95788ea3.jpeg?size=256",
+    "is_teacher": true,
+    "credit_count": 405
 }
 ```
