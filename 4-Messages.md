@@ -50,17 +50,17 @@ Messages for adjustments.
 
 ```javascript
 {
-  'adjustment-b': { value:float }, // yellow-blue value changed - possible values from -1 to 1
-  'adjustment-brightness': { value:float }, // brightness value changed - possible values from -1 to 1
-  'adjustment-contrast': { value:float }, // contrast value changed - possible values from -1 to 1
-  'adjustment-exposure': { value:float }, // exposure value changed - possible values from -1 to 1
-  'adjustment-g': { value:float }, // magenta-green value changed - possible values from -1 to 1
-  'adjustment-hue': { value:float }, // hue value changed - possible values from -1 to 1
-  'adjustment-r': { value:float }, // cyan-red value changed - possible values from -1 to 1
-  'adjustment-saturation': { value:float }, // saturation value changed - possible values from -1 to 1
-  'adjustment-temperature': { value:float }, // temperature value changed - possible values from -1 to 1
-  'adjustment-tint': { value:float }, // tint value changed - possible values from -1 to 1
-  'adjustment-vibrance': { value:float } // vibrance value changed - possible values from -1 to 1
+  'adjustment-b': { value:float }, // yellow-blue value changed - value is from -1 to 1
+  'adjustment-brightness': { value:float }, // brightness value changed - value is from -1 to 1
+  'adjustment-contrast': { value:float }, // contrast value changed - value is from -1 to 1
+  'adjustment-exposure': { value:float }, // exposure value changed - value is from -1 to 1
+  'adjustment-g': { value:float }, // magenta-green value changed - value is from -1 to 1
+  'adjustment-hue': { value:float }, // hue value changed - value is from -1 to 1
+  'adjustment-r': { value:float }, // cyan-red value changed - value is from -1 to 1
+  'adjustment-saturation': { value:float }, // saturation value changed - value is from -1 to 1
+  'adjustment-temperature': { value:float }, // temperature value changed - value is from -1 to 1
+  'adjustment-tint': { value:float }, // tint value changed - value is from -1 to 1
+  'adjustment-vibrance': { value:float } // vibrance value changed - value is from -1 to 1
 }
 ```
 
@@ -70,14 +70,14 @@ Messages for AI.
 
 ```javascript
 {
-  'ai-create': { prompt:text }, // create mode selected - returning prompt value
+  'ai-create': { prompt:string }, // create mode selected
   'ai-fix-face': {}, // AI fix face command applied
-  'ai-generate': { mode:text }, // AI generate button pressed
-  'ai-instruct': { prompt:text }, // AI instruct mode changed
-  'ai-prompt': { prompt:text }, // AI prompt was changed via command
-  'ai-prompt-negative': { prompt:text }, // AI negative prompt was changed via command
+  'ai-generate': { mode:string }, // AI generate button pressed
+  'ai-instruct': { prompt:string }, // AI instruct mode changed
+  'ai-prompt': { prompt:string }, // AI prompt was changed via command
+  'ai-prompt-negative': { prompt:string }, // AI negative prompt was changed via command
   'ai-prompt-randomize': {}, // AI prompt was randomised
-  'ai-reimagine': { prompt:text }, // // AI reimagine mode changed
+  'ai-reimagine': { prompt:string }, // // AI reimagine mode changed
   'ai-remove-background': {}, // AI remove background command was performed
   'ai-scale-and-enhance': {}, // AI scale and enhance command was performed
   'ai-scale-up': {} // AI scale up command was performed
@@ -101,17 +101,17 @@ Messages for app.
 
 ```javascript
 {
-  'app-alert': { message:text }, // alert notification was created
+  'app-alert': { message:string }, // alert notification was created
   'app-install': {}, // link for app install was clicked from the modal
-  'app-language': {}, // 
-  'app-login': {}, // 
-  'app-login-2fa': {}, // 
-  'app-logout': {}, // 
-  'app-message': {}, // 
-  'app-notification-all': {}, // 
-  'app-notification-see': {}, // 
-  'app-ready': {}, // 
-  'app-reset': {}, // 
+  'app-language': { language:string }, // language was changed
+  'app-login': {}, // login attempt was started
+  'app-login-2fa': {}, // login attempt was started with 2fa
+  'app-logout': {}, // logout action was performed
+  'app-message': {}, // message was displayed via commands
+  'app-notification-all': {}, // all notifications was marked seen
+  'app-notification-see': { id:string }, // notification was marked as seen
+  'app-ready': { app:string, mode:string }, // app was initiated
+  'app-reset': {}, // app was reseted to query parameter defaults
   'app-reset-user-data': {}, // 
   'app-robot': {}, // 
   'app-shortcut': {}, // 
@@ -277,7 +277,7 @@ Messages for layer.
   'layer-hide': { id:int, index:int }, // layer was hided
   'layer-import': {}, // image import for layer was initiated
   'layer-import-mask': {}, // mask was imported to layer
-  'layer-import-url': { url:text }, // image was imported from url to layer 
+  'layer-import-url': { url:url }, // image was imported from url to layer 
   'layer-invert-colors': {}, // layer colors were inverted
   'layer-lock': { layers: layersObject }, // layer was locked
   'layer-merge-down': {}, // layer was merged down
@@ -369,7 +369,7 @@ Messages for panel.
 
 ```javascript
 {
-  'panel-close': { panel:'' }, // panel was closed via command
+  'panel-close': { panel:string }, // panel was closed via command
   'panel-info': { visible:boolean }, // info panel was opened or closed
   'panel-layers': { visible:boolean }, // layer panel was opened or closed
   'panel-user': { visible:boolean } // user panel was opened or closed
@@ -432,27 +432,27 @@ Messages for tool.
 
 ```javascript
 {
-  'tool-adjustmentbrush': { mode:'' }, // tool changed to adjustment brush - possible values '' or 'pro'
-  'tool-ai': { mode:'' }, // tool changed to ai - possible values '' or 'pro'
-  'tool-brush': { mode:'' }, // tool changed to brush - possible values '' or 'pro'
-  'tool-circle': { mode:'' }, // shape tool changed to circle mode - possible values '' or 'pro'
-  'tool-color': { mode:'' }, // select tool changed to color mode - possible values '' or 'pro'
-  'tool-crop': { mode:'' }, // tool changed to crop - possible values '' or 'pro'
-  'tool-dashedline': { mode:'' }, // tool changed to dashed line - possible values '' or 'pro'
-  'tool-ellipsoid': { mode:'' }, // select tool changed to ellipsoid mode - possible values '' or 'pro'
-  'tool-eraser': { mode:'' }, // tool changed to eraser - possible values '' or 'pro'
-  'tool-eyedropper': { mode:'' }, // tool changed to eye dropper - possible values '' or 'pro'
-  'tool-gradient': { mode:'' }, // tool changed to gradient - possible values '' or 'pro'
-  'tool-lasso': { mode:'' }, // select tool changed to lasso mode - possible values '' or 'pro'
-  'tool-move': { mode:'' }, // tool changed to move - possible values '' or 'pro'
-  'tool-paintbucket': { mode:'' }, // tool changed to paint bucket - possible values '' or 'pro'
-  'tool-polygon': { mode:'' }, // shape tool changed to polygon mode - possible values '' or 'pro'
-  'tool-rectangle': { mode:'' }, // shape tool changed to rectangle mode - possible values '' or 'pro'
-  'tool-secondary': { mode:'' }, // selected tool changed to secondary tool - possible values '' or 'pro'
-  'tool-select': { mode:'' }, // tool changed to select - possible values '' or 'pro'
-  'tool-smudge': { mode:'' }, // tool changed to smudge - possible values '' or 'pro'
-  'tool-star': { mode:'' }, // shape tool changed to star mode - possible values '' or 'pro'
-  'tool-text': { mode:'' } // tool changed to text - possible values '' or 'pro'
+  'tool-adjustmentbrush': { mode:string }, // tool changed to adjustment brush - mode is '' or 'pro'
+  'tool-ai': { mode:string }, // tool changed to ai - mode is '' or 'pro'
+  'tool-brush': { mode:string }, // tool changed to brush - mode is '' or 'pro'
+  'tool-circle': { mode:string }, // shape tool changed to circle mode - mode is '' or 'pro'
+  'tool-color': { mode:string }, // select tool changed to color mode - mode is '' or 'pro'
+  'tool-crop': { mode:string }, // tool changed to crop - mode is '' or 'pro'
+  'tool-dashedline': { mode:string }, // tool changed to dashed line - mode is '' or 'pro'
+  'tool-ellipsoid': { mode:string }, // select tool changed to ellipsoid mode - mode is '' or 'pro'
+  'tool-eraser': { mode:string }, // tool changed to eraser - mode is '' or 'pro'
+  'tool-eyedropper': { mode:string }, // tool changed to eye dropper - mode is '' or 'pro'
+  'tool-gradient': { mode:string }, // tool changed to gradient - mode is '' or 'pro'
+  'tool-lasso': { mode:string }, // select tool changed to lasso mode - mode is '' or 'pro'
+  'tool-move': { mode:string }, // tool changed to move - mode is '' or 'pro'
+  'tool-paintbucket': { mode:string }, // tool changed to paint bucket - mode is '' or 'pro'
+  'tool-polygon': { mode:string }, // shape tool changed to polygon mode - mode is '' or 'pro'
+  'tool-rectangle': { mode:string }, // shape tool changed to rectangle mode - mode is '' or 'pro'
+  'tool-secondary': { mode:string }, // selected tool changed to secondary tool - mode is '' or 'pro'
+  'tool-select': { mode:string }, // tool changed to select - mode is '' or 'pro'
+  'tool-smudge': { mode:string }, // tool changed to smudge - mode is '' or 'pro'
+  'tool-star': { mode:string }, // shape tool changed to star mode - mode is '' or 'pro'
+  'tool-text': { mode:string } // tool changed to text - mode is '' or 'pro'
 }
 ```
 
