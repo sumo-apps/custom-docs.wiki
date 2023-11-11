@@ -147,20 +147,18 @@ Messages for brush.
   'brush-jitter': { value:int }, // brush jitter value was modified - value is from 0 to 30
   'brush-light': { value:int }, // brush lightness was modified - value is from 0 to 30
   'brush-livestroke': { enabled:boolean }, // brush live stroke drawing assist was enabled or disabled
-  'brush-load': {}, // 
-  'brush-opacity': {}, // 
+  'brush-load': { brush:int }, // brush loaded via command - brush is an id of the brush (for ex. 1002)
+  'brush-opacity': { value:int }, // brush opacity value was modified - value is from 0 to 100
   'brush-perspective': { enabled:boolean }, // brush perspective drawing assist was enabled or disabled
-  'brush-preset': {}, // 
-  'brush-preset-delete': {}, // 
-  'brush-preset-save': {}, // 
-  'brush-pressure': {}, // 
+  'brush-preset': { brushObject }, // brush preset was changed
+  'brush-preset-delete': { brushObject }, // custom brush preset was deleted
+  'brush-preset-save': { brushObject }, // custom brush preset was saved
+  'brush-pressure': { value:int }, // brush pressure value was modified - value is from 0 to 200
   'brush-rotate': { value:int }, // brush rotate value was modified - value is from 0 to 100
-  'brush-saturation': {}, // 
-  'brush-save-color-swa': {}, // 
-  'brush-scale-random': {}, // 
-  'brush-set-color': {}, // 
-  'brush-size': {}, // 
-  'brush-spacing': {}, // 
+  'brush-saturation': { value:int }, // brush saturation value was modified - value is from 0 to 100
+  'brush-scale-random': { value:int }, // brush scale random value was modified - value is from 0 to 100
+  'brush-size': { value:int }, // brush size value was modified - value is from 0 to 256/512
+  'brush-spacing': { value:int }, // brush spacing value was modified - value is from 0 to 200
   'brush-spinner': { enabled:boolean }, // brush spinner drawing assist was enabled or disabled
   'brush-symmetry': { points:int }, // brush symmetry drawing assist was modified (amount of points)
 }
@@ -329,6 +327,7 @@ Messages for modal.
   'modal-ai-fix-face': {}, // AI fix face modal was opened
   'modal-ai-images-browser': {}, // AI images browser modal was opened
   'modal-analyze-colors': {}, // analyze colors modal was opened
+  'modal-brush-preset-delete': {}, // brush preset modal was opened
   'modal-canvas-size': {}, // canvas size modal was opened
   'modal-convert-to-coloring': {}, // convert to coloring modal was opened
   'modal-image-size': {}, // install image size was opened
@@ -493,6 +492,20 @@ Example of the default area object, when a user creates a selection:
     "right": 256,
     "bottom": 256,
     "left": 256
+}
+```
+
+## brushObject
+
+Example of the brush object.
+
+```javascript
+{
+    "id": 3010,
+    "name": "Fire Stripes",
+    "category": "multicolor",
+    "url": "https://cdn.sumo.app/brush_packages/multicolor/fire_stripes.lzma",
+    "image": "https://cdn.sumo.app/brush_packages/multicolor/fire_stripes.png"
 }
 ```
 
