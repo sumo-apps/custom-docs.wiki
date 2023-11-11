@@ -173,10 +173,10 @@ Messages for canvas.
 ```javascript
 {
   'canvas-click': { click:clickObject, layer:layerObject }, // canvas was clicked
-  'canvas-drop-image': {}, //  
-  'canvas-drop-pdf': {}, // 
-  'canvas-drop-zip': {}, // 
-  'canvas-new': {} // 
+  'canvas-drop-image': {}, // image was dropped to canvas
+  'canvas-drop-pdf': {}, // pdf was dropped to canvas
+  'canvas-drop-zip': {}, // 3d model (zip) was dropped to canvas
+  'canvas-new': { width:int, height:int, bg:hex } // new canvas was created
 }
 ```
 
