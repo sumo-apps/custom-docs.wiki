@@ -215,8 +215,9 @@ Messages for gradient.
 
 ```javascript
 {
-  'gradient-randomize': {}, // 
-  'gradient-reverse': {} // 
+  'gradient-randomize': {}, // gradient randomize button was pressed
+  'gradient-reverse': {} // gradient reverse button was pressed
+}
 ```
 
 ## Image
