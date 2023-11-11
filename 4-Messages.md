@@ -172,8 +172,8 @@ Messages for canvas.
 
 ```javascript
 {
-  'canvas-click': {}, // 
-  'canvas-drop-image': {}, // 
+  'canvas-click': { click:clickObject, layer:layerObject }, // canvas was clicked
+  'canvas-drop-image': {}, //  
   'canvas-drop-pdf': {}, // 
   'canvas-drop-zip': {}, // 
   'canvas-new': {} // 
@@ -496,6 +496,34 @@ Example of the default area object, when a user creates a selection:
 }
 ```
 
+## clickObject
+
+Example of the click object, when user clicks the canvas.
+
+```javascript
+{
+    "canvas": {
+        "x": 1095.0078125,
+        "y": 647.734375
+    },
+    "color": [
+        1,
+        1,
+        1,
+        1
+    ],
+    "content": {
+        "x": 784.980712890625,
+        "y": 435.7842102050781
+    },
+    "hit": {
+        "label": "none"
+    },
+    "onlayer": 1,
+    "onlayer_noalpha": 2
+}
+```
+
 ## kimonoObject
 
 Kimono global object default values. Can be accessed using kimono[value], for ex. kimono.lang.
@@ -564,37 +592,47 @@ Kimono global object default values. Can be accessed using kimono[value], for ex
 }
 ```
 
+## layerObject
+
+Example of layer object:
+
+```javascript
+{
+    "active": false,
+    "deleted": false,
+    "height": 1080,
+    "id": 1,
+    "locked": false,
+    "matrix": [
+        1080,
+        0,
+        0,
+        1080,
+        0,
+        0
+    ],
+    "mode": "normal",
+    "name": "Layer 1",
+    "opacity": 1,
+    "transformed": false,
+    "transformed_angle": 0,
+    "transformed_height": 1080,
+    "transformed_width": 1080,
+    "type": "raster",
+    "visible": true,
+    "width": 1080
+}
+```
+
 ## layersObject
 
-Example of layers object with only one layer:
+Example of layers object with three layer:
 
 ```javascript
 [
-    {
-        "active": false,
-        "deleted": false,
-        "height": 1080,
-        "id": 1,
-        "locked": false,
-        "matrix": [
-            1080,
-            0,
-            0,
-            1080,
-            0,
-            0
-        ],
-        "mode": "normal",
-        "name": "Layer 1",
-        "opacity": 1,
-        "transformed": false,
-        "transformed_angle": 0,
-        "transformed_height": 1080,
-        "transformed_width": 1080,
-        "type": "raster",
-        "visible": true,
-        "width": 1080
-    }
+    layerObject,
+    layerObject,
+    layerObject,
 ]
 ```
 
