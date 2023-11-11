@@ -112,10 +112,10 @@ Messages for app.
   'app-notification-see': { id:string }, // notification was marked as seen
   'app-ready': { app:string, mode:string }, // app was initiated
   'app-reset': {}, // app was reseted to query parameter defaults
-  'app-reset-user-data': {}, // 
-  'app-robot': {}, // 
-  'app-shortcut': {}, // 
-  'app-start': {}, // 
+  'app-reset-user-data': {}, // user ui data in cloud was cleared
+  'app-robot': { element:string, action:string }, // automated action was performed
+  'app-shortcut': { id:string, command:sting }, // shortcut action was performed
+  'app-start': { parameters:string, defaults:kimonoObject }, // app was started
   'app-style': {}, // 
   'app-user': {}, // 
   'app-view-toggle': {}, // 
@@ -493,6 +493,74 @@ Example of the default area object, when a user creates a selection:
     "right": 256,
     "bottom": 256,
     "left": 256
+}
+```
+
+## kimonoObject
+
+Kimono global object default values. Can be accessed using kimono[value], for ex. kimono.lang.
+
+```javascript
+{
+    "app": "paint",
+    "assist": "",
+    "backup": false,
+    "beta": false,
+    "bg": "#ffffff",
+    "blend": "normal",
+    "brush": "1001",
+    "brushsize": 15,
+    "buttons": "Start Painting;Open Image:image;Try Coloring:color",
+    "cdn": "",
+    "cloud": true,
+    "color": "",
+    "commands": "",
+    "content": "",
+    "desc": "",
+    "dev": true,
+    "dock": true,
+    "exit": false,
+    "expo": false,
+    "height": 1024,
+    "icon": "/icon.a1488957.png",
+    "lang": "en",
+    "layer": 1,
+    "layers": "",
+    "lens": "",
+    "link": "",
+    "mask": "",
+    "maskmode": 0,
+    "message": "",
+    "messages": false,
+    "method": "post",
+    "mode": "dev",
+    "name": "Untitled",
+    "obj": "",
+    "object": "",
+    "objects": "",
+    "opt": "",
+    "panel": "",
+    "pause": 50,
+    "prompt": "",
+    "restore": false,
+    "robot": false,
+    "shortcuts": "",
+    "size": 1024,
+    "snapshot": null,
+    "target": "",
+    "style": "",
+    "text": "",
+    "theme": "sumo",
+    "title": "",
+    "tool": "brush",
+    "trash": true,
+    "url": "",
+    "video": "https://cdn.sumo.app/videos/sumo_compressed.mp4",
+    "view": "canvas",
+    "welcome": false,
+    "width": 1024,
+    "work": "",
+    "zoom": 0.8
 }
 ```
 
