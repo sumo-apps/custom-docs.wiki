@@ -118,11 +118,11 @@ Messages for app.
   'app-start': { parameters:string, defaults:kimonoObject }, // app was started
   'app-style': { element:string, parameter:string, value:string }, // element style was updated
   'app-user': userData, // user data received from sumo
-  'app-view-toggle': {}, // 
-  'app-work': {}, // 
-  'app-work-name': {}, // 
-  'app-work-status': {}, // 
-  'app-work-delete': {} // 
+  'app-view-toggle': {}, // app view was toggled between canvas and 3d - requires 3d object
+  'app-work': workObject, // work loaded from sumo
+  'app-work-name': { name:string }, //  work name updated
+  'app-work-status': { status:int }, // work status updated
+  'app-work-delete': workObject // work deleted
 }
 ```
 
@@ -688,3 +688,12 @@ Example of user object:
     "credit_count": 405
 }
 ```
+
+## workObject
+
+Example of work object:
+
+{
+    "slug": "kuusamo",
+    "snapshot": null
+}
