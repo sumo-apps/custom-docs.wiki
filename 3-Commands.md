@@ -523,13 +523,6 @@ Create new file. Required parameters width and height, separated with colon (:).
 `file-new:1920:1080:ffff00:5`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=file-new:1920:1080:ffff00:5)
 
-## file-open-from-cloud
-
-Open work from cloud using slug.
-
-`file-open-from-cloud:slug`
-[dev](https://custom.dev.sumo.app/?mode=dev&commands=file-open-from-cloud:slug)
-
 ## file-open-object
 
 Open 3D object from url.
