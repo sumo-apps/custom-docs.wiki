@@ -632,13 +632,6 @@ Crop image.
 `image-crop`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=image-crop)
 
-## image-crop-auto
-
-Auto crop and center image.
-
-`image-crop-auto`
-[dev](https://custom.dev.sumo.app/?mode=dev&commands=image-crop-auto)
-
 ## image-export
 
 Export image.
@@ -815,6 +808,13 @@ Copy layer content from selection. Optional parameter index. If not set the sele
 
 `layer-copy-selection:0` (copy the selection from bottom layer)
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=layer-copy-selection:0)
+
+## layer-crop-auto
+
+Auto crop and center layer.
+
+`layer-crop-auto`
+[dev](https://custom.dev.sumo.app/?mode=dev&commands=layer-crop-auto)
 
 ## layer-cut
 
