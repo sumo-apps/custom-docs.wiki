@@ -1323,7 +1323,7 @@ Commands for 3D objects.
 Update object mesh. Requires new mesh data as JSON object.
 
 `object-mesh:{ "object1": {}, "object2": {} }`
-[dev](https://custom.dev.sumo.app/?mode=dev&obj=zippo5&commands=object-mesh:{ "zippo": { "metal":0.1 } })
+[dev](https://custom.dev.sumo.app/?mode=dev&obj=zippo5&commands=object-mesh:{\"zippo\":{\"metal\":0.1}})
 
 # Panel
 
