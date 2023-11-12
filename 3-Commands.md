@@ -1214,6 +1214,13 @@ Show import object modal.
 `modal-import-object`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=modal-import-object)
 
+## modal-install
+
+Show install modal.
+
+`modal-install`
+[dev](https://custom.dev.sumo.app/?mode=dev&commands=modal-install)
+
 ## modal-lenses
 
 Show lenses modal. Optional parameter selected lens. 
