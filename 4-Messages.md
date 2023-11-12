@@ -184,12 +184,9 @@ Messages for file.
 
 ```javascript
 {
-  'file-analyze-colors': {}, // 
-  'file-analyze-colors-from-layer': {}, // 
-  'file-backup': {}, // 
-  'file-backup-schedule': {}, // 
-  'file-download': {}, // 
-  'file-export-project': {}, // 
+  'file-backup': {}, // backup action was perfomed
+  'file-download': { format:string }, // file was downloaded - format is 'png' or 'jpg'
+  'file-export-project': {}, // project was exported
   'file-import-coloring': {}, // 
   'file-import-object': {}, // 
   'file-import-image': {}, // 
