@@ -225,18 +225,17 @@ Messages for image.
 
 ```javascript
 {
-  'image-canvas': {}, // 
-  'image-convert-to-coloring': {}, // 
-  'image-copy': {}, // 
-  'image-copy-selection': {}, // 
-  'image-create-coloring-project': {}, // 
-  'image-crop': {}, // 
-  'image-crop-auto': {}, // 
-  'image-export': {}, // 
-  'image-export-preview': {}, // 
-  'image-flatten': {}, // 
-  'image-flip-horizontal': {}, // 
-  'image-flip-vertical': {}, // 
+  'image-canvas': { width:int, height:int }, // canvas was resized
+  'image-convert-to-coloring': {}, // image was converted to coloring
+  'image-copy': {}, // image copied from all the layers
+  'image-copy-selection': {}, // image copied from all the layers
+  'image-create-coloring-project': {}, // coloring project created
+  'image-crop': { left:int, top:int, right:int, bottom:int }, // image was cropped
+  'image-export': {}, // image exported via command (3d preview or file download)
+  'image-export-preview': {}, // preview exported from 3d object
+  'image-flatten': {}, // image was flattened (all layers put to one)
+  'image-flip-horizontal': {}, // image was flipped horizontal
+  'image-flip-vertical': {}, // image was flipped vertical
   'image-layer-from-selection': {}, // 
   'image-redo': {}, // 
   'image-reset': {}, // 
@@ -264,6 +263,7 @@ Messages for layer.
   'layer-clear': {}, // layer content was cleared
   'layer-copy': {}, // layer content was copied
   'layer-copy-selection': {}, // selection was copied from the layer
+  'layer-crop-auto': {}, // layer was cropped to content automatically
   'layer-cut': {}, // layer content was cut
   'layer-delete': {}, // layer was deleted
   'layer-duplicate': {}, // layer was duplicated
