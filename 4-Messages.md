@@ -102,6 +102,7 @@ Messages for app.
 ```javascript
 {
   'app-alert': { message:string }, // alert notification was created
+  'app-guest': {}, // user is not logged in when checking at start
   'app-install': {}, // link for app install was clicked from the modal
   'app-language': { language:string }, // language was changed
   'app-login': {}, // login attempt was started
@@ -187,22 +188,23 @@ Messages for file.
   'file-backup': {}, // backup action was perfomed
   'file-download': { format:string }, // file was downloaded - format is 'png' or 'jpg'
   'file-export-project': { name:string }, // project was exported
-  'file-import-coloring': {}, // 
-  'file-import-object': {}, // 
-  'file-import-image': {}, // 
-  'file-import-pdf': {}, // 
-  'file-import-sumo': {}, // 
-  'file-load': {}, // 
-  'file-new': {}, // 
-  'file-open-from-cloud': {}, // 
-  'file-open-from-device': {}, // 
-  'file-open-object': {}, // 
-  'file-open-pricing': {}, // 
-  'file-open-url': {}, // 
-  'file-open-work': {}, // 
-  'file-open-work-page': {}, // 
-  'file-restore': {}, // 
-  'file-save-to-cloud': {} // 
+  'file-import-brush-pack': {}, // brush pack was imported as zip package
+  'file-import-coloring': {}, // coloring template was imported
+  'file-import-font-pack': {}, // font pack was imported as zip
+  'file-import-object': {}, // 3d object was imported as zip
+  'file-import-image': { type:string }, // image was imported - type is the mime type
+  'file-import-pdf': {}, // pdf was imported
+  'file-import-sumo': {}, // sumo zip was imported
+  'file-load': { file:file, target:string }, // new image file was loaded
+  'file-new': { width:int, height:int, bg:hex, layers:int }, // new image was created 
+  'file-open-from-device': { file:file }, // file was selected from device
+  'file-open-object': { url:url }, // 3d object was loaded from url 
+  'file-open-pricing': {}, // pricing link has been clicked
+  'file-open-url': { url:url }, // image was opened from url
+  'file-open-work': { slug:string, snapshot:int }, // work is requested from the cloud
+  'file-open-work-page': { slug:string }, // work page was opened
+  'file-restore': {}, // work was restored from the latest backup
+  'file-save-to-cloud': { name:string, status:int, host:string } // work was saved to cloud
 }
 ```
 
