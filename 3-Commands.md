@@ -247,6 +247,13 @@ Reset the app settings and image to defaults.
 `app-reset`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=app-reset)
 
+## app-reset-user-data
+
+Reset user data. Removes all user saved gradients, color swatches and shortcut buttons on cloud.
+
+`app-reset-user-data`
+[dev](https://custom.dev.sumo.app/?mode=dev&commands=app-reset-user-data)
+
 ## app-shortcut
 
 Run shortcut button. Possible values from 1 to 10.
@@ -267,13 +274,6 @@ Toggle app view between 3D and canvas. 3D object needs to be loaded.
 
 `app-view-toggle`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=app-view-toggle)
-
-## app-reset-user-data
-
-Removes all user saved gradients, color swatches and shortcut buttons on cloud.
-
-`app-reset-user-data`
-[dev](https://custom.dev.sumo.app/?mode=dev&commands=app-reset-user-data)
 
 # Brush
 
