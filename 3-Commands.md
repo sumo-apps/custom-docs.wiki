@@ -1176,9 +1176,6 @@ Show canvas size modal. Optional parameters width and height.
 `modal-canvas-size:800:600`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=modal-canvas-size:800:600)
 
-``
-[dev](https://custom.dev.sumo.app/?mode=dev&commands=modal-canvas-size)
-
 ## modal-convert-to-coloring
 
 Show convert to coloring modal.
