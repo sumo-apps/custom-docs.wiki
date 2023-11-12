@@ -314,7 +314,7 @@ Messages for lens.
   'lens-hexallate': {}, // hexallate lens was activated
   'lens-kaleidoscope': {}, // kaleidoscope lens was activated
   'lens-pixelate': {}, // pixelate lens was activated
-  'lens-spin-blur': {} // spin blur lens was activated
+  'lens-spin-blur': {}, // spin blur lens was activated
   'lens-update': lensObject // lens was modified
 }
 ```
