@@ -77,6 +77,7 @@ Messages for AI.
   'ai-prompt': { prompt:string }, // AI prompt was changed via command
   'ai-prompt-negative': { prompt:string }, // AI negative prompt was changed via command
   'ai-prompt-randomize': {}, // AI prompt was randomised
+  'ai-prompt-strength': { value:int }, // AI prompt strength was modified
   'ai-reimagine': { prompt:string }, // // AI reimagine mode changed
   'ai-remove-background': {}, // AI remove background command was performed
   'ai-scale-and-enhance': {}, // AI scale and enhance command was performed
@@ -102,6 +103,7 @@ Messages for app.
 ```javascript
 {
   'app-alert': { message:string }, // alert notification was created
+  'app-fullscreen': { enabled:boolean }, // app is set to fullscreen or not
   'app-guest': {}, // user is not logged in when checking at start
   'app-install': {}, // link for app install was clicked from the modal
   'app-language': { language:string }, // language was changed
@@ -281,6 +283,7 @@ Messages for layer.
   'layer-merge-down': {}, // layer was merged down
   'layer-name': {}, // layer name was changed
   'layer-move': {}, // layer was moved via commands
+  'layer-opacity': { value:int }, // layer opacity was modified
   'layer-paste': {}, // clipboard was pasted to layer
   'layer-rotate-180': {}, // layer was rotated 180 degrees
   'layer-rotate-90': {}, // layer was rotated 90 degrees clockwise
