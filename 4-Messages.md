@@ -236,14 +236,14 @@ Messages for image.
   'image-flatten': {}, // image was flattened (all layers put to one)
   'image-flip-horizontal': {}, // image was flipped horizontal
   'image-flip-vertical': {}, // image was flipped vertical
-  'image-layer-from-selection': {}, // 
-  'image-redo': {}, // 
-  'image-reset': {}, // 
-  'image-rotate-180': {}, // 
-  'image-rotate-90': {}, // 
-  'image-rotate-90-ccw': {}, // 
-  'image-size': {}, // 
-  'image-undo': {} // 
+  'image-layer-from-selection': {}, // new layer from selection (merged)
+  'image-redo': {}, // undo action was performed
+  'image-reset': {}, // image was reseted to query defaults
+  'image-rotate-180': {}, // image was rotated 180 degrees
+  'image-rotate-90': {}, // image was rotated 90 degrees
+  'image-rotate-90-ccw': {}, // image was rotated 90 degrees counter clockwise
+  'image-size': { width:int, height:int }, // image was resized
+  'image-undo': {} // undo action was performed
 }
 ```
 
