@@ -186,7 +186,7 @@ Messages for file.
 {
   'file-backup': {}, // backup action was perfomed
   'file-download': { format:string }, // file was downloaded - format is 'png' or 'jpg'
-  'file-export-project': {}, // project was exported
+  'file-export-project': { name:string }, // project was exported
   'file-import-coloring': {}, // 
   'file-import-object': {}, // 
   'file-import-image': {}, // 
