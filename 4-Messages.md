@@ -5,12 +5,13 @@ Our app sends [messages](https://developer.mozilla.org/en-US/docs/Web/API/Window
 You can listen for messages like this:
 ```javascript
 function message(e) {
-  console.log(message, e.data.m); // "app-ready" etc.
-  console.log(data, e.data.d);
+  console.log(e.data.m, e.data.d); // "app-ready" etc.
 }
 
-window.addEventListener("message", message, false);
+window.addEventListener("message", message);
 ```
+
+Minimal example: https://github.com/sumo-apps/messages-example
 
 # Messages
 
