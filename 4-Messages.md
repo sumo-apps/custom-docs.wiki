@@ -1,45 +1,15 @@
 # Introduction
 
-Messages are calls from the app to outside listeners, like the parent document.
+Our app sends [messages](https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage).
 
-Easiest way to integrate messages is to use iframe and include this script:
-
-```html
-<script src="https://cdn.sumo.app/scripts/postmessage.js"></script>
-```
-
-This script (postmessage.js) has event listeners and message receivers:
-
+You can listen for messages like this:
 ```javascript
-// add event listener for listening messages from sumo custom
-if(window.addEventListener) window.addEventListener("message", onMessage, false);
-else if (window.attachEvent) window.attachEvent("onmessage", onMessage);
-
-// message receiver for sumo custom and send it to message function
-function onMessage(e) {
-  if (typeof(window[e.data.f]) == "function") {
-    if(e.data.d) window[e.data.f].call(null, e.data.m, e.data.d);
-    else window[e.data.f].call(null, e.data.m);
-  }
+function message(e) {
+  console.log(message, e.data.m); // "app-ready" etc.
+  console.log(data, e.data.d);
 }
-```
 
-Only thing you need to add is the function where it will pass the events and data:
-
-```javascript
-// receive message from custom
-function message(message,data={}) {
-  console.log(message,JSON.stringify(data));
-}
-```
-
-You can pass the data to your custom logic, here we receive the image data:
-
-```javascript
-function message(message,data={}) {
-  if(message==='app-ready') console.log('Sumo Custom is ready')
-  else if(message==='api-data') saveImageToMyService(data)
-}
+window.addEventListener("message", message, false);
 ```
 
 # Messages
