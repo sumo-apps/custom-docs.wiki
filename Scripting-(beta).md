@@ -44,7 +44,7 @@ There are certain built-in events you can use
 
 ### onRunStart
 
-This event is fired when we press Run button and script gets executed. In the following example we would start animation loop when script starts.
+This event gets fired when we press Run button and script gets executed. In the following example we would start animation loop when script starts.
 
 ```
 onRunStart = () => {
@@ -55,13 +55,23 @@ onRunStart = () => {
 
 ### onRunStop
 
-This event get fired when script execution ends.
+This event gets fired when script execution ends.
 
 ```
 onRunStop = () => {
     console.log('stop button pressed')
     // Here you might want to stop animations, loops etc
 }
+```
+
+### onMessage
+
+This event gets fired when script receives message from Sumo custom. Basically every command and UI interaction sends a message.
+
+If you want to see the messages in action, put this code into the script window, Run the script and then try using the app normally. You should see messages appearing in the console view of the scripting window.
+
+```
+onMessage = (msg) => console.log(msg)
 ```
 
 # Example 1 - Drawing Programmatically
