@@ -79,7 +79,25 @@ onFrame = () => {
     }
     command('adjustment-hue:' + hue.toFixed(2))
 }
+```
 
+### onKey
+
+This event gets fired during script execution when keyboard keys are pressed. Method receives `code` parameter from keyboard handler, which is equivalent to `e.code` in standard JavaScript keyboard events.
+
+```javascript
+let size = 100
+
+onKey = (code) => {
+    if (code === 'ArrowUp') {
+        size = size + 10
+    }
+    if (code === 'ArrowDown') {
+        size = size - 10
+        if (size <= 0) size = 10
+    }
+    command('brush-size:' + size)
+}
 ```
 
 ### onMessage
