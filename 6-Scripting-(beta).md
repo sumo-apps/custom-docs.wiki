@@ -64,6 +64,24 @@ onRunStop = () => {
 }
 ```
 
+### onFrame
+
+This event gets fired during script execution at every frame. Yes, this is the place to do scripted those animations.
+
+```javascript
+let hue = -1.0
+
+onFrame = () => {
+    if (hue >= 1.0) {
+        hue = -1.0
+    } else {
+        hue = hue + 0.01
+    }
+    command('adjustment-hue:' + hue.toFixed(2))
+}
+
+```
+
 ### onMessage
 
 This event gets fired when script receives message from Sumo custom. Basically every command and UI interaction sends a message.
