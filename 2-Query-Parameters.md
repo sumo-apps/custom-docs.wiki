@@ -129,9 +129,9 @@ Example: https://tatami.sumo.app/?mode=dev&color=FF3333
 
 Commands separated with semicolon (;) that will be executed after initialisation. You can chain up to 100 commands. See [commands](https://docs.google.com/document/d/1ne3OScYnI2Aadeh35VKTCRSqZ7m3XSJtNLe7GWvPIgc/edit#heading=h.shgm4bando64) section for more details.
 
-Example: https://custom.sumo.app/?mode=dev&commands=paint-ai-instruct
+Example: https://custom.sumo.app/?mode=dev&commands=ai-instruct
 
-Example: https://tatami.sumo.app/?mode=dev&commands=paint-ai-instruct
+Example: https://tatami.sumo.app/?mode=dev&commands=ai-instruct
 
 ## content
 
@@ -237,17 +237,17 @@ Example: https://tatami.sumo.app/?welcome=true&link=https://sumo.app
 
 Mask image for the image (transparent PNG). Will create a top mask layer. Exported image can be controlled with the [maskmode](https://docs.google.com/document/d/1ne3OScYnI2Aadeh35VKTCRSqZ7m3XSJtNLe7GWvPIgc/edit#heading=h.y1qowai2gzsk) parameter. 
 
-Example: https://custom.sumo.app/?size=600&mask=circlemask.png
+Example: https://custom.sumo.app/?size=600&mask=https://inni.com/images/mask.png
 
-Example: https://tatami.sumo.app/?size=600&mask=circlemask.png
+Example: https://tatami.sumo.app/?size=600&mask=https://inni.com/images/mask.png
 
 ## maskmode
 
 Image export mode when saving to [target](https://docs.google.com/document/d/1ne3OScYnI2Aadeh35VKTCRSqZ7m3XSJtNLe7GWvPIgc/edit#heading=h.7fei2n1px14o) parameter. See image below.
 
-Example: [https://custom.sumo.app/?mask=circlemask.png&maskmode=2](https://custom.sumo.app/?mask=mask.png&maskmode=2)
+Example: [https://custom.sumo.app/?mask=https://inni.com/images/mask.png&maskmode=2](https://custom.sumo.app/?mask=mask.png&maskmode=2)
 
-Example: [https://tatami.sumo.app/?mask=circlemask.png&maskmode=2](https://tatami.sumo.app/?mask=mask.png&maskmode=2)
+Example: [https://tatami.sumo.app/?mask=https://inni.com/images/mask.png&maskmode=2](https://tatami.sumo.app/?mask=mask.png&maskmode=2)
 
 ![Mask mode examples](https://cdn.siteadmin.app/projects/232e6e98-f283-47d9-8990-bde36140379d/assets/maskmode.png)
 
