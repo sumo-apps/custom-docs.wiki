@@ -267,6 +267,12 @@ Example: [https://custom.sumo.app/?target=https://3d.fi/test.php&method=form](ht
 
 Example: [https://tatami.sumo.app/?target=https://3d.fi/test.php&method=form](https://tatami.sumo.app/?target=https://3d.fi/test.php&method=get)
 
+## modal
+
+Do we show the start modal for paint at start. Default value is true.
+
+Example: https://tatami.sumo.app/?modal=false
+
 ## mode
 
 Application mode affects the UI and some functionalities inside the app.
@@ -347,9 +353,9 @@ Example: https://tatami.sumo.app/?mode=dev&robot=true
 
 Buttons and shortcuts separated with semicolons (;) and colons (:).
 
-Example: https://custom.sumo.app/?shortcuts=new:start-new;download
+Example: https://custom.sumo.app/?shortcuts=new:file-new;download:file-download
 
-Example: https://tatami.sumo.app/?shortcuts=new:start-new;download
+Example: https://tatami.sumo.app/?shortcuts=new:file-new;download:file-download
 
 ## size
 
