@@ -353,9 +353,9 @@ Example: https://tatami.sumo.app/?mode=dev&robot=true
 
 Buttons and shortcuts separated with semicolons (;) and colons (:).
 
-Example: https://custom.sumo.app/?shortcuts=new:file-new;download:file-download
+Example: https://custom.sumo.app/?shortcuts=new:modal-new;download:file-download
 
-Example: https://tatami.sumo.app/?shortcuts=new:file-new;download:file-download
+Example: https://tatami.sumo.app/?shortcuts=new:modal-new;download:file-download
 
 ## size
 
