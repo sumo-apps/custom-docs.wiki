@@ -89,11 +89,11 @@ Example: https://tatami.sumo.app/?mode=dev&brush=1007
 
 ## brushsize
 
-Brush size at start. Default value is 15. Minimum size is 1 and maximum is 512.
+Brush size at start. Default value is 15. Minimum size is 1 and maximum is 512. New Tatami minimum 1, maximum 100.
 
 Example: https://custom.sumo.app/?mode=dev&brushsize=100
 
-Example: https://tatami.sumo.app/?mode=dev&brushsize=100
+Example: https://tatami.sumo.app/?mode=dev&brushsize=50
 
 ## buttons
 
