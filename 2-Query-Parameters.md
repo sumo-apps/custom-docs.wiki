@@ -109,6 +109,14 @@ Example: https://custom.sumo.app/?welcome=true&buttons=Custom%20Button
 
 Example: https://tatami.sumo.app/?welcome=true&buttons=Custom%20Button
 
+## cdn
+
+CDN url where to load assets and styles. Defaulting empty string.
+
+Example: https://custom.sumo.app/?mode=dev&cdn=https://cdn.sumo.app/
+
+Example: https://tatami.sumo.app/?mode=dev&cdn=https://cdn.sumo.app/
+
 ## cloud
 
 Possibility to disable cloud features for Sumo. It will hide cloud saving and will not open the user login panel at start if the user is not logged in.
