@@ -175,6 +175,14 @@ Example: https://custom.sumo.app/?mode=dev&dock=false
 
 Example: https://tatami.sumo.app/?mode=dev&dock=false
 
+## exif
+
+Automatic exif rotation for images. Defaults to true.
+
+Example: https://custom.sumo.app/?mode=dev&exif=false
+
+Example: https://tatami.sumo.app/?mode=dev&exif=false
+
 ## exit
 
 Enable exit alert when the user closes the app without saving. Defaults to false.
@@ -233,6 +241,14 @@ Example: https://custom.sumo.app/?mode=dev&layers=White:50;Custom:100:0:1
 
 Example: https://tatami.sumo.app/?mode=dev&layers=White:50;Custom:100:0:1
 
+## lens
+
+Active lens at start.
+
+Example: https://custom.sumo.app/?lens=hexallate
+
+Example: https://tatami.sumo.app/?lens=hexallate
+
 ## link
 
 Link for the welcome screen text below the buttons (see [text](https://docs.google.com/document/d/1ne3OScYnI2Aadeh35VKTCRSqZ7m3XSJtNLe7GWvPIgc/edit#heading=h.gjbs6r4wm3s3) parameter).
@@ -266,6 +282,14 @@ Sending a message to paint.
 Example: https://custom.sumo.app/?message=Test%20Message
 
 Example: https://tatami.sumo.app/?message=Test%20Message
+
+## messages
+
+Show post messages. Defaults to false
+
+Example: https://custom.sumo.app/?messages=true
+
+Example: https://tatami.sumo.app/?messages=true
 
 ## method
 
@@ -325,11 +349,19 @@ Example: https://tatami.sumo.app/?mode=dev&opt=data-for-api-save
 
 ## panel
 
-Panel to be opened at start. Defaulting “user” if not logged in. Otherwise none. Possible values: layers, 
+Panel to be opened at start. Defaulting “user” if not logged in. Otherwise none. Possible values: layers, add, user
 
 Example: https://custom.sumo.app/?mode=dev&panel=layers
 
 Example: https://tatami.sumo.app/?mode=dev&panel=layers
+
+## pause
+
+timeout pause in milliseconds at start.
+
+Example: https://custom.sumo.app/?pause=300
+
+Example: https://tatami.sumo.app/?pause=300
 
 ## prompt
 
@@ -338,6 +370,14 @@ Default prompt for the AI tool.
 Example: [https://custom.sumo.app/?mode=dev&prompt=random art](https://custom.sumo.app/?mode=dev&prompt=random%20art)
 
 Example: [https://tatami.sumo.app/?mode=dev&prompt=random art](https://tatami.sumo.app/?mode=dev&prompt=random%20art)
+
+## reset
+
+Reset canvas with 3d model change. Defaults to true.
+
+Example: https://custom.sumo.app/?reset=false
+
+Example: https://tatami.sumo.app/?reset=false
 
 ## restore
 
@@ -356,6 +396,22 @@ It will assume what the user might want to do next and perform those functions a
 Example: https://custom.sumo.app/?mode=dev&robot=true
 
 Example: https://tatami.sumo.app/?mode=dev&robot=true
+
+## run
+
+Run app at start. Defaults to true. If set to false, app needs to be started with command (app-run).
+
+Example: https://custom.sumo.app/?run=false
+
+Example: https://tatami.sumo.app/?run=false
+
+## script
+
+Enable scripting. Defaults to false.
+
+Example: https://custom.sumo.app/?script=true
+
+Example: https://tatami.sumo.app/?script=true
 
 ## shortcuts
 
@@ -466,6 +522,14 @@ Show trash (clear layer) button from the UI. Defaulting true.
 Example: https://custom.sumo.app/?mode=dev&trash=false
 
 Example: https://tatami.sumo.app/?mode=dev&trash=false
+
+## unit
+
+Unit for measurements. Defaults to pixels (px). Possible values: px, cm, inch.
+
+Example: https://custom.sumo.app/?unit=cm
+
+Example: https://tatami.sumo.app/?unit=cm
 
 ## url
 
