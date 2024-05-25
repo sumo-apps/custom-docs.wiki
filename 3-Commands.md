@@ -1172,6 +1172,13 @@ Update the name of the current layer.
 `layer-name:test`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=layer-name:test)
 
+## layer-opacity
+
+Update the opacity of the current layer.
+
+`layer-opacity:0.5`
+[dev](https://custom.dev.sumo.app/?mode=dev&commands=layer-opacity:0.5)
+
 ## layer-paste
 
 Paste clipboard content to layer.
@@ -1200,6 +1207,13 @@ Rotate layer 90 degrees counter clockwise.
 `layer-rotate-90-ccw`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=layer-rotate-90-ccw)
 
+## layer-scale
+
+Perform scale to layer. Required parameters width and height.
+
+`layer-scale:width:height`
+[dev](https://custom.dev.sumo.app/?mode=dev&commands=layer-scale:300:300)
+
 ## layer-scale-to-cover
 
 Perform scale to cover for the layer. It will scale the layer to cover the canvas.
@@ -1220,6 +1234,13 @@ Select layer. Optional parameter index. If not set the selected layer will be se
 
 `layer-select:0` (select bottom layer)
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=layer-select:0)
+
+## layer-set-layer-as-page
+
+Set layer as page.
+
+`layer-set-layer-as-page`
+[dev](https://custom.dev.sumo.app/?mode=dev&commands=layer-set-layer-as-page)
 
 ## layer-show
 
