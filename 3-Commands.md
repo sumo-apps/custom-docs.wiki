@@ -1997,6 +1997,48 @@ Set text. First parameter is text id and second is new value.
 
 Example: https://tatami.sumo.app/?commands=text-set:id:value
 
+## text-set-color
+
+Set text color.
+
+Example: https://tatami.sumo.app/?commands=text-set-color:ff0000
+
+## text-shadow-x
+
+Set text shadow x distance.
+
+Example: https://tatami.sumo.app/?commands=text-shadow-x:2
+
+## text-shadow-y
+
+Set text shadow y distance.
+
+Example: https://tatami.sumo.app/?commands=text-shadow-y:2
+
+## text-shadow-blur
+
+Set text shadow blur.
+
+Example: https://tatami.sumo.app/?commands=text-shadow-blur:2
+
+## text-shadow-strength
+
+Set text shadow strength.
+
+Example: https://tatami.sumo.app/?commands=text-shadow-strength:2
+
+## text-shadow-color
+
+Set text shadow color.
+
+Example: https://tatami.sumo.app/?commands=text-shadow-color:ff0000
+
+## text-size
+
+Set text size.
+
+Example: https://tatami.sumo.app/?commands=text-size:24
+
 ## text-tool
 
 Set text tool and add text. See text-add for optional parameters.
@@ -2071,6 +2113,18 @@ Choose select tool with color mode. Optional value mode. Possible values "pro" o
 
 `tool-color:none` (open without quick actions)
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=tool-color:none)
+
+## tool-color-threshold
+
+Set color threshold.
+
+Example: https://tatami.sumo.app/?commands=tool-color-threshold:10
+
+## tool-color-softness
+
+Set color softness.
+
+Example: https://tatami.sumo.app/?commands=tool-color-softness:10
 
 ## tool-crop
 
@@ -2155,6 +2209,24 @@ Select gradient tool. Optional value mode. Possible values "pro" or "none".
 
 `tool-gradient:none` (open without quick actions)
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=tool-gradient:none)
+
+## tool-gradient-hue
+
+Set gradient hue.
+
+Example: https://tatami.sumo.app/?commands=tool-gradient-hue:10
+
+## tool-gradient-saturation
+
+Set gradient saturation.
+
+Example: https://tatami.sumo.app/?commands=tool-gradient-saturation:10
+
+## tool-gradient-light
+
+Set gradient light.
+
+Example: https://tatami.sumo.app/?commands=tool-gradient-light:10
 
 ## tool-lasso
 
