@@ -714,6 +714,86 @@ Save to cloud. Required parameters work name and status separated with colon (:)
 `file-save-to-cloud:work:1`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=file-save-to-cloud:work:1)
 
+# Fractal
+
+Commands for fractal.
+
+## fractal-generate
+
+Generate fractal art.
+
+Example: https://tatami.sumo.app/?commands=fractal-generate
+
+## fractal-x
+
+Generate fractal with x value.
+
+Example: https://tatami.sumo.app/?commands=fractal-x:10
+
+## fractal-y
+
+Generate fractal with y value.
+
+Example: https://tatami.sumo.app/?commands=fractal-y:10
+
+## fractal-zoom
+
+Generate fractal with zoom value.
+
+Example: https://tatami.sumo.app/?commands=fractal-zoom:50
+
+# Frame
+
+Commands for frames.
+
+## frames-add-frame
+
+Add new frame.
+
+Example: https://tatami.sumo.app/?commands=frames-add-frame
+
+## frames-delete-frame
+
+Delete frame.
+
+Example: https://tatami.sumo.app/?commands=frames-delete-frame
+
+## frames-duplicate-next
+
+Duplicate frame.
+
+Example: https://tatami.sumo.app/?commands=frames-duplicate-next
+
+## frames-ghost-toggle
+
+Toggle ghost frame.
+
+Example: https://tatami.sumo.app/?commands=frames-ghost-toggle
+
+## frames-goto
+
+Go to selected frame.
+
+Example: https://tatami.sumo.app/?commands=frames-goto:3
+
+## frames-goto-next
+
+Go to next frame.
+
+Example: https://tatami.sumo.app/?commands=frames-goto-next
+
+## frames-goto-previous
+
+Go to previous frame.
+
+Example: https://tatami.sumo.app/?commands=frames-goto-previous
+
+## frames-play
+
+Play frames.
+
+Example: https://tatami.sumo.app/?commands=frames-play
+
 # Gradient
 
 Commands for gradient tool.
