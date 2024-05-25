@@ -2004,6 +2004,22 @@ Change song volume.
 
 Example: https://tatami.sumo.app/?commands=tunes-volume:50
 
+# View
+
+Commands for view.
+
+## view-frames
+
+View frames.
+
+Example: https://tatami.sumo.app/?commands=view-frames
+
+## view-recorder
+
+View recorder.
+
+Example: https://tatami.sumo.app/?commands=view-recorder
+
 # Vignette
 
 Commands for vignette.
