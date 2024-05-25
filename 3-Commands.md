@@ -113,6 +113,34 @@ Update vibrance value of color adjustments. Possible values from -1 to 1.
 `adjustment-vibrance:0.5`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=modal-adjust-colors;adjustment-vibrance:0.5)
 
+# Adjustmentbrush
+
+Commands for adjustmentbrush.
+
+## adjustmentbrush-size
+
+Change brush size for the adjustmentbrush tool.
+
+Example: https://tatami.sumo.app/?commands=adjustmentbrush-size:10
+
+## adjustmentbrush-pressure
+
+Change brush pressure for the adjustmentbrush tool.
+
+Example: https://tatami.sumo.app/?commands=adjustmentbrush-pressure:50
+
+## adjustmentbrush-spacing
+
+Change brush spacing for the adjustmentbrush tool.
+
+Example: https://tatami.sumo.app/?commands=adjustmentbrush-spacing:10
+
+## adjustmentbrush-opacity
+
+Change brush opacity for the adjustmentbrush tool.
+
+Example: https://tatami.sumo.app/?commands=adjustmentbrush-opacity:50
+
 # AI
 
 Commands for AI features.
@@ -1422,7 +1450,7 @@ Show two factor auth modal.
 `modal-two-factor-auth`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=modal-two-factor-auth)
 
-# OBJECT
+# Object
 
 Commands for 3D objects.
 
@@ -1975,3 +2003,37 @@ Example: https://tatami.sumo.app/?commands=tunes-tempo:200
 Change song volume.
 
 Example: https://tatami.sumo.app/?commands=tunes-volume:50
+
+# Vignette
+
+Commands for vignette.
+
+## vignette-exposure
+
+Change vignette exposure.
+
+Example: https://tatami.sumo.app/?commands=vignette-exposure:50
+
+## vignette-hardness
+
+Change vignette hardness.
+
+Example: https://tatami.sumo.app/?commands=vignette-hardness:50
+
+## vignette-opacity
+
+Change vignette opacity.
+
+Example: https://tatami.sumo.app/?commands=vignette-opacity:50
+
+## vignette-position
+
+Change vignette position.
+
+Example: https://tatami.sumo.app/?commands=vignette-position:50
+
+## vignette-radius
+
+Change vignette radius.
+
+Example: https://tatami.sumo.app/?commands=vignette-radius:50
