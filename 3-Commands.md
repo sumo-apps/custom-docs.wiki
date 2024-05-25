@@ -117,11 +117,11 @@ Update vibrance value of color adjustments. Possible values from -1 to 1.
 
 Commands for adjustmentbrush.
 
-## adjustmentbrush-size
+## adjustmentbrush-opacity
 
-Change brush size for the adjustmentbrush tool.
+Change brush opacity for the adjustmentbrush tool.
 
-Example: https://tatami.sumo.app/?commands=adjustmentbrush-size:10
+Example: https://tatami.sumo.app/?commands=adjustmentbrush-opacity:50
 
 ## adjustmentbrush-pressure
 
@@ -129,17 +129,17 @@ Change brush pressure for the adjustmentbrush tool.
 
 Example: https://tatami.sumo.app/?commands=adjustmentbrush-pressure:50
 
+## adjustmentbrush-size
+
+Change brush size for the adjustmentbrush tool.
+
+Example: https://tatami.sumo.app/?commands=adjustmentbrush-size:10
+
 ## adjustmentbrush-spacing
 
 Change brush spacing for the adjustmentbrush tool.
 
 Example: https://tatami.sumo.app/?commands=adjustmentbrush-spacing:10
-
-## adjustmentbrush-opacity
-
-Change brush opacity for the adjustmentbrush tool.
-
-Example: https://tatami.sumo.app/?commands=adjustmentbrush-opacity:50
 
 # AI
 
