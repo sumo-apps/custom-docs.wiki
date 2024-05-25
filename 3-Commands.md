@@ -542,6 +542,12 @@ Change the brush pressure. Required parameter pressure from 0 to 100.
 `brush-pressure:50`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=brush-pressure:50)
 
+## brush-pressure-sensitivity
+
+Change the brush pressure sensitivity. Required parameter from 0 to 100.
+
+Example: https://tatami.sumo.app/?commands=brush-pressure-sensitivity:50
+
 ## brush-rotate
 
 Change the brush rotation. Required parameter rotation from 0 to 100.
@@ -587,6 +593,12 @@ Activate spinner drawing assist. Optional parameter for deactivation.
 `brush-spinner:false` (deactivate spinner drawing assist)
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=brush-spinner:false)
 
+## brush-spinner-speed
+
+Spinner drawing assist speed.
+
+Example: https://tatami.sumo.app/?commands=brush-spinner-speed:10
+
 ## brush-symmetry
 
 Activate symmetry drawing assist. Optional parameter points.
@@ -599,6 +611,12 @@ Activate symmetry drawing assist. Optional parameter points.
 
 `brush-symmetry:0` (deactivate symmetry drawing assist)
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=brush-symmetry:0)
+
+## brush-stylus-options
+
+Activate brush stylus options.
+
+Example: https://tatami.sumo.app/?commands=brush-stylus-options
 
 # File
 
