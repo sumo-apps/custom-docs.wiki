@@ -1822,6 +1822,12 @@ Bring shape to front.
 `shape-bring-to-front`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=shape-bring-to-front)
 
+## shape-corner-roundness
+
+Change shape corner roundness.
+
+Example: https://tatami.sumo.app/?commands=shape-corner-roundness:10
+
 ## shape-delete
 
 Delete selected shape. Optional parameter shape id.
@@ -1832,12 +1838,102 @@ Delete selected shape. Optional parameter shape id.
 `shape-delete:1` (delete shape with id 1)
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=shape-delete:1)
 
+## shape-gradient-fill-color1
+
+Change shape gradient fill (color 1).
+
+Example: https://tatami.sumo.app/?commands=shape-gradient-fill-color1:ff0000
+
+## shape-gradient-fill-color2
+
+Change shape gradient fill (color 2).
+
+Example: https://tatami.sumo.app/?commands=shape-gradient-fill-color2:ff0000
+
+## shape-gradient-fill
+
+Change shape gradient fill.
+
+Example: https://tatami.sumo.app/?commands=shape-gradient-fill:value
+
+## shape-gradient-fill-startx
+
+Change shape gradient fill start x position.
+
+Example: https://tatami.sumo.app/?commands=shape-gradient-fill-startx:10
+
+## shape-gradient-fill-endx
+
+Change shape gradient fill end x position.
+
+Example: https://tatami.sumo.app/?commands=shape-gradient-fill-endx:100
+
+## shape-gradient-fill-starty
+
+Change shape gradient fill start y position.
+
+Example: https://tatami.sumo.app/?commands=shape-gradient-fill-starty:10
+
+## shape-gradient-fill-endy
+
+Change shape gradient fill end y position.
+
+Example: https://tatami.sumo.app/?commands=shape-gradient-fill-endy:100
+
+## shape-peak-radius1
+
+Change shape peak radius 1.
+
+Example: https://tatami.sumo.app/?commands=shape-peak-radius1:100
+
+## shape-peak-radius2
+
+Change shape peak radius 2.
+
+Example: https://tatami.sumo.app/?commands=shape-peak-radius2:200
+
+## shape-peak-roundness
+
+Change shape peak roundness.
+
+Example: https://tatami.sumo.app/?commands=shape-peak-roundness:20
+
+## shape-peaks
+
+Change shape peaks.
+
+Example: https://tatami.sumo.app/?commands=shape-peaks:5
+
+## shape-points
+
+Change shape points.
+
+Example: https://tatami.sumo.app/?commands=shape-points:10
+
 ## shape-send-to-back
 
 Send shape to back.
 
 `shape-send-to-back`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=shape-send-to-back)
+
+## shape-set-fill-color
+
+Set fill color for the shape.
+
+Example: https://tatami.sumo.app/?commands=shape-set-fill-color:ffff00
+
+## shape-set-outline-color
+
+Set outline color for the shape.
+
+Example: https://tatami.sumo.app/?commands=shape-set-outline-color:ff0000
+
+## shape-stroke-width
+
+Set stroke width for the shape.
+
+Example: https://tatami.sumo.app/?commands=shape-stroke-width:10
 
 # Text
 
