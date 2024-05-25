@@ -155,12 +155,24 @@ Open AI tool with create mode. Optional parameter prompt.
 `ai-create:lion`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=ai-create:lion)
 
+## ai-fix-face
+
+Run AI fix face for a photo.
+
+Example: https://tatami.sumo.app/?work=face&commands=ai-fix-face
+
 ## ai-generate
 
 Generate AI image based on the mode and prompt.
 
 `ai-generate`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=ai-generate)
+
+## ai-image-guidance-scale
+
+Set image guidance scale for AI tool.
+
+Example: https://tatami.sumo.app/?commands=ai-image-guidance-scale
 
 ## ai-instruct
 
@@ -208,6 +220,12 @@ Open AI tool with reimagine mode. Optional parameter prompt.
 
 `ai-reimagine:mouse`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=ai-reimagine:mouse)
+
+## ai-reimagine-strength
+
+Set reimagine strength for AI tool.
+
+Example: https://tatami.sumo.app/?commands=ai-reimagine-strength
 
 ## ai-remove-background
 
@@ -344,6 +362,12 @@ Set angle random value for the brush. Possible values from 0 to 100.
 `brush-angle-random:50`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=brush-angle-random:50)
 
+## brush-auto-rotate
+
+Toggle brush auto rotate. Optional parameter auto rotate value.
+
+Example: https://tatami.sumo.app/?commands=brush-auto-rotate:10
+
 ## brush-color
 
 Set color for the brush. Hex value without hash.
@@ -370,6 +394,12 @@ Add new color shortcut. Hex value without hash.
 
 `brush-color-shortcut:ffff00`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=brush-color-shortcut:ffff00)
+
+## brush-dash-length
+
+Set brush dash length value.
+
+Example: https://tatami.sumo.app/?commands=brush-dash-length:10
 
 ## brush-drawing-assists
 
@@ -424,6 +454,24 @@ Enable or disable gravity drawing assist. Optional values true or false.
 
 `brush-gravity:false`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=brush-gravity:false)
+
+## brush-gravity-aim
+
+Set brush gravity aim value.
+
+Example: https://tatami.sumo.app/?commands=brush-gravity-aim:10
+
+## brush-gravity-friction
+
+Set brush gravity friction value.
+
+Example: https://tatami.sumo.app/?commands=brush-gravity-friction:10
+
+## brush-gravity-rope-length
+
+Set brush gravity rope value.
+
+Example: https://tatami.sumo.app/?commands=brush-gravity-rope-length:10
 
 ## brush-hue
 
