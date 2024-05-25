@@ -252,6 +252,12 @@ Add message below the top banner for the user.
 `app-message:message`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=app-message:Custom%20message.)
 
+## app-parent
+
+Send message to parent document.
+
+Example: https://tatami.sumo.app/?run=false&commands=app-parent:message
+
 ## app-reset
 
 Reset the app settings and image to defaults.
@@ -1468,6 +1474,28 @@ Select user panel.
 `panel-user`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=panel-user)
 
+# Pointer
+
+Commands for pointer events.
+
+## pointer-end
+
+End pointer.
+
+Example: https://tatami.sumo.app/?commands=pointer-end
+
+## pointer-move
+
+Move pointer.
+
+Example: https://tatami.sumo.app/?commands=pointer-move
+
+## pointer-start
+
+Start pointer.
+
+Example: https://tatami.sumo.app/?commands=pointer-start
+
 # Select
 
 Commands for select tool and selecting objects.
@@ -1492,6 +1520,12 @@ Select rectangle area. Requires 4 parameters (top, right, bottom, left) separate
 
 `select-area:100:300:300:100` (selects 200x200 pixels from x:100 and y:100)
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=select-area:100:300:300:100)
+
+## select-create-mask
+
+Create mask from selection.
+
+Example: https://tatami.sumo.app/?commands=select-create-mask
 
 ## select-deselect
 
@@ -1531,6 +1565,12 @@ Perform select magic fill action.
 # Shape
 
 Commands for shapes.
+
+## shape-add
+
+Add new shape. Optional 8 parameters (shape:stroke:x:y:w:h:color:strokecolor).
+
+Example: https://tatami.sumo.app/?commands=shape-add:circle:0:10:10:300:300:ff0000
 
 ## shape-bring-to-front
 
@@ -1611,6 +1651,18 @@ Align text to top of the text box.
 
 `text-align-top`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=text-align-top)
+
+## text-set
+
+Set text. First parameter is text id and second is new value.
+
+Example: https://tatami.sumo.app/?commands=text-set:id:value
+
+## text-tool
+
+Set text tool and add text. See text-add for optional parameters.
+
+Example: https://tatami.sumo.app/?commands=text-tool:Text
 
 # Tool
 
@@ -1746,6 +1798,12 @@ Select eyedropper tool. Optional value mode. Possible values "pro" or "none".
 `tool-eyedropper:none` (open without quick actions)
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=tool-eyedropper:none)
 
+## tool-gingerbread
+
+Choose gingerbread tool.
+
+Example: https://tatami.sumo.app/?commands=tool-gingerbread
+
 ## tool-gradient
 
 Select gradient tool. Optional value mode. Possible values "pro" or "none".
@@ -1810,6 +1868,12 @@ Select shape tool with polygon mode. Optional value mode. Possible values "pro" 
 
 `tool-polygon:none` (open without quick actions)
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=tool-polygon:none)
+
+## tool-polygon-lasso
+
+Choose select tool with polygon lasso mode.
+
+Example: https://tatami.sumo.app/?commands=tool-polygon-lasso
 
 ## tool-rectangle
 
@@ -1885,3 +1949,29 @@ Select text tool. Optional value mode. Possible values "pro" or "none".
 
 `tool-text:pro` (open with pro tools)
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=tool-text:pro)
+
+# Tunes
+
+## tunes-play
+
+Play tunes song.
+
+Example: https://tatami.sumo.app/?commands=tunes-play
+
+## tunes-stop
+
+Stop tunes song.
+
+Example: https://tatami.sumo.app/?commands=tunes-stop
+
+## tunes-tempo
+
+Change song tempo.
+
+Example: https://tatami.sumo.app/?commands=tunes-tempo:200
+
+## tunes-volume
+
+Change song volume.
+
+Example: https://tatami.sumo.app/?commands=tunes-volume:50
