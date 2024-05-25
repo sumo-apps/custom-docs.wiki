@@ -1012,19 +1012,19 @@ Merge layer down.
 `layer-merge-down`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=layer-merge-down)
 
-## layer-name
-
-Update the name of the current layer.
-
-`layer-name:test`
-[dev](https://custom.dev.sumo.app/?mode=dev&commands=layer-name:test)
-
 ## layer-move
 
 Move layer to new index.
 
 `layer-move:0:2` (move layer from index 0 to index 2)
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=layer-move:0:2)
+
+## layer-name
+
+Update the name of the current layer.
+
+`layer-name:test`
+[dev](https://custom.dev.sumo.app/?mode=dev&commands=layer-name:test)
 
 ## layer-paste
 
@@ -1897,11 +1897,11 @@ Select shape tool with polygon mode. Optional value mode. Possible values "pro" 
 `tool-polygon:none` (open without quick actions)
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=tool-polygon:none)
 
-## tool-polygon-lasso
+## tool-polygonlasso
 
 Choose select tool with polygon lasso mode.
 
-Example: https://tatami.sumo.app/?commands=tool-polygon-lasso
+Example: https://tatami.sumo.app/?commands=tool-polygonlasso
 
 ## tool-rectangle
 
