@@ -1071,6 +1071,12 @@ Toggle lock for the layer. Optional parameter index. If not set the selected lay
 `layer-toggle-lock:0` (toggle lock for the bottom layer)
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=layer-toggle-lock:0)
 
+## layer-transform
+
+Move and scale layer. First two attributes x and y, then optional width and height.
+
+Example: https://tatami.sumo.app/?commands=layer-transform:10:10:300:300
+
 ## layer-unlock
 
 Unlock layer. Optional parameter index. If not set the selected layer will be unlocked.
@@ -1201,12 +1207,24 @@ Show analyze colors modal.
 `modal-analyze-colors`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=modal-analyze-colors)
 
+## modal-assets-browser
+
+Show assets browser.
+
+Example: https://tatami.sumo.app/?commands=modal-assets-browser
+
 ## modal-brush-preset-save
 
 Show save brush preset modal.
 
 `modal-brush-preset-save`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=modal-brush-preset-save)
+
+## modal-brush-preset-delete
+
+Show delete brush preset modal.
+
+Example: https://tatami.sumo.app/?commands=modal-brush-preset-delete
 
 ## modal-canvas-size
 
@@ -1217,6 +1235,24 @@ Show canvas size modal. Optional parameters width and height.
 
 `modal-canvas-size:800:600`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=modal-canvas-size:800:600)
+
+## modal-close
+
+Close modal.
+
+Example: https://tatami.sumo.app/?commands=modal-close
+
+## modal-close-color-adjustments
+
+Close color adjustments.
+
+Example: https://tatami.sumo.app/?commands=modal-close-color-adjustments
+
+## modal-close-lens-options
+
+Close lens options.
+
+Example: https://tatami.sumo.app/?commands=modal-close-lens-options
 
 ## modal-convert-to-coloring
 
@@ -1280,6 +1316,12 @@ Show login modal.
 `modal-login`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=modal-login)
 
+## modal-mandala-browser
+
+Open mandala browser.
+
+Example: https://tatami.sumo.app/?commands=modal-mandala-browser
+
 ## modal-new
 
 Show new image modal. Optional parameters width and height or width, height and color.
@@ -1328,6 +1370,18 @@ Show open from url modal.
 `modal-open-from-url`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=modal-open-from-url)
 
+## modal-photo
+
+Show photo modal.
+
+Example: https://tatami.sumo.app/?commands=modal-photo
+
+## modal-save-asset
+
+Show save asset modal.
+
+Example: https://tatami.sumo.app/?commands=modal-save-asset
+
 ## modal-save-to-cloud
 
 Show save to cloud modal.
@@ -1348,6 +1402,12 @@ Show share modal.
 
 `modal-share`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=modal-share)
+
+## modal-toggle-script
+
+Toggle script modal.
+
+Example: https://tatami.sumo.app/?commands=modal-toggle-script
 
 ## modal-two-factor-auth
 
