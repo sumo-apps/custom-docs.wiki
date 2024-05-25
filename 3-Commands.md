@@ -165,6 +165,12 @@ Randomize new prompt and negative prompt.
 `ai-prompt-randomize`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=ai-prompt-randomize)
 
+## ai-prompt-strength
+
+Change prompt strength.
+
+Example: https://tatami.sumo.app/?commands=ai-prompt-strenght:10
+
 ## ai-reimagine
 
 Open AI tool with reimagine mode. Optional parameter prompt.
@@ -195,6 +201,12 @@ Perform AI scale up command.
 
 `ai-scale-up`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=ai-scale-up)
+
+## ai-texture-generate
+
+Generate AI texture.
+
+Example: https://tatami.sumo.app/?commands=ai-texture-generate
 
 # API
 
@@ -254,6 +266,12 @@ Reset user data. Removes all user saved gradients, color swatches and shortcut b
 `app-reset-user-data`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=app-reset-user-data)
 
+## app-run
+
+Run app. If app is disabled with query parameter run=false, it should be started with this command.
+
+Example: https://tatami.sumo.app/?run=false&commands=app-run
+
 ## app-shortcut
 
 Run shortcut button. Possible values from 1 to 10.
@@ -274,6 +292,12 @@ Toggle app view between 3D and canvas. 3D object needs to be loaded.
 
 `app-view-toggle`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=app-view-toggle)
+
+## app-work-name
+
+Set work name.
+
+Example: https://tatami.sumo.app/?commands=app-work-name:Test
 
 # Brush
 
@@ -300,6 +324,12 @@ Set color random value for the brush. Possible values from 0 to 100.
 `brush-color-random:50`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=brush-color-random:50)
 
+## brush-color-save
+
+Save color swatch.
+
+Example: https://tatami.sumo.app/?commands=brush-color-save
+
 ## brush-color-shortcut
 
 Add new color shortcut. Hex value without hash.
@@ -316,6 +346,12 @@ Open drawing assists. Optional parameter: "symmetry", "perspective", "gravity", 
 
 `brush-drawing-assist:gravity`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=brush-drawing-assist:gravity)
+
+## brush-drawing-assist-close
+
+Close drawing assist.
+
+Example: https://tatami.sumo.app/?commands=brush-drawing-assist-close
 
 ## brush-dynamics
 
@@ -502,6 +538,12 @@ Download file. Optional parameter format. Default value jpg.
 
 `file-download:png`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=file-download:png)
+
+## file-export-as-pdf
+
+Export file as PDF file.
+
+Example: https://tatami.sumo.app/?commands=file-export-as-pdf
 
 ## file-export-project
 
@@ -1328,6 +1370,12 @@ Update object mesh. Requires new mesh data as JSON object.
 # Panel
 
 Commands for panels.
+
+## panel-add
+
+Select add panel.
+
+Example: https://tatami.sumo.app/?commands=panel-add
 
 ## panel-close
 
