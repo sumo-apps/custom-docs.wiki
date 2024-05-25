@@ -1414,6 +1414,12 @@ Show assets browser.
 
 Example: https://tatami.sumo.app/?commands=modal-assets-browser
 
+## modal-brush-browser
+
+Show brush browser.
+
+Example: https://tatami.sumo.app/?commands=modal-brush-browser
+
 ## modal-brush-preset-save
 
 Show save brush preset modal.
@@ -1449,6 +1455,12 @@ Close color adjustments.
 
 Example: https://tatami.sumo.app/?commands=modal-close-color-adjustments
 
+## modal-close-fractal
+
+Close fractal modal.
+
+Example: https://tatami.sumo.app/?commands=modal-close-fractal
+
 ## modal-close-lens-options
 
 Close lens options.
@@ -1461,6 +1473,12 @@ Show convert to coloring modal.
 
 `modal-convert-to-coloring`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=modal-convert-to-coloring)
+
+## modal-create-qrcode
+
+Open create QR code modal.
+
+Example: https://tatami.sumo.app/?commands=modal-create-qrcode
 
 ## modal-image-size
 
@@ -1543,6 +1561,12 @@ Show new coloring modal.
 `modal-new-coloring`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=modal-new-coloring)
 
+## modal-new-fractal
+
+Open fractal modal.
+
+Example: https://tatami.sumo.app/?commands=modal-new-fractal
+
 ## modal-object-browser
 
 Show object browser.
@@ -1577,6 +1601,12 @@ Show photo modal.
 
 Example: https://tatami.sumo.app/?commands=modal-photo
 
+## modal-rating
+
+Show rating modal.
+
+Example: https://tatami.sumo.app/?commands=modal-rating
+
 ## modal-save-asset
 
 Show save asset modal.
@@ -1604,6 +1634,12 @@ Show share modal.
 `modal-share`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=modal-share)
 
+## modal-text-browser
+
+Show text browser.
+
+Example: https://tatami.sumo.app/?commands=modal-text-browser
+
 ## modal-toggle-script
 
 Toggle script modal.
@@ -1616,6 +1652,18 @@ Show two factor auth modal.
 
 `modal-two-factor-auth`
 [dev](https://custom.dev.sumo.app/?mode=dev&commands=modal-two-factor-auth)
+
+## modal-welcome
+
+Show welcome modal.
+
+Example: https://tatami.sumo.app/?commands=modal-welcome
+
+## modal-work-info
+
+Show work info modal.
+
+Example: https://tatami.sumo.app/?commands=modal-work-info
 
 # Object
 
